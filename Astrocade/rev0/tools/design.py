@@ -84,7 +84,7 @@ RES = {'27R': ('0603WAF270JT5E', 'C25190'), '33R': ('0603WAF330JT5E', 'C23140'),
        '5.1k': ('0603WAF5101T5E', 'C23186'), '10k': ('0603WAF1002T5E', 'C25804'),
        '22k': ('0603WAF2202T5E', 'C31850'), '47k': ('0603WAF4702T5E', 'C25819'),
        '100k': ('0603WAF1003T5E', 'C25803'), '150k': ('0603WAF1503T5E', 'C22807'),
-       '15k': ('0603WAF1502T5E', 'C22809')}
+       '15k': ('0603WAF1502T5E', 'C22809'), '680R': ('0603WAF6800T5E', 'C23228')}
 CAP = {'15pF': (C0603, 'CL10C150JB8NNNC', 'C1644'),
        '100nF': (C0603, 'CC0603KRX7R9BB104', 'C14663'),
        '1uF': (C0603, 'CL10A105KB8NNNC', 'C15849'),
@@ -149,8 +149,10 @@ def C(value, a, b='GND', desc='', size=None, key=None):
 
 
 def SW(value, net, desc, key=None):
+    # ALPS SKQGABE010 (1.57 N, 1.5 mm with stem) on the TL3342 land: same 6.4 x 3.7 mm lead
+    # pattern, pins 1-2 / 3-4 tied the same way.  TL3342F160QG ran out at JLC (2026-11).
     return add('SW', 'Switch:SW_Push', value, FP('SW_SPST_TL3342'), {1: net, 2: 'GND'},
-               mpn='TL3342F160QG', lcsc='C2886898', desc=desc, key=key)
+               mpn='SKQGABE010', lcsc='C115351', desc=desc, key=key)
 
 
 def TP(net, label, key=None):
@@ -189,10 +191,11 @@ R('10k', RP_RAIL, 'CCS_N', desc='/CCS idle-high when no console', key='R_CCS')
 # Part 3, finding 1; tools/audit/e9_vsense.py).  0.2 mA from the console rail.
 R('10k', 'CONS_5V', 'VSENSE', desc='console 5V sense (GP26/ADC0 is not 5V tolerant)', key='R_VSH')
 R('15k', 'VSENSE', 'GND', desc='console 5V sense -> 3.0V (6 kOhm: beats RP2350-E9)', key='R_VSL')
-# activity LED
-R('330R', 'RP_LED', 'RP_LED_A', desc='LED series (KT-0603G VF ~2.6-2.85 V: 1.5-2 mA from 3.3 V)', key='R_LED')
-add('D', 'Device:LED', 'green', FP('LED_0603_1608Metric'), {1: 'GND', 2: 'RP_LED_A'},
-    mpn='KT-0603G', lcsc='C12624', desc='RP activity LED', key='D_LED')
+# activity LED: red KT-0603R (VF 1.8-2.4 V) at 680R gives 1.3-2.2 mA from 3.3 V, as on the later
+# carts; the green KT-0603G (VF 2.6-3.1 V) at 330R could be dim (design review Part 3, finding 4)
+R('680R', 'RP_LED', 'RP_LED_A', desc='LED series (KT-0603R VF 1.8-2.4 V: 1.3-2.2 mA from 3.3 V)', key='R_LED')
+add('D', 'Device:LED', 'red', FP('LED_0603_1608Metric'), {1: 'GND', 2: 'RP_LED_A'},
+    mpn='KT-0603R', lcsc='C2286', desc='RP activity LED', key='D_LED')
 TP('SELFTEST', 'SELFTEST', key='TP_SELFTEST')
 TP('RP_DBG_TX', 'DBG_TX', key='TP_DBGTX')
 # /CCS is probed at R_CCS: a pad of its own would hang a long stub on the bus
