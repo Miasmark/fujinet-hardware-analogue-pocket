@@ -17,7 +17,8 @@ hardware or in Analogue's docs.
 - an ESP32-S3 running FujiNet's RS232 build;
 - FujiBus packets in SLIP frames;
 - 115,200 baud 8N1;
-- core TX on cart pin 5 and core RX on pin 31.
+- core TX on cart pin 5 and core RX on pin 31 (proven on a Pocket with the 7800 core, a breakout
+  cart and fujinet-pc, 2026-12-24; README, "The slot link, tested").
 
 The core talks to FujiNet's network devices (`N1`-`N8`). Those already handle TCP, TELNET and
 HTTP/HTTPS, including TLS, DNS and WiFi setup. So a core never needs a TCP/IP stack or TLS of its

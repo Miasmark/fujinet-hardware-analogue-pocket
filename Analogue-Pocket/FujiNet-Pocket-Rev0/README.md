@@ -9,12 +9,14 @@ cartridge:
 This board is therefore only the FujiNet half of a FujiNet cartridge: no bus logic, no SRAM, no
 console-side microcontroller. It is the same for every Pocket core that speaks this link. The
 first is openFPGA-7800 (2.2.7: CONFIG, the network devices and game loading, tested with
-fujinet-pc on the link port). An Intellivision core and a 2600 core are scoped to follow.
+fujinet-pc on the link port, and since 2026-12-24 in the cartridge slot this board plugs into:
+[The slot link, tested](#the-slot-link-tested-2026-12-24)). An Intellivision core and a 2600 core are scoped to follow.
 Cores of the cart's own, a net terminal and a text web browser, are scoped in
 [docs/NET_CORES_SCOPING.md](docs/NET_CORES_SCOPING.md).
 
 **Status (2026-11-20): draft, schematic and board.** It is placed and routed, but has not
-been ordered, built or run, and has not been fitted to a Pocket.
+been ordered, built or run, and has not been fitted to a Pocket. The link it relies on, pins 5
+and 31 of the slot, works on a Pocket (2026-12-24, a breakout cart and fujinet-pc).
 
 | Check | Result |
 |---|---|
@@ -23,6 +25,7 @@ been ordered, built or run, and has not been fitted to a Pocket.
 | `tools/check_pins.py` (the netlist vs `firmware/pocket.h`, plus the link path) | pass |
 | DRC, errors, with schematic parity | 0 violations, 0 unconnected, 0 parity |
 | DRC warnings | 4: 2 dangling stitch vias, 2 silk near the edge |
+| The slot link (pins 5, 31, 32), on a Pocket with a breakout cart | pass (2026-12-24) |
 | Shell, fit in a Pocket | draft shell drawn (`case/`), not yet printed or fitted |
 
 `tools/build_all.sh` regenerates the schematic and the checks; `LAYOUT=1 tools/build_all.sh`
@@ -81,6 +84,32 @@ CC-BY-4.0):
 - the board is 1.0 mm thick.
 
 **To verify on a Pocket before ordering boards:** which face the fingers are on, and pin 1.
+
+### The slot link, tested (2026-12-24)
+
+On a Pocket running openFPGA-7800, with a GBA cartridge breakout board in the slot and an FT2232H
+(3.3 V logic, channel B) in this board's place:
+
+| Slot pin | This board | In the test |
+|---|---|---|
+| 5 | POCKET_TX, to UART1 RX (IO17) | the FT2232H's RXD, through a series resistor |
+| 31 | POCKET_RX, from UART1 TX (IO18) | the FT2232H's TXD, through a series resistor |
+| 32 | GND | GND |
+| 1 | CART_VCC | not connected |
+
+The far end was fujinet-pc's RS232 build (`v1.6-33a532da1`, 115,200 baud), the firmware
+personality this board is to run. In order:
+1. Loopback, pin 5 to pin 31 through a resistor: `fn_test.a78` passed.
+2. fujinet-pc on the adapter: `fn_test.a78` passed.
+3. CONFIG mounted hosts and browsed them, and booted Five Card Stud (`fcs.a78`, 32K) from
+   `apps.irata.online`. The game then fetched its table list over HTTPS.
+
+**What it settles for this board:** the pins, their directions, the idle level, the baud rate and
+the protocol, both ways, including a whole game pushed into the core.
+
+**What it does not:** the two LVC1G34 buffers and the 100R values, the TX buffer's supply from
+pin 1 and the enable diode (pin 1 was left open), the ESP32-S3 build and `pocket.h`, the battery
+and power path, speeds above 115,200, and everything mechanical (below).
 
 ## The FujiNet half (sheets 3 and 4)
 
