@@ -83,7 +83,8 @@ CC-BY-4.0):
 - the tab is 49.2 x 8.6 mm;
 - the board is 1.0 mm thick.
 
-**To verify on a Pocket before ordering boards:** which face the fingers are on, and pin 1.
+**Checked on a Pocket (2026-12-24):** the fingers and the parts are on the same face, and that face
+is toward the Pocket's back, as drawn here. **Still to verify before ordering boards:** pin 1's side.
 
 ### The slot link, tested (2026-12-24)
 
@@ -112,6 +113,70 @@ the protocol, both ways, including a whole game pushed into the core.
 **What it does not:** the two LVC1G34 buffers and the 100R values, the TX buffer's supply from
 pin 1 and the enable diode (pin 1 was left open), the ESP32-S3 build and `pocket.h`, the battery
 and power path, speeds above 115,200, and everything mechanical (below).
+
+### Make your own adapter, without this board
+
+The same link from off-the-shelf parts, with fujinet-pc on a computer as the FujiNet. It is what the
+test above used, and it runs every core this board is for. It needs:
+
+- A **GBA cartridge breakout board** that brings out pins 5, 31 and 32. The contacts, and any parts
+  on the board, face the Pocket's back.
+- A **USB serial adapter with 3.3 V logic**: an FT2232H was used (and an FT232H on the link port). Not
+  a 5 V one, and not RS-232 (+-12 V).
+- **Two resistors:** about 330 ohm for pin 5, 330 ohm to 1 k for pin 31.
+- A **multimeter**.
+
+**Wiring:**
+
+| Slot pin | GBA name | Game Boy name | To the adapter |
+|---|---|---|---|
+| 5 | /CS | /CS | **RX**, through the resistor (the Pocket sends) |
+| 31 | /REQ (IRQ) | VIN | **TX**, through the resistor (the Pocket receives) |
+| 32 | GND | GND | **GND** |
+| 1 | VCC | VCC | nothing: the adapter is powered by USB |
+
+- **Easy mistakes:** pin 30 (/CS2, or /RST) is right beside pin 31, and /CS2 is not /CS.
+- **On an FT2232H or FT232H:** TX is the channel's pin 0 and RX its pin 1 (AD0 and AD1; on an
+  FT2232H's channel B, BD0 and BD1).
+
+**Check first:**
+
+1. **The voltage switch.** The slot has a switch at one end that a GB or GBC cartridge presses, and
+   that puts the slot at 5 V. The adapter must not touch it. If you make your own board or shell, keep
+   the corner on that side GBA-shaped, clear for 10 mm above the contact tab (measured on a Pocket).
+2. **Pin numbers.** With the Pocket off, pin 32 has continuity to the Pocket's ground (the link port's
+   metal shell). With the core running, pin 1 reads 3.3 V. If it reads 5 V, stop: the switch is
+   pressed.
+
+**Power order.** The adapter's TX idles high and would feed an unpowered Pocket through pin 31. Start
+the core first and then plug in the adapter's USB; unplug the USB before turning the Pocket off.
+
+**The FujiNet:** fujinet-firmware's RS232 build for PCs (`./build.sh -p RS232`), with this in its
+`fnconfig.ini`:
+
+```
+[BOIP]
+enabled=0
+
+[Serial]
+port=COM9
+baud=115200
+```
+
+On Linux `port` is `/dev/ttyUSB0` or similar. On Windows, a port above COM9 needs the long form,
+`port=\\.\COM11`; plain `COM11` fails with `Failed to open serial port, error: 2`.
+
+**Test it in this order**, with nothing on the link port:
+
+1. **Loopback, no adapter:** one resistor (330 ohm to 1 k) from pin 5 to pin 31, and openFPGA-7800's
+   `fn_test.a78`. Expect `REPLY C4 LOOPBACK` and `PORT CART`.
+2. **The adapter:** take the loopback resistor off, wire the adapter, start fujinet-pc. The same
+   program shows `REPLY 06 ACK`, `RXLEN 00F0` and `PORT CART`.
+3. **Use it:** FujiNet's CONFIG on openFPGA-7800 (its `docs/FUJINET_SETUP.md`), or NetTerm in Mode
+   FujiNet Modem with Port set to Cartridge.
+
+This is a bench rig: it has no buffers, so the power order matters. This board's two buffers are what
+remove that care.
 
 ## The FujiNet half (sheets 3 and 4)
 
@@ -189,7 +254,7 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
 - **The voltage-switch corner:** on the left (pin 1's side, seen from the component side with
   the fingers down), the tab's edge runs straight on up 10 mm past the tab base before the body
   steps out to full width. The shell's GBA-shaped corner there then clears the Pocket's voltage
-  switch. The height is an **estimate** (`gen_pcb.NOTCH_H`).
+  switch. The height is `gen_pcb.NOTCH_H`; 10 mm was confirmed on a Pocket (2026-12-24).
 - **The Pocket's cartridge recess** (estimates, both drawn on the board's Fab layers):
   - **Back:** below about 31 mm from the insertion edge, the board's flat back lies nearly flush
     against the Pocket. Nothing is placed on the back.
@@ -246,11 +311,17 @@ layout and the shell anchors.
 
 | # | Measure | Now (estimate) | Setting |
 |---|---|---|---|
-| 1 | **Voltage switch:** how far above the tab base the left corner must stay at the tab's width | 10 mm | `NOTCH_H` |
+| 1 | **Voltage switch:** how far above the tab base the left corner must stay at the tab's width | 10 mm, **confirmed** (2026-12-24) | `NOTCH_H` |
 | 2 | **Seated depth:** how far from the insertion edge the board's back starts lying against the Pocket | 31 mm (y = 119) | `SLOT_Y` (gen_pcb.py and placement.py) |
 | 3 | **Lip:** how far up the component side the Pocket's lip covers (low parts only below) | 15 mm (y = 135) | `LIP_Y` (gen_pcb.py and placement.py) |
 | 4 | **Board thickness** the slot wants | 1.0 mm (Gekkio's GB boards) | `THICKNESS` |
 | 5 | **Pin 1 side:** VCC (pin 1) on the left, seen from the contact side with the fingers down | as Gekkio's footprint | `make_edge_fp.py` |
+
+**Open: how deep the slot is (2026-12-24).** A first caliper reading gives about 54 mm of the
+cartridge inside the Pocket, above which it stands clear of the Pocket's top. The point it was
+measured from is still to be settled, so `SLOT_Y` is unchanged. It matters for the layout: from the
+insertion edge or from anything higher, 54 mm puts the USB-C connector (its centre is 43 mm from
+the insertion edge) inside the recess, not above it.
 
 **Final pass, after the measurements and the re-route:** clear the DRC warnings left then.
 Today these are 2 dangling stitching vias and 2 silkscreen texts near the edge. Re-check the
@@ -258,7 +329,7 @@ renders and the shell anchors, and fit a printed blank.
 
 ## Before ordering boards
 
-1. **Edge:** check the finger face, pin 1 and the board thickness (1.0 mm, as Gekkio's GB
+1. **Edge** (the finger face and the 10 mm corner are checked, 2026-12-24): check pin 1 and the board thickness (1.0 mm, as Gekkio's GB
    boards) against a GB cartridge in a Pocket. Measure where the Pocket's shell top falls on the
    board (31 mm from the insertion edge is assumed), and how far up the component side the
    Pocket's lip covers it (15 mm is assumed: only low parts below). Measure the voltage switch
