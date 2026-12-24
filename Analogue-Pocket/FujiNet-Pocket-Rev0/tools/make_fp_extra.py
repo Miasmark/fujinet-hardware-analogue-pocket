@@ -4,8 +4,8 @@ make_edge_fp.py):
 
 LiPo_Leads -- where the battery's leads land.  The cell (a protected 1S LiPo pouch up to
   30 x 50 x 5 mm, a 403050 / 503050) rides over the components on a shelf in the shell, on the
-  component side, which faces the open side of the Pocket's cartridge recess (the board's flat
-  back lies against the Pocket); gen_pcb.py draws its outline (CELL) on F.Fab for the shell.  Its
+  component side, which faces the open side of the Pocket's cartridge recess (the shell's 1.7 mm
+  wall covers the board's flat back); gen_pcb.py draws its outline (CELL) on F.Fab for the shell.  Its
   leads, from the protection board at its lower end, come down to these two hand-solder pads:
   pad 1 (+) at +x, pad 2 (-) at -x, 6 mm apart, marked on the silk.  No part to place (no paste,
   not in the position file, not on the BOM).  Origin: between the pads.

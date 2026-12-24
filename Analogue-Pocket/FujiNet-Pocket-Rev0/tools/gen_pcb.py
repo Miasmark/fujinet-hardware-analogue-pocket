@@ -4,18 +4,21 @@
 Board (KiCad frame, mm, y down): the Game Boy / GBA cartridge tab of the Pocket's slot (x 75.4..
 124.6, y 141.4..150, y = 150 the insertion edge; make_edge_fp.py has the geometry, from Gekkio's
 GB-CART32K-A) under a 51.4 mm wide body (x 74.3..125.7) that runs up to the top edge Y0.  The
-Pocket's shell top is about SLOT_Y = 119 (ESTIMATE): below it the board's flat back lies nearly
-flush against the Pocket in its cartridge recess, and the component side (the fingers' side) faces
-the recess's open side, covered only by the Pocket's lip below about LIP_Y = 135 (ESTIMATE).  The
-cell rides over the components on a shelf in the shell (CELL, SHELF_Z), its leads down to two
-pads on the component side.  1.0 mm, 4
+Pocket's shell top is at SLOT_Y = 86 (measured on a Pocket, 2026-12-24: 64 mm from the insertion
+edge): below it the board is in the Pocket's cartridge recess.  The board does not lie against the
+Pocket there: the shell's 1.7 mm wall is behind it (THICKNESS + BACK_WALL, about 2.5 mm, is what
+makes the contacts press, as on the rig that passed the link test).  The component side (the
+fingers' side) faces the recess's open side, covered by the Pocket's lip below LIP_Y = 135 (lip
+measured at about 10 mm from the case's bottom edge; 15 mm kept).  USB-C and the microSD open to
+the sides, so they sit above SLOT_Y, below the antenna band.  The cell rides over the components on
+a shelf in the shell (CELL, SHELF_Z), its leads down to two pads on the component side.  0.8 mm, 4
 copper layers:
   F.Cu   signals + GND pour     (every part; the fingers)
   In1    GND plane
   In2    +3V3 plane
-  B.Cu   signals + GND pour     (no parts: it lies against the Pocket)
+  B.Cu   signals + GND pour     (no parts: the shell's back wall covers it)
 The ESP32-S3 antenna sits flush with the top edge over the module footprint's own keep-out band
-(no copper, holes or parts on any layer, across the board).  Six M2 holes (HOLES) for the shell,
+(no copper, holes or parts on any layer, across the board).  Six holes (HOLES) for the shell,
 clear of parts by HOLE_KEEP; case/board-anchors.scad and case/board-anchors.json carry them, the
 outline, the ports, the buttons, the LEDs and the cell's outline to the shell design.
 
@@ -45,16 +48,18 @@ TAB_X0, TAB_X1 = XC - EG.TAB_HALF, XC + EG.TAB_HALF  # tab 49.2 wide
 EDGE_FP_Y = 146.0               # the edge footprint's origin (its insertion edge at local +4.0)
 Y1 = EDGE_FP_Y + EG.EDGE_Y      # 150: insertion edge
 TAB_Y = EDGE_FP_Y + EG.TAB_TOP  # 141.4: tab base = bottom of the body
-Y0 = 68.0                       # top edge: the antenna
+Y0 = 59.0                       # top edge: the antenna (91 mm board: see placement.py)
 PAD_TOP_Y = EDGE_FP_Y - 3.0     # finger copper starts here
-THICKNESS = 1.0
-SLOT_Y = 119.0                  # the Pocket's shell top, ESTIMATE (placement.py): the back is flush below
-LIP_Y = 135.0                   # the Pocket's lip over the component side, ESTIMATE: low parts below
+THICKNESS = 0.8                 # the rig that works: 0.85 mm board + 1.7 mm wall behind it
+BACK_WALL = 1.7                 # the shell's wall behind the board inside the recess (case/)
+SLOT_Y = 86.0                   # the Pocket's shell top, measured (placement.py): in the recess below
+LIP_Y = 135.0                   # the Pocket's lip over the component side (measured ~10 mm in; 15 kept)
 CH_TOP, CH_SH, CH_TAB = 2.0, 0.6, EG.R_CORNER      # chamfers: top corners, tab shoulders, insertion corners
 # the voltage-switch corner: on the left (pin 1's side, seen from the component side with the
 # fingers down) the tab's edge runs straight on up NOTCH_H past the tab base before the body steps
 # out to its full width, so the shell's GBA-shaped corner there clears the Pocket's voltage switch.
-# ESTIMATE -- measure the switch on a Pocket.
+# Measured: the switch corner is 10 mm from the case's bottom edge; this is 18.6 mm from the
+# insertion edge, so it has margin.
 NOTCH_H = 10.0
 NOTCH = (X0, TAB_Y - NOTCH_H, TAB_X0, TAB_Y)
 OUTLINE = [(X0 + CH_TOP, Y0), (X1 - CH_TOP, Y0), (X1, Y0 + CH_TOP),
@@ -62,11 +67,14 @@ OUTLINE = [(X0 + CH_TOP, Y0), (X1 - CH_TOP, Y0), (X1, Y0 + CH_TOP),
            (TAB_X1, Y1 - CH_TAB), (TAB_X1 - CH_TAB, Y1), (TAB_X0 + CH_TAB, Y1), (TAB_X0, Y1 - CH_TAB),
            (TAB_X0, NOTCH[1]), (X0 + CH_SH, NOTCH[1]), (X0, NOTCH[1] - CH_SH), (X0, Y0 + CH_TOP)]
 BODY = [(X0, Y0), (X1, Y0), (X1, TAB_Y), (TAB_X0, TAB_Y), (TAB_X0, NOTCH[1]), (X0, NOTCH[1])]   # planes / pours
-# M2 holes for the shell (x, y, diameter): two by the top corners below the antenna band, two
-# just above the slot line, two inside the slot; parts keep HOLE_KEEP from each centre
-HOLES = [(77.5, 76.5, 2.2), (122.5, 76.5, 2.2), (77.5, 116.0, 2.2), (122.5, 116.0, 2.2),
+# Holes for the shell (x, y, diameter): the two M2 screws by the top corners, between the antenna
+# band and the two side connectors (the only holes above SLOT_Y); four inside the recess for the
+# front piece's locating pins, which go on into the back wall (case/README.md).  Parts keep
+# HOLE_KEEP from each centre.
+HOLES = [(77.5, 67.2, 2.2), (122.5, 67.2, 2.2), (77.5, 116.0, 2.2), (122.5, 116.0, 2.2),
          (81.0, 127.5, 2.2), (119.0, 127.5, 2.2)]   # the last two clear of the switch notch
 HOLE_KEEP = 3.0
+USB_HAND_B = False              # the 82 mm board's hand route, USB ESD -> CP2102N on B.Cu (add_fanout)
 # parts allowed past the body edge (their mouths at the board edge)
 AT_EDGE = ('J_USB', 'J_SD')
 # the cell, on the shell's shelf over the component side: x0, y0, x1, y1 (30 x 50, clear of the
@@ -521,11 +529,18 @@ def add_fanout(board):
     early.append(seg(mv[0] - (em.cy - m0[1]), em.cy, *mv, w, 'B.Cu', dm, ('usb', 'dme', 1)))
     early.append(via(*mv, dm, ('usb', 'dmev'), 0.45, 0.2))
     early.append(seg(*mv, em.cx, em.cy, w, 'F.Cu', dm, ('usb', 'dme', 2)))
-    # ... and from the diodes to the CP2102N on B.Cu, under the SS34 and the power path, up through
-    # vias in front of its pins 4 (DP) and 5 (DM), staggered so the two vias clear each other
+    # From the diodes on to the CP2102N (a full-speed device): with USB-C above SLOT_Y and the
+    # CP2102N under the module the run is about 45 mm, and Freerouting found no way through the
+    # power section for DP.  So it goes down by hand too, on B.Cu under the module, where nothing
+    # else is but the module's own ground vias (y 73.1..75.9; the fan-out puts no vias under it):
+    # each line drops to B.Cu just east of its diode (DP at x + 1.2, DM at x + 1.9, so their drops
+    # never cross), runs east under the module (DM on the upper lane, DP on the lower), down two
+    # lanes clear of the regulator's capacitors (DP west, DM east) and up through a via in front of
+    # its pin, 4 (DP) and 5 (DM), as the 82 mm board's route ended.  (USB_HAND_B = True restores
+    # that board's short hop under the SS34 instead.)
     u4 = [p for p in pads if p.ref == K['U_UART'] and p.num == '4'][0]
     u5 = [p for p in pads if p.ref == K['U_UART'] and p.num == '5'][0]
-    for net, e, u, dy, k in ((dp, ep, u4, -0.3, 'p'), (dm, em, u5, 0.3, 'm')):
+    for net, e, u, dy, k in ((dp, ep, u4, -0.3, 'p'), (dm, em, u5, 0.3, 'm')) if USB_HAND_B else ():
         w0 = (round(e.cx + 1.2, 4), e.cy)                      # via east of the diode's pad
         w1 = (round(u.cx - u.hw - 0.95, 4), round(u.cy + dy, 4))   # via west of the chip's pin
         early.append(seg(e.cx, e.cy, *w0, w, 'F.Cu', net, ('usbb', k, 'a')))
@@ -538,6 +553,22 @@ def add_fanout(board):
         knee = (round(u.cx - u.hw - 0.4, 4), u.cy)
         early.append(seg(*w1, *knee, w, 'F.Cu', net, ('usbb', k, 'c0')))
         early.append(seg(*knee, u.cx, u.cy, w, 'F.Cu', net, ('usbb', k, 'c1')))
+    if not USB_HAND_B:
+        lane_dm, lane_dp = 78.6, 79.2                          # under the module (board y)
+        down_dm, down_dp = round(u4.cx - u4.hw - 0.95, 4), round(u4.cx - u4.hw - 1.55, 4)
+        for net, e, u, dxv, lane, down, dyv, k in ((dp, ep, u4, 1.2, lane_dp, down_dp, -0.3, 'p'),
+                                                   (dm, em, u5, 1.9, lane_dm, down_dm, 0.3, 'm')):
+            v0 = (round(e.cx + dxv, 4), e.cy)
+            v1 = (down, round(u.cy + dyv, 4))
+            early.append(seg(e.cx, e.cy, *v0, w, 'F.Cu', net, ('usbm', k, 'a')))
+            early.append(via(*v0, net, ('usbm', k, 'v0'), 0.45, 0.2))
+            path = [v0, (v0[0], lane), (down, lane), v1]
+            for i, (p0, p1) in enumerate(zip(path, path[1:])):
+                early.append(seg(*p0, *p1, w, 'B.Cu', net, ('usbm', k, 'b', i)))
+            early.append(via(*v1, net, ('usbm', k, 'v1'), 0.45, 0.2))
+            knee = (round(u.cx - u.hw - 0.4, 4), u.cy)
+            early.append(seg(*v1, *knee, w, 'F.Cu', net, ('usbm', k, 'c0')))
+            early.append(seg(*knee, u.cx, u.cy, w, 'F.Cu', net, ('usbm', k, 'c1')))
     # UART0 (module pads 37 TXD0 / 36 RXD0, on its east side): the gap to the microSD takes one
     # track, not two, so both drop to B.Cu right at the module and run down to the CP2102N there
     mx, my, _ = PLACE[K['U_S3']]
@@ -610,6 +641,25 @@ def check_parts_inside(board):
         raise SystemExit('placement:\n  ' + '\n  '.join(bad))
 
 
+def back_reliefs():
+    """[x, y, r] for every lead or peg through the board (USB-C's shell legs, the microSD's pegs, ...):
+    they stand proud of the back, and the shell's back wall needs a pocket for each.  The module's
+    ground vias are not leads and are left out."""
+    out = []
+    for p in D.PARTS:
+        if p.ref not in PLACE or p.key in ('J_EDGE', 'U_S3'):
+            continue
+        fx, fy, rot = PLACE[p.ref]
+        fp = load_fp(p.footprint.split(':')[1])
+        for e in findall(fp, 'pad'):
+            if e[2] not in ('thru_hole', 'np_thru_hole'):
+                continue
+            pat, sz = find(e, 'at'), find(e, 'size')
+            dx, dy = rot_pt(float(pat[1]), float(pat[2]), rot)
+            out.append([round(fx + dx, 3), round(fy + dy, 3), round(max(float(sz[1]), float(sz[2])) / 2 + 0.4, 3)])
+    return out
+
+
 def write_case_anchors():
     """case/board-anchors.scad and .json: what the shell needs from the board."""
     def at(key):
@@ -619,7 +669,7 @@ def write_case_anchors():
         'frame': 'KiCad board frame, mm, y down; F.Cu (every part) is the front, B.Cu (the cell) the back',
         'outline': [list(p) for p in OUTLINE], 'thickness': THICKNESS,
         'body': [X0, Y0, X1, TAB_Y], 'tab': [TAB_X0, TAB_Y, TAB_X1, Y1], 'insertion_edge_y': Y1,
-        'slot_y_estimate': SLOT_Y, 'lip_y_estimate': LIP_Y,
+        'slot_y': SLOT_Y, 'lip_y': LIP_Y, 'back_wall': BACK_WALL,
         'holes': [list(h) for h in HOLES],
         'switch_notch': list(NOTCH),
         'cell_on_shelf': list(CELL), 'shelf_top_z': SHELF_Z, 'cell_max_thickness': CELL_T,
@@ -629,20 +679,23 @@ def write_case_anchors():
         'led_wifi': at('D_LWIFI'), 'led_bus': at('D_LBUS'), 'led_charge': at('D_CHG'),
         'antenna': [PLACE[K['U_S3']][0], Y0, 'keep the shell wall thin and metal-free over the top 7 mm'],
         'front_max_height': 3.3, 'note': 'front: ESP32-S3 module 3.1 mm, USB-C 3.2 mm, microSD 1.8 mm',
+        'back_reliefs': back_reliefs(),
     }
     os.makedirs(os.path.join(PRJ, 'case'), exist_ok=True)
     json.dump(a, open(os.path.join(PRJ, 'case', 'board-anchors.json'), 'w'), indent=1)
     v = lambda p: '[%s]' % ', '.join('%g' % c for c in p)
     lines = ['// GENERATED by tools/gen_pcb.py from tools/placement.py -- do not edit.',
-             '// KiCad board frame (mm, y down).  F.Cu (every part) is the front; the back lies against the Pocket.',
+             '// KiCad board frame (mm, y down).  F.Cu (every part) is the front; the shell\'s back wall covers the back.',
              'pcb_outline = [%s];' % ', '.join(v(p) for p in OUTLINE),
              'pcb_t = %g;' % THICKNESS,
              'pcb_body = %s;   // x0, y0 (top edge), x1, y1 (tab base)' % v((X0, Y0, X1, TAB_Y)),
              'pcb_tab = %s;    // x0, y0, x1, y1 (insertion edge)' % v((TAB_X0, TAB_Y, TAB_X1, Y1)),
-             'slot_y = %g;      // the Pocket\'s shell top, ESTIMATE: inside the slot below this' % SLOT_Y,
-             'pcb_holes = [%s];   // [x, y, diameter]: M2' % ', '.join(v(h) for h in HOLES),
-             'switch_notch = %s;   // x0, y0, x1, y1 cut from the board by the voltage switch (ESTIMATE)' % v(NOTCH),
-             'lip_y = %g;       // the Pocket\'s lip, ESTIMATE: it covers the component side below this' % LIP_Y,
+             'slot_y = %g;      // the Pocket\'s shell top, measured: inside the recess below this' % SLOT_Y,
+             'back_wall = %g;   // the shell\'s wall behind the board in the recess (pcb_t + back_wall: the contacts press)' % BACK_WALL,
+             'pcb_holes = [%s];   // [x, y, diameter]: M2 screws above slot_y, locating pins below' % ', '.join(v(h) for h in HOLES),
+             'switch_notch = %s;   // x0, y0, x1, y1 cut from the board by the voltage switch (measured: margin)' % v(NOTCH),
+             'lip_y = %g;       // the Pocket\'s lip (measured ~10 mm in, 15 kept): it covers the component side below this' % LIP_Y,
+             'back_reliefs = [%s];   // [x, y, r]: leads and pegs through the board, the back wall clears them' % ', '.join(v(r) for r in a['back_reliefs']),
              'cell = %s;   // x0, y0, x1, y1 of the cell on the shelf over the component side' % v(CELL),
              'shelf_z = %g;     // the shelf\'s top face above the board; the cell sits on it' % SHELF_Z,
              'cell_leads = %s;  // the lead pads (+ at x + 3, - at x - 3)' % v(PLACE[K['J_BAT']][:2]),
@@ -717,14 +770,14 @@ def main():
     board.append(text('LiPo <= 30 x 50 x 5 on the shell shelf, %g mm up' % SHELF_Z, (c[0] + c[2]) / 2, c[1] + 1.5, 'F.Fab', 0.8))
     board.append(zone('GND_plane', 'GND', 'In1.Cu', BODY))
     board.append(zone('3V3_plane', '+3V3', 'In2.Cu', BODY))
-    # where the Pocket's shell top falls (estimate), on the drawing layers
+    # where the Pocket's shell top falls (measured), on the drawing layers
     board.append(['gr_line', ['start', X0, SLOT_Y], ['end', X1, SLOT_Y], ['stroke', ['width', 0.15], ['type', 'dash']],
                   ['layer', Q('B.Fab')], ['uuid', uid('slotline')]])
-    board.append(text('Pocket top (estimate): the back lies against the Pocket below', XC, SLOT_Y + 1.2, 'B.Fab', 0.8,
+    board.append(text('Pocket top: in the recess below (the shell\'s 1.7 mm wall behind)', XC, SLOT_Y + 1.2, 'B.Fab', 0.8,
                       mirror=True))
     board.append(['gr_line', ['start', X0, LIP_Y], ['end', X1, LIP_Y], ['stroke', ['width', 0.15], ['type', 'dash']],
                   ['layer', Q('F.Fab')], ['uuid', uid('lipline')]])
-    board.append(text('Pocket lip (estimate): low parts only below', XC, LIP_Y + 1.2, 'F.Fab', 0.8))
+    board.append(text('Pocket lip: low parts only below', XC, LIP_Y + 1.2, 'F.Fab', 0.8))
     board.append(text('FujiNet Pocket Rev0', 100.0, 134.4, 'F.SilkS', 1.0))
     board.append(text('github.com/FujiNetWIFI', XC, 137.4, 'B.SilkS', 1.0, mirror=True))
     board.append(text('CERN-OHL-W-2.0  FujiNet Pocket Rev0', XC, 139.4, 'B.SilkS', 0.8, mirror=True))

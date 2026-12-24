@@ -258,7 +258,7 @@ add('U', 'Transistor_BJT:UMH3N', 'UMH3N', FP('SOT-363_SC-70-6'),
 sheet('power')
 # The cell: a protected 1S LiPo pouch up to 30 x 50 x 5 mm (a 403050 / 503050, 600-1000 mAh), riding
 # over the components on a shelf in the shell, on the component side (which faces the open side of
-# the Pocket's cartridge recess; the board's flat back lies against the Pocket); its leads soldered
+# the Pocket's cartridge recess; the shell's 1.7 mm wall covers the board's flat back); its leads soldered
 # to two pads on the component side:
 # no connector, so no JST-PH polarity to get wrong (cells come wired both ways).  Its own
 # protection circuit is relied on; there is none on this board.  Not a BOM line: the cell is
