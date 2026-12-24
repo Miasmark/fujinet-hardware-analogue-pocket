@@ -56,8 +56,11 @@ All of these are generated: run `tools/gen_pcb.py`, then `tools/export_fab.py`.
 - **Board:** 51.4 x 82 mm, 1.0 mm thick.
   - Bottom 8.6 mm: the Game Boy-style tab, 49.2 mm wide, with the 32 fingers.
   - About 31 mm, measured from the insertion edge, goes into the Pocket's cartridge recess
-    (`slot_y`). This is an **estimate**: measure it on a Pocket.
-- **Back** (the flat side): in the recess it lies nearly flush against the Pocket.
+    (`slot_y`). This was an estimate; **measured since: about 64 mm** (../README.md, "Measured on a
+    Pocket"). The next layout has to follow it.
+- **Back** (the flat side): drawn as lying nearly flush against the Pocket in the recess. **This is
+  wrong:** the working rig has a 1.7 mm wall behind its 0.85 mm board, about 2.5 mm together, and the
+  contacts need that to press. The shell needs a wall there, about 2.5 mm less the board's thickness.
   - Nothing is placed on the back anywhere. The shell has no wall there inside the recess, or only
     a thin skin if the fit allows.
   - Above the recess, the USB-C's four shell legs and the microSD's two locating pegs come
@@ -89,7 +92,7 @@ All of these are generated: run `tools/gen_pcb.py`, then `tools/export_fab.py`.
 1. **Voltage switch:** the lower corner over the Pocket's voltage switch must be **GBA-shaped**,
    so the switch is never pressed and the slot stays at 3.3 V. A GB/GBC corner puts the slot at
    5 V. Cut it 0.5-1 mm deeper and wider than a GBA cart's. On that side the board keeps the
-   tab's width for 10 mm above the tab base (`switch_notch`, confirmed on a Pocket), so the corner has
+   tab's width for 10 mm above the tab base (`switch_notch`; a Pocket needs 10 mm from the case's bottom edge, so it has margin), so the corner has
    room. Print a
    blank first and check that it seats fully and clears the switch.
 2. **Antenna:** keep the top 7 mm (the module's antenna, flush with the top edge) under plastic

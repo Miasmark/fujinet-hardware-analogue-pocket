@@ -84,7 +84,7 @@ CC-BY-4.0):
 - the board is 1.0 mm thick.
 
 **Checked on a Pocket (2026-12-24):** the fingers and the parts are on the same face, and that face
-is toward the Pocket's back, as drawn here. **Still to verify before ordering boards:** pin 1's side.
+is toward the Pocket's back, with pin 1 on the left seen from that face. All as drawn here.
 
 ### The slot link, tested (2026-12-24)
 
@@ -143,7 +143,8 @@ test above used, and it runs every core this board is for. It needs:
 
 1. **The voltage switch.** The slot has a switch at one end that a GB or GBC cartridge presses, and
    that puts the slot at 5 V. The adapter must not touch it. If you make your own board or shell, keep
-   the corner on that side GBA-shaped, clear for 10 mm above the contact tab (measured on a Pocket).
+   the corner on that side GBA-shaped, clear for the first 10 mm up from the case's bottom edge
+   (measured on a Pocket), with a little more for safety.
 2. **Pin numbers.** With the Pocket off, pin 32 has continuity to the Pocket's ground (the link port's
    metal shell). With the core running, pin 1 reads 3.3 V. If it reads 5 V, stop: the switch is
    pressed.
@@ -254,7 +255,8 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
 - **The voltage-switch corner:** on the left (pin 1's side, seen from the component side with
   the fingers down), the tab's edge runs straight on up 10 mm past the tab base before the body
   steps out to full width. The shell's GBA-shaped corner there then clears the Pocket's voltage
-  switch. The height is `gen_pcb.NOTCH_H`; 10 mm was confirmed on a Pocket (2026-12-24).
+  switch. The height is `gen_pcb.NOTCH_H`. On a Pocket (2026-12-24) the switch needs 10 mm from the
+  case's bottom edge, so this has margin.
 - **The Pocket's cartridge recess** (estimates, both drawn on the board's Fab layers):
   - **Back:** below about 31 mm from the insertion edge, the board's flat back lies nearly flush
     against the Pocket. Nothing is placed on the back.
@@ -311,17 +313,45 @@ layout and the shell anchors.
 
 | # | Measure | Now (estimate) | Setting |
 |---|---|---|---|
-| 1 | **Voltage switch:** how far above the tab base the left corner must stay at the tab's width | 10 mm, **confirmed** (2026-12-24) | `NOTCH_H` |
-| 2 | **Seated depth:** how far from the insertion edge the board's back starts lying against the Pocket | 31 mm (y = 119) | `SLOT_Y` (gen_pcb.py and placement.py) |
-| 3 | **Lip:** how far up the component side the Pocket's lip covers (low parts only below) | 15 mm (y = 135) | `LIP_Y` (gen_pcb.py and placement.py) |
-| 4 | **Board thickness** the slot wants | 1.0 mm (Gekkio's GB boards) | `THICKNESS` |
-| 5 | **Pin 1 side:** VCC (pin 1) on the left, seen from the contact side with the fingers down | as Gekkio's footprint | `make_edge_fp.py` |
+| 1 | **Voltage switch:** how far above the tab base the left corner must stay at the tab's width | 10 mm; **measured: 10 mm from the case's bottom edge**, so this has margin | `NOTCH_H` |
+| 2 | **Seated depth:** how far from the insertion edge the board's back starts lying against the Pocket | 31 mm (y = 119); **measured: about 64 mm**, below | `SLOT_Y` (gen_pcb.py and placement.py) |
+| 3 | **Lip:** how far up the component side the Pocket's lip covers (low parts only below) | 15 mm (y = 135); **measured: about 10 mm**, 15 kept as the safer | `LIP_Y` (gen_pcb.py and placement.py) |
+| 4 | **Board thickness** the slot wants | 1.0 mm (Gekkio's GB boards); **the working rig: 0.85 mm board + 1.7 mm wall behind it**, below | `THICKNESS`, and the shell |
+| 5 | **Pin 1 side:** VCC (pin 1) on the left, seen from the contact side with the fingers down | as Gekkio's footprint; **confirmed** | `make_edge_fp.py` |
 
-**Open: how deep the slot is (2026-12-24).** A first caliper reading gives about 54 mm of the
-cartridge inside the Pocket, above which it stands clear of the Pocket's top. The point it was
-measured from is still to be settled, so `SLOT_Y` is unchanged. It matters for the layout: from the
-insertion edge or from anything higher, 54 mm puts the USB-C connector (its centre is 43 mm from
-the insertion edge) inside the recess, not above it.
+### Measured on a Pocket (2026-12-24), not yet in the layout
+
+Calipers, on the breakout board in its 3D-printed case, the rig that passed the link test:
+
+| What | Measured | The layout has |
+|---|---|---|
+| Switch corner, from the case's bottom edge | 10 mm | 18.6 mm from the insertion edge (`NOTCH_H` 10 above the tab base): more than needed, kept |
+| The Pocket's lip, from the case's bottom edge | about 10 mm | 15 mm from the insertion edge: kept, the safer figure |
+| The Pocket's top, from the case's bottom edge | about 64 mm (10 + 54), about a whole Game Boy cartridge | 31 mm |
+| Pin 1 (VCC), seen from the contacts with the fingers down | left | left |
+| The fingers and the parts | one face, toward the Pocket's back | the same |
+| Board thickness | 0.85 mm | 1.0 mm |
+| Case wall behind the board | about 1.7 mm | none in the recess |
+| Board and wall together, for the contacts to press properly | about 2.5 mm | 1.0 mm |
+
+The case's bottom edge stands a little past the contacts, so from the insertion edge the last figure
+for the Pocket's top is slightly under 64 mm. 64 is the safe side: it places parts a little higher.
+
+**What has to change in the next layout and shell:**
+
+1. **The recess line:** `SLOT_Y` = 86 (150 - 64). The top 18 mm or so of this 82 mm board stands clear
+   of the Pocket, so the antenna's 7 mm band already does.
+2. **USB-C** (centre at y = 107) and **the microSD** (y = 88.5) open to the sides, so they have to move
+   up above that line. The buttons and LEDs face the Pocket's open back and can stay in the recess.
+3. **A slightly taller board.** At 82 mm the two connectors do not quite fit between the antenna band and
+   the line, 11 mm for parts that need about 12.5 mm with a plug or card. About 6 mm more (88 mm,
+   24 mm clear of the Pocket) gives them 17 mm. Agreed as the direction: no taller than it needs.
+4. **A wall behind the board, inside the recess too.** The board does not lie flush against the
+   Pocket: without about 1.7 mm behind it, the contacts would not press. A 0.8 mm board with a 1.7 mm
+   wall repeats the rig that works (`THICKNESS` = 0.8); a 1.0 mm board would want 1.5 mm.
+5. **The shell's screws:** only the two top holes are above the new line.
+
+### After the re-route
 
 **Final pass, after the measurements and the re-route:** clear the DRC warnings left then.
 Today these are 2 dangling stitching vias and 2 silkscreen texts near the edge. Re-check the
@@ -329,11 +359,8 @@ renders and the shell anchors, and fit a printed blank.
 
 ## Before ordering boards
 
-1. **Edge** (the finger face and the 10 mm corner are checked, 2026-12-24): check pin 1 and the board thickness (1.0 mm, as Gekkio's GB
-   boards) against a GB cartridge in a Pocket. Measure where the Pocket's shell top falls on the
-   board (31 mm from the insertion edge is assumed), and how far up the component side the
-   Pocket's lip covers it (15 mm is assumed: only low parts below). Measure the voltage switch
-   and size the left corner's step for it (10 mm above the tab base is assumed).
+1. **Edge:** measured (2026-12-24, above). The layout still has to follow it: the recess line, the
+   connectors, the board's height and thickness.
 2. **Shell:** print a blank with the GBA-shaped corner first, and check that it seats fully and
    clears the voltage switch and the shoulder buttons (`case/README.md`).
 3. **Sourcing:** no LCSC code chosen yet for SN74LVC1G34DBVR, MCP73831T-2ACI/OT, TPS63001DRCR,
