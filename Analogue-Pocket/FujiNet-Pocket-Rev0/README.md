@@ -103,6 +103,8 @@ personality this board is to run. In order:
 2. fujinet-pc on the adapter: `fn_test.a78` passed.
 3. CONFIG mounted hosts and browsed them, and booted Five Card Stud (`fcs.a78`, 32K) from
    `apps.irata.online`. The game then fetched its table list over HTTPS.
+4. NetTerm 0.5.0 (openfpga-netterm), Mode FujiNet Modem on the same wiring: dialled a BBS and
+   got `CONNECT`, so the modem path works in the slot too.
 
 **What it settles for this board:** the pins, their directions, the idle level, the baud rate and
 the protocol, both ways, including a whole game pushed into the core.
