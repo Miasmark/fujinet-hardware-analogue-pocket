@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Re-render the draft shell after the layout has re-run (tools/gen_pcb.py writes board-anchors.scad):
-# the four STLs in stl/, and shell-front.png and shell-back.png (each part from outside and from
+# the four STLs in stl/ and all of them on one plate (FujiNet-Pocket-Shell-all.stl), and shell-front.png and shell-back.png (each part from outside and from
 # inside, side by side), and the fit drawing (drawing.py).  shell-parts.png (lid and plungers) is
 # left as it is.
 # Needs OpenSCAD 2021.01, and for the pictures xvfb-run (OpenSCAD draws them with OpenGL) and
@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 SCAD=FujiNet-Pocket-Shell.scad
-for p in front back lid plungers; do
+for p in front back lid plungers all; do
     openscad -q -o "stl/FujiNet-Pocket-Shell-$p.stl" -D "part=\"$p\"" "$SCAD"
 done
 command -v xvfb-run >/dev/null || { echo "render.sh: STLs done; no xvfb-run, pictures not redrawn"; exit 0; }

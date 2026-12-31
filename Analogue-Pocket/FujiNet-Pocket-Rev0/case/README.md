@@ -7,7 +7,9 @@ it has to respect.
 
 `FujiNet-Pocket-Shell.scad` (OpenSCAD 2021.01) builds three parts from `board-anchors.scad`, so it
 follows the board whenever the layout is re-run. Pick the part with `-D 'part="front"'`, `"lid"`,
-`"plungers"`, `"back"`, `"assembly"` or `"all"`; ready STLs are in `stl/`. `render.sh` re-renders the
+`"plungers"`, `"back"`, `"assembly"` or `"all"`; ready STLs are in `stl/`, one per part and
+`FujiNet-Pocket-Shell-all.stl` with every piece on one 163 x 94 mm plate, each in the print
+orientation below and flat on the bed (a slicer's "split to objects" separates them). `render.sh` re-renders the
 STLs and the two pictures below after the layout has re-run, and `drawing.py` the fit drawing.
 
 **Fit drawing:** `FujiNet-Pocket-Fit.pdf` (A3; print at 100 %, the 50 mm bar must measure 50 mm):
@@ -18,10 +20,10 @@ blank has not been fitted yet; fit one before ordering boards.
 
 | Part | What | Print |
 |---|---|---|
-| **front** | Walls round the board and a roof over the parts, 0.3 mm above the tallest. The roof is the battery shelf. On top: the battery bay. Below the lip: a low band, stopping just above the fingers. The USB-C (west) and microSD (east) windows, above the recess line. Guide collars for the two button plungers. Light-pipe holes (1.6 mm) over the three LEDs. The cell's lead slot over its pads. Bosses at the six holes: M2 pilots at the two above the recess (the top corners), locating pins at the four inside it, through the board and 1 mm into the back's wall. | Roof down; supports only under the side windows |
+| **front** | Walls round the board and a roof over the parts, 0.3 mm above the tallest. The roof is the battery shelf. On top: the battery bay. Below the lip: a low band, stopping just above the fingers. The USB-C (west) and microSD (east) windows, above the recess line. Guide collars for the two button plungers. Light-pipe holes (1.6 mm) over the three LEDs. The cell's lead slot over its pads. Bosses at the six holes: M2 pilots at the two above the recess (the top corners), locating pins at the four inside it, through the board and 1 mm into the back's wall. | Turned over, standing on the battery bay's rim (z 10.7, 5.5 mm above the roof): supports under the roof beside the bay and under the side windows |
 | **lid** | Closes the battery bay, with a locating lip. Its face has the label recess: 0.4 mm deep, 1.5 mm in from the edges, about 31 x 51 mm. | Face down |
 | **plungers** (2) | For the S3 reset and BOOT buttons. A 2.2 mm stem through a guide collar on the roof. A 4 mm flange under the roof keeps each one captive: fit them from inside before the board goes in. The top stands 0.6 mm above the collar, beside the battery bay's wall: press with a fingertip or nail, which also keeps them from being pressed by accident. | Standing on the stem's foot; the flange's 0.9 mm overhang needs no support |
-| **back** | The whole back. Inside the recess, a 1.7 mm wall right behind the board, down to the insertion edge (the tab's width below the front's band): board and wall together are 2.5 mm, what makes the slot's contacts press, as on the rig that passed the link test. Above the line, outside the Pocket, 2.7 mm, from 66 mm up (1 mm above the Pocket's top at 65 mm): two M2 counterbored holes, and 1.3 mm pockets under the USB-C's legs (about 1 mm proud) and the microSD's pegs. Blind holes for the front's four locating pins. | Outside down |
+| **back** | The whole back. Inside the recess, a 1.7 mm wall right behind the board, down to the insertion edge (the tab's width below the front's band): board and wall together are 2.5 mm, what makes the slot's contacts press, as on the rig that passed the link test. Above the line, outside the Pocket, 2.7 mm, from 66 mm up (1 mm above the Pocket's top at 65 mm): two M2 counterbored holes, and 1.3 mm pockets under the USB-C's legs (about 1 mm proud) and the microSD's pegs. Blind holes for the front's four locating pins. | Inside down: the inside is one flat face (outside down would leave the 1.7 mm wall 1 mm off the bed) |
 
 ![front, outside and inside](shell-front.png)
 

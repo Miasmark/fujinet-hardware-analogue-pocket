@@ -233,10 +233,15 @@ rotate([180 * flip, 0, 0]) mirror([0, 1, 0]) {
         color("OrangeRed") plungers();
         color("SlateGray", 0.8) back();
     }
+    // every piece on one plate, each in its print orientation and flat on z = 0, 5 mm or more
+    // apart (render.sh: stl/FujiNet-Pocket-Shell-all.stl):
+    //   front: turned over, standing on the battery bay's rim; the roof beside the bay needs supports
+    //   back: inside down (one flat face; outside down would leave the 1.7 mm wall 1 mm off the bed)
+    //   lid: face down; plungers: standing on the stem's foot
     if (part == "all") {
-        front();
-        translate([70, 0, 0]) translate([0, 0, -bay_top]) lid();
-        translate([140, 0, back_top_t]) back();
-        for (k = [0, 1]) translate([60 + 8 * k, -40, -plunger_z0]) plunger();
+        translate([2 * 100, 0, bay_top]) rotate([0, 180, 0]) front();          // x stays 72.6-127.4
+        translate([2 * 100 + 60, 0, 0]) rotate([0, 180, 0]) back();            // x 132.6-187.4
+        translate([312, 0, bay_top + lid_t]) rotate([0, 180, 0]) lid();      // x 192-226
+        translate([150, 0, -plunger_z0]) plungers();                           // x 231.7-235.7
     }
 }
