@@ -4,7 +4,7 @@
 # every severity, the firmware pin-map check, the BOM and the schematic PDF; with LAYOUT=1 also the
 # board (placement, routing, DRC with schematic parity) and its fab / shell outputs.  Needs KiCad 10
 # and Python 3; the board also KiCad's pcbnew Python module (PCBNEW_PYTHON, default /usr/bin/python3),
-# numpy, and Freerouting 2.4.1 on Java 25 (JAVA).  tools/harvest_symbols.py refreshes tools/symcache.sexpr from the installed KiCad
+# numpy and shapely, and Freerouting 2.4.1 on Java 25 (JAVA).  tools/harvest_symbols.py refreshes tools/symcache.sexpr from the installed KiCad
 # libraries; run it only when design.py takes a new stock symbol.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -23,6 +23,8 @@ if [ "${LAYOUT:-0}" = 1 ]; then
     ${PCBNEW_PYTHON:-/usr/bin/python3} tools/set_models.py
     bash tools/route_board.sh
     ${PCBNEW_PYTHON:-/usr/bin/python3} tools/export_fab.py   # gerbers, drill, positions, STEP, renders
+    python3 tools/jlc_cpl.py                                 # JLC's CPL, rotations and centres corrected per part number
+    ${PCBNEW_PYTHON:-/usr/bin/python3} tools/check_sheet.py  # docs/check-before-ordering.pdf: real size, what to meter, first power-up
 fi
 rm -f FujiNet-Pocket-Rev0.kicad_prl
 echo "build_all: done"

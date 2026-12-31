@@ -781,6 +781,9 @@ def main():
     board.append(text('FujiNet Pocket Rev0', 100.0, 134.4, 'F.SilkS', 1.0))
     board.append(text('github.com/FujiNetWIFI', XC, 137.4, 'B.SilkS', 1.0, mirror=True))
     board.append(text('CERN-OHL-W-2.0  FujiNet Pocket Rev0', XC, 139.4, 'B.SilkS', 0.8, mirror=True))
+    # the edge's orientation on the back too (the front's 1 and 32 are the edge footprint's)
+    for lab, x in (('1', 100 + EG.pin_x(1)), ('32', 100 + EG.pin_x(32))):
+        board.append(text(lab, x, EDGE_FP_Y - 4.5, 'B.SilkS', 1.0, mirror=True))
     board.append(['embedded_fonts', 'no'])
     open(PCB, 'w').write(dump(board) + '\n')
     print('placed %d parts -> %s' % (len(D.PARTS), os.path.basename(PCB)))

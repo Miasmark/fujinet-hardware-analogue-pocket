@@ -1,0 +1,19 @@
+FujiNet Pocket Rev0 - NOT FOR ORDER (2026-12-31)
+
+These files passed the board check in ../docs/BOARD_CHECK.md, but are not cleared for ordering:
+
+Checked:
+  - copper traced from these Gerbers against the schematic: 0 shorts, 0 opens (cut / short tests caught)
+  - DRC 0 errors, 0 unconnected, 0 parity; ERC 0; firmware pin map matches
+  - the files rebuild identically from the saved project
+  - teardrops added; JLC placement file with per-part rotations (FujiNet-Pocket-Rev0-cpl-jlc.csv)
+
+Open before ordering:
+  1. USB D+/D- ESD diodes (D3, D4, 80 pF each) to be changed for a low-capacitance part
+  2. SS34 leakage into VBUS with the cell only (R16 4.7k): review, measure on the first board
+  3. Out of stock at LCSC: ESP32-S3-WROOM-1-N16R8, 22 uF 0805, 1 uF 0603; no LCSC code yet for
+     D1, L1, U1/U2, U6, U7
+  4. A printed blank shell not yet fitted in a Pocket
+  5. The owner's own look over the copper and JLC's placement preview
+
+Remove this file only when the owner says so.

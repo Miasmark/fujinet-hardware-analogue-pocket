@@ -1,0 +1,85 @@
+# FujiNet Pocket Rev0: board check (2026-12-31)
+
+**Ready for your own checks, not for ordering yet.** The copper, the order files and the rules
+pass. Before boards are ordered: the USB data lines' ESD diodes should change, three parts are out
+of stock at LCSC and five have no LCSC code, and the printed blank has not been fitted.
+
+The board checked: 51.4 x 92 mm, 0.8 mm, 4 layers, as `tools/build_all.sh` (LAYOUT=1) generates it
+from commit 8ff150b plus this check's additions (teardrops, the JLC placement file, the back
+silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by hand.
+
+## The checks
+
+| # | Check | Result |
+|---|---|---|
+| 1 | Netlist against the intended circuit, written separately from the data sheets (below) | 64 parts, 273 pins, 113 nets. No single-pin net; 72 pins unconnected on purpose (28 unused cartridge pins, SBU1/2, 2 buffer NC, 22 S3 GPIOs incl. the octal-PSRAM IO35-37 and the IO3/45/46 straps, 16 CP2102N GPIO/status pins) |
+| 1 | ERC (all severities) | 0 |
+| 1 | Pin map: `firmware/pocket.h`, openFPGA-7800 `docs/FUJINET_POCKET_DEVICE.md` | match (pin 5 = core TX -> IO17 UART1 RX; IO18 -> pin 31 = core RX; 32 GND; 1 sense only). UART1 RX / TX swapped in a copy: `check_pins.py` fails, as it should |
+| 1 | Undriven nets (Pocket off, USB in; S3 in reset / bootloader; cell flat; USB absent) | each has a defined level: RXB_IN, LINK_TX, PWR_EN 100k down; EN 10k up; IO0 internal up; SD lines 10k up; Q1's gate via R16; CART_VCC floats with the Pocket off and feeds only U2 (Ioff) and D8's anode. See finding 2 for VBUS with the cell only |
+| 1 | Straps and dual-purpose pins | IO0 (BOOT button), IO3/45/46 unconnected (defaults: 3.3 V flash), IO35-37 unused (PSRAM); IO39-42 (JTAG pins) used for the microSD: free with USB-JTAG, the default |
+| 1 | Wrong plug | USB-C is reversible. The cartridge only goes in one way inside the shell; a bare board flipped would put the Pocket's 3.3 V onto GND through U2's protection diode and press the voltage switch: never insert a bare board. The cell has no reverse-polarity protection (sheet: meter J4 before soldering) |
+| 2 | Footprints against JLC's (EasyEDA) footprint for the same LCSC part, pad by pad | 21 part numbers matched, RMS 0.00-0.20 mm (0603/0805, LEDs, SOD-523, SMA, SOT-23, SC-70-6, 4x0603 array, TF-015 13 pads, USB-C 8, ESP32-S3 41, QFN-28 29). TS-1187A: same geometry, different numbering (see finding 6). Not matched (no LCSC code): TPS63001 DRC0010J, MCP73831 SOT-23-5, 74LVC1G34 SOT-23-5, SWPA4030 inductor, green LED; these are KiCad stock footprints, not compared with the maker's PDF here |
+| 2 | Sizes the layout assumes about the Pocket | measured on a Pocket against `case/FujiNet-Pocket-Fit.pdf` (2026-12-31): all ten clearances look right |
+| 3 | Planes (zones filled, from the Gerbers) | In1 GND one island, In2 +3V3 one island, no merged slots; signals on F/B have the GND plane under them |
+| 3 | Supplies: narrowest track, vias | VBUS 0.30-0.40 mm, 6 vias; VSYS 0.30 mm, 43 mm, no vias (70 mOhm by calculation, 42 mV at 0.6 A); VBAT 0.50 mm; CART_VCC 0.40 mm; +3V3 plane plus 23 vias; GND plane plus 248 vias |
+| 3 | Decoupling, pin to capacitor (straight line) | 2.4-5 mm, ground via within 0.9-1.2 mm of each capacitor's ground pad. C6 (microSD supply) is 14 mm from the socket's VDD pin, over the +3V3 plane (finding 5) |
+| 3 | TPS63001 | L1 3.1 mm to L1 / L2 pins, both input and output capacitors 2.4 mm, PGND 3.9 mm; FB tied to VOUT inside the pre-route (fixed 3.3 V part); switch nodes 3.3 mm, no vias |
+| 3 | Vias in pads | only the ground vias in the QFN and VSON exposed pads (intended) |
+| 4 | Teardrops | 138 added (F.Cu 78, B.Cu 60) by `tools/teardrops.py`; none where the via is in its own net's pour (52) or there was no room at full clearance (19). Tracks, vias and pads unchanged (1,143 items compared); DRC still 0 |
+| 5 | Rules against JLCPCB (4-layer: 0.09 mm track and gap, 0.2 mm via hole, 0.45 mm via) | the board's are 0.15 mm, 0.15 mm, 0.2 / 0.45 mm (the via at JLC's stated minimum) |
+| 5 | DRC, zones refilled, schematic parity | 0 errors, 0 unconnected, 0 parity. Warnings: 2 x silkscreen of J2 past the board edge (the fab clips it), 2 x dangling via (the UART0 escapes' B.Cu side, their lines finished on F.Cu) |
+| 5 | Room for the plugs | the fit drawing: USB-C plug 3.3 mm, microSD window 0.8 mm clear of the Pocket's 65 mm top |
+| 6 | Order package | 4 copper, 2 mask, 2 paste, 2 silk, outline, PTH (325 vias, 12 module vias, 4 USB-C slots) and NPTH (6 x 2.2 shell holes, microSD and USB-C pegs), drill maps, job file |
+| 6 | Copper traced from the Gerbers against the schematic | 292 pads on 113 nets: 0 shorts, 0 opens, every pad on copper (`checks/gtrace.py`; layers rasterised at 40 px/mm and joined at the drill hits). In a copy, one track cut and one short added: both caught |
+| 6 | Rebuilt from the saved project | all 16 Gerber / drill files and the position file identical apart from dates |
+| 7 | Against the 82 mm board (13d9188) | meant to change: the outline, SLOT_Y, the connectors' and buttons' places, thickness, holes, the shell. The schematic is unchanged: no pad changes net; the only footprint change is the edge's description. Every net's copper changed (re-placed and re-routed) |
+| 8 | Silkscreen | revision on the front ("FujiNet Pocket Rev0"); 1 / 32 at the fingers on both faces now; no text over pads (`fix_silk`, 0 left). References hidden for lack of room: J1, R8, U7 |
+| 9 | Stock and price (LCSC, 2026-12-31) | see finding 3. 1-off prices: ESP32-S3-WROOM-1-N16R8 $5.63, CP2102N $1.80, USB-C $0.19, TF-015 $0.13 |
+| 9 | JLC placement | `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv` (`tools/jlc_cpl.py`): rotations +180 for the red LEDs, SOT-23s and UMH3N, +270 for the array; centre offsets for USB-C (1.57 mm) and the module (3.63 mm). LED and SS34 polarity compared by eye: cathode on pad 1 in both libraries |
+| 10 | Edge | fingers end 1.0 mm (pins 1, 32) and 1.5 mm from the insertion edge; no inner copper or vias in the tab. A 30 or 45 degree bevel takes 0.4-0.7 mm at 0.8 mm (calculation): fine. 20 degrees (about 1.1 mm) would reach pins 1 and 32: do not choose it |
+| 10 | 5 V on the cart rail | only if the voltage switch were pressed (the shell prevents it): U2 (LVC, 5.5 V max) survives but its input threshold rises above the S3's 3.3 V, U1's input is 5 V tolerant, the regulator's EN (7 V max) is fine |
+| 11 | Real-size sheet | `docs/check-before-ordering.pdf`: outline, fingers, connectors, holes, the Pocket's lines, a 50 mm bar, what to meter, first power-up |
+
+## Findings
+
+1. **USB D+ / D- ESD (D3, D4: ESD5Z5.0T1G) is 80 pF max each** (onsemi's table, 0 V, 1 MHz). USB 2.0
+   full speed is specified with 50 pF of load for its edge rates; 80 pF per line slows the CP2102N's
+   edges past that. Change D3 and D4 for a low-capacitance USB TVS (a 2-line array of a few pF);
+   keep the ESD5Z on VBUS (D5). Should change before ordering.
+2. **D7 (SS34) leaks back into the VBUS node with only the cell connected.** R16 (4.7k) holds that
+   node down, D8 carries it to PWR_EN. By calculation: tens of uA at room temperature gives under
+   0.2 V, fine; hot, the SS34's leakage rises tenfold and more and PWR_EN can approach the
+   TPS63001's 0.4 V low limit, so the device could half-wake on its cell. Options: R16 to 1k
+   (5 mA from USB while plugged), or a lower-leakage diode. Measure on the first board (sheet,
+   power-up step 5); a calculation, not a measurement.
+3. **Parts:** at LCSC on 2026-12-31 these show 0 in stock: ESP32-S3-WROOM-1-N16R8 (C2913202),
+   CL21A226MAQNNNE 22 uF 0805 (C45783), CL10A105KB8NNNC 1 uF 0603 (C15849). JLC's assembly stock is
+   separate: check there. Any ESP32-S3-WROOM-1 variant fits the pin map (IO35-37 are left free for
+   octal PSRAM); keep 16 MB flash if the firmware needs it. No LCSC code yet: D1 (green LED),
+   L1, U1 / U2, U6, U7 (LCSC's search refused automated queries, so none were chosen here).
+4. **Silkscreen:** R8, U7 and J1 have no reference on the board (no room); J2's outline runs past
+   the edge (clipped by the fab).
+5. **C6 (microSD supply, 10 uF)** sits 14 mm from the socket's VDD pin. It works through the +3V3
+   plane; nearer the socket would be better at the next revision.
+6. **TS-1187A pairing:** the footprint pairs the top pads (1) and the bottom pads (2). If the switch
+   pairs them the other way, RST or BOOT is shorted to GND and the S3 never starts. Check XKB's
+   drawing, and meter it on the first board (sheet).
+7. Open from before: the microSD card-detect polarity; the inductor's saturation current against
+   the TPS63001's current limit.
+
+## Left for you
+
+- Fit a printed blank in a Pocket (the fit drawing's ten clearances are measured; the seat, the
+  voltage switch and the contacts pressing are not).
+- Print `docs/check-before-ordering.pdf` at 100 % and lay the parts on it.
+- Look over the copper and JLC's placement preview with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`.
+- ERC and DRC once more in KiCad itself.
+- Choose the missing LCSC codes and the USB TVS (finding 1).
+- On the first board: the meter list and the power-up list on the sheet.
+
+## Not checked
+
+- Footprints for the five parts without an LCSC code against their makers' drawings.
+- Signal integrity beyond rules (USB is full speed only; no clocks leave the module).
+- Thermal behaviour, and anything that needs a real board: every result above is from the files,
+  a calculation or a script.

@@ -313,6 +313,9 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
      - the GND finger's stub.
   2. Freerouting routes the rest.
   3. The 7800 board's finisher closes what is left; stitching vias tie the GND pours to In1.
+  4. `tools/teardrops.py` adds teardrops where tracks meet vias and through-hole pins, keeping the
+     full clearance (shortened, slimmed or left out where one does not fit; none inside the
+     via's own pour). 138 on this board.
 - **Outputs** (`tools/export_fab.py`): `exports/`
   - gerbers and drill;
   - the front position file;
@@ -381,6 +384,10 @@ renders and the shell anchors, and fit a printed blank.
 
 ## Before ordering boards
 
+The board check of 2026-12-31 is in `docs/BOARD_CHECK.md`; `exports/NOT_FOR_ORDER.txt` lists what is
+still open. The bench sheet `docs/check-before-ordering.pdf` (real size) has the meter and first
+power-up lists.
+
 1. **Edge:** measured (2026-12-24, above), and the layout follows it: the recess line, the
    connectors, the board's height and thickness, the wall behind it.
 2. **Shell:** the ten clearances on the fit drawing (`case/FujiNet-Pocket-Fit.pdf`) were measured
@@ -400,7 +407,8 @@ renders and the shell anchors, and fit a printed blank.
    - the 4-layer, 0.8 mm stack;
    - hard gold on the fingers, with a bevel;
    - the 0.45 / 0.2 mm vias;
-   - JLCPCB's placement preview (no CPL rotation corrections are made for this board yet).
+   - JLCPCB's placement preview, with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`: rotations and centres
+     corrected per part number against JLC's own footprints (`tools/jlc_cpl.py`).
 8. **Compile `pocket.h`** in fujinet-firmware; offer the pin map upstream once a board has run.
 9. **Silkscreen:** the link to github.com/FujiNetWIFI is on the back, as this repository's notice
    requires.
@@ -418,7 +426,11 @@ renders and the shell anchors, and fit a printed blank.
 | `tools/make_cell_step.py` | The cell's stand-in 3D model (a 30 x 50 x 4 mm box at shelf height, STEP written by hand). |
 | `tools/placement.py`, `tools/gen_pcb.py` | Where every part goes; the board generator (outline, holes, planes, keep-outs, the pre-routes, the shell anchors). |
 | `tools/fanout.py`, `route.py`, `finish_route.py`, `drc_fix.py`, `tidy_tracks.py`, `stitch_gnd.py`, `check_vias.py`, `fix_silk.py`, `fill_zones.py`, `set_models.py`, `route_board.sh` | Plane fan-out, Freerouting, the finisher and clean-up (FujiNet-7800-Rev0's). |
+| `tools/teardrops.py` | Teardrops on vias and through-hole pins (route_board.sh). |
 | `tools/export_fab.py` | Gerbers, drill, positions, STEP, renders. |
+| `tools/jlc_cpl.py` | JLC's placement file, rotations and centres corrected per part number. |
+| `tools/check_sheet.py` | `docs/check-before-ordering.pdf`: real size, what to meter, first power-up. |
+| `docs/BOARD_CHECK.md` | The board check before ordering (2026-12-31). |
 | `FujiNet-Pocket-Rev0.kicad_pcb` | The board (generated). |
 | `case/` | The draft shell (`FujiNet-Pocket-Shell.scad`, STLs in `case/stl/`), its notes, and the board's anchors for it. |
 | `3d/` | The 3D models (FujiNet-7800-Rev0's set, plus the cell's stand-in). |
