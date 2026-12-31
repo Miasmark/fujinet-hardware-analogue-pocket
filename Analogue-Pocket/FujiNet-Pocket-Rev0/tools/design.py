@@ -90,7 +90,7 @@ MFR = {'CC0603KRX7R9BB104': 'YAGEO', 'CL10A106KP8NNNC': 'Samsung Electro-Mechani
        'CL21A226MAQNNNE': 'Samsung Electro-Mechanics', 'TS-1187A-B-A-B': 'XKB Connection',
        'BAT54C,215': 'Nexperia', '4D03WGJ0103T5E': 'UNI-ROYAL', 'KT-0603R': 'Hubei KENTO Elec',
        'KT-0603G': 'Hubei KENTO Elec', 'ESP32-S3-WROOM-1-N16R8': 'Espressif', 'TF-015': 'SOFNG',
-       'TYPE-C-31-M-12': 'Korean Hroparts Elec', 'ESD5Z5.0T1G': 'onsemi',
+       'TYPE-C-31-M-12': 'Korean Hroparts Elec', 'ESD5Z5.0T1G': 'onsemi', 'TPD1E10B06DYAR': 'Texas Instruments',
        'CP2102N-A02-GQFN28R': 'Silicon Labs', 'UMH3N': 'Jiangsu Changjing (JSCJ)',
        'AO3401A': 'Alpha & Omega Semiconductor', 'SS34': 'MDD (Microdiode Semiconductor)',
        'SN74LVC1G34DBVR': 'Texas Instruments', 'MCP73831T-2ACI/OT': 'Microchip',
@@ -233,9 +233,15 @@ add('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C', FP('USB_C_Receptacle_
     mpn='TYPE-C-31-M-12', lcsc='C165948', desc='charging + S3 programming', key='J_USB')
 R('5.1k', 'CC1', 'GND', desc='UFP Rd', key='R_CC1')
 R('5.1k', 'CC2', 'GND', desc='UFP Rd', key='R_CC2')
-for n, k in (('UBRG_DP', 'D_ESDP'), ('UBRG_DM', 'D_ESDM'), ('VBUS', 'D_ESDV')):
-    add('D', 'Diode:ESD5Zxx', 'ESD5Z5.0T1G', FP('D_SOD-523'), {1: n, 2: 'GND'},
-        mpn='ESD5Z5.0T1G', lcsc='C82044', desc='ESD', key=k)
+# VBUS: ESD5Z5.0T1G (80 pF max, harmless on a supply).  D+/D-: TPD1E10B06 in the same SOD-523,
+# bidirectional, 12 pF typ (TI data sheet) -- the ESD5Z's 80 pF max on each data line was too
+# much for full-speed USB.
+# (added in this order so the references stay D3 = D+, D4 = D-, D5 = VBUS)
+for n, k in (('UBRG_DP', 'D_ESDP'), ('UBRG_DM', 'D_ESDM')):
+    add('D', 'Device:D_TVS', 'TPD1E10B06', FP('D_SOD-523'), {1: n, 2: 'GND'},
+        mpn='TPD1E10B06DYAR', lcsc='C3712135', desc='ESD 12pF bidir', key=k)
+add('D', 'Diode:ESD5Zxx', 'ESD5Z5.0T1G', FP('D_SOD-523'), {1: 'VBUS', 2: 'GND'},
+    mpn='ESD5Z5.0T1G', lcsc='C82044', desc='ESD', key='D_ESDV')
 C('1uF', 'VBUS', desc='VBUS decoupling at the connector', key='C_VBUS')
 C('100nF', 'VBUS', desc='VBUS HF decoupling at the connector', key='C_VBUSHF')
 cp = {i: NC for i in range(1, 30)}

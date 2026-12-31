@@ -28,6 +28,7 @@ STOCK = {
     '74xGxx': ['74LVC1G34'],                      # link buffers
     'Connector_Generic': ['Conn_01x02'],          # the cell
     'power': ['+BATT', '+VSW'],                   # VBAT, VSYS
+    'Device': ['D_TVS'],                          # USB data ESD (bidirectional)
 }
 # symbols of the 7800 board's cache this board keeps
 KEEP = {'Connector:TestPoint', 'Connector:USB_C_Receptacle_USB2.0_16P', 'Device:C', 'Device:L', 'Device:LED',

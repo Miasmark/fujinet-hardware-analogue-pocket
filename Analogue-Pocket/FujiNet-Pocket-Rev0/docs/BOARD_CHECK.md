@@ -1,8 +1,9 @@
 # FujiNet Pocket Rev0: board check (2026-12-31)
 
 **Ready for your own checks, not for ordering yet.** The copper, the order files and the rules
-pass. Before boards are ordered: the USB data lines' ESD diodes should change, three parts are out
-of stock at LCSC and five have no LCSC code, and the printed blank has not been fitted.
+pass, and the USB data lines' ESD diodes are now low-capacitance parts. Before boards are ordered:
+three parts are out of stock at LCSC and five have no LCSC code, and the printed blank has not
+been fitted (the real-size paper print fits).
 
 The board checked: 51.4 x 92 mm, 0.8 mm, 4 layers, as `tools/build_all.sh` (LAYOUT=1) generates it
 from commit 8ff150b plus this check's additions (teardrops, the JLC placement file, the back
@@ -42,10 +43,15 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
 
 ## Findings
 
-1. **USB D+ / D- ESD (D3, D4: ESD5Z5.0T1G) is 80 pF max each** (onsemi's table, 0 V, 1 MHz). USB 2.0
-   full speed is specified with 50 pF of load for its edge rates; 80 pF per line slows the CP2102N's
-   edges past that. Change D3 and D4 for a low-capacitance USB TVS (a 2-line array of a few pF);
-   keep the ESD5Z on VBUS (D5). Should change before ordering.
+1. **USB D+ / D- ESD: done.** D3 and D4 were ESD5Z5.0T1G, 80 pF max each (onsemi's table, 0 V,
+   1 MHz), more than full-speed USB's 50 pF load. They are now TI TPD1E10B06DYAR (LCSC C3712135,
+   17,745 in stock at $0.157 on 2026-12-31): bidirectional, 12 pF typical, 14 V clamp, in the same
+   SOD-523 footprint and pads. Rebuilt: pads, mask, paste, silkscreen and drills unchanged; the
+   re-route moved a few track segments away from the diodes; ERC 0, DRC 0 / 0 / 0, check_pins
+   pass, copper re-traced from the new Gerbers: 0 shorts, 0 opens. JLC's footprint for it matches
+   KiCad's at 0 degrees (pads at +-0.75 against +-0.70 mm). D5 on VBUS stays ESD5Z5.0T1G.
+   Alternatives looked at: ST USBLC6-2SC6 (C7519, about 3 pF, SOT-23-6: would need the hand route
+   redone) and ElecSuper's TPD1E10B06DYAR(ES) clone (C46970792, 4.5 pF, 5,360 in stock).
 2. **D7 (SS34) leaks back into the VBUS node with only the cell connected.** R16 (4.7k) holds that
    node down, D8 carries it to PWR_EN. By calculation: tens of uA at room temperature gives under
    0.2 V, fine; hot, the SS34's leakage rises tenfold and more and PWR_EN can approach the
@@ -71,10 +77,11 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
 
 - Fit a printed blank in a Pocket (the fit drawing's ten clearances are measured; the seat, the
   voltage switch and the contacts pressing are not).
-- Print `docs/check-before-ordering.pdf` at 100 % and lay the parts on it.
+- `docs/check-before-ordering.pdf` printed at 100 %: the paper fits as expected (2026-12-31). Lay
+  the parts themselves on it when they arrive.
 - Look over the copper and JLC's placement preview with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`.
 - ERC and DRC once more in KiCad itself.
-- Choose the missing LCSC codes and the USB TVS (finding 1).
+- Choose the missing LCSC codes (finding 3).
 - On the first board: the meter list and the power-up list on the sheet.
 
 ## Not checked
