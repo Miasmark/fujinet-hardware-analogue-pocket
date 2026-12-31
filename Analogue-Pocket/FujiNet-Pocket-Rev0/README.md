@@ -414,7 +414,8 @@ power-up lists.
    - hard gold on the fingers, with a bevel;
    - the 0.45 / 0.2 mm vias;
    - JLCPCB's placement preview, with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`: rotations and centres
-     corrected per part number against JLC's own footprints (`tools/jlc_cpl.py`).
+     corrected per part number against JLC's own footprints (`tools/jlc_cpl.py`). Looked over
+     (2026-12-31): every pin-1 and polarity mark matches (`docs/BOARD_CHECK.md`, finding 9).
 8. **Compile `pocket.h`** in fujinet-firmware; offer the pin map upstream once a board has run.
 9. **Silkscreen:** the link to github.com/FujiNetWIFI is on the back, as this repository's notice
    requires.

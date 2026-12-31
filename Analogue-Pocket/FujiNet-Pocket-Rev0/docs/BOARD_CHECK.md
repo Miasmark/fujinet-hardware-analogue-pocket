@@ -5,8 +5,9 @@ pass, the USB data lines' ESD diodes are now low-capacitance parts, R16 is 1k, a
 an LCSC code (in stock at JLC, per the owner). A polarity error in JLC's placement file for the red
 LEDs was found and fixed (finding 8). The inductor, the microSD card detect, the switch pairing
 and the SS34 leakage are checked against their data sheets (findings 2, 6, 7). Before boards are
-ordered: the placement preview wants the owner's look. A printed blank shell is deferred (no
-printer for now); the real-size paper print and the ten clearances fit.
+ordered: nothing from the files; the owner has looked at JLC's placement preview (finding 9).
+A printed blank shell is deferred (no printer for now); the real-size paper print and the ten
+clearances fit.
 
 The board checked: 51.4 x 92 mm, 0.8 mm, 4 layers, as `tools/build_all.sh` (LAYOUT=1) generates it
 from commit 8ff150b plus this check's additions (teardrops, the JLC placement file, the back
@@ -101,6 +102,12 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    `tools/jlc_cpl.py` now says so. The other polarised two-pad parts (KT-0603G, SS34, ESD5Z) have
    the cathode on pad 1 in both libraries; TPD1E10B06 is bidirectional. Look at the LEDs and
    diodes in JLC's preview all the same.
+9. **Placement preview:** JLC's placement preview (the owner's screenshot, 2026-12-31) checked part by part: every pin-1 mark
+   (U1-U7, Q1, D8, the module) on KiCad's pad 1; the LEDs' "+" at the top (anode; cathode, pad 1, at
+   the bottom), D5's cathode at the bottom, D7's "-" on the left (pad 1); D3/D4 bidirectional; the
+   switches, inductor, array and microSD on their pads. The USB-C sits about 1 mm past the west edge
+   in both JLC's and KiCad's renders (its mouth at the edge, by design); its pins on the pads want a
+   zoomed look in the preview.
 
 ## Left for you
 
@@ -108,7 +115,8 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
   voltage switch and the contacts pressing are not).
 - `docs/check-before-ordering.pdf` printed at 100 %: the paper fits as expected (2026-12-31). Lay
   the parts themselves on it when they arrive.
-- Look over the copper and JLC's placement preview with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`.
+- Zoom in on the USB-C in JLC's preview: its pins on the pads (finding 9). The rest of the preview
+  matches the board.
 - ERC and DRC once more in KiCad itself.
 - On the first board: the meter list and the power-up list on the sheet.
 

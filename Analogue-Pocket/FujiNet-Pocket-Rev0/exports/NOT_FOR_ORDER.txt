@@ -11,8 +11,9 @@ Checked:
 Open before ordering:
   1. A printed blank shell: deferred by the owner (no 3D printer for now); the real-size paper
      print and the fit drawing's ten clearances fit
-  2. The owner's own look over the copper and JLC's placement preview (LEDs and diodes especially:
-     the red LEDs' rotation was corrected, see BOARD_CHECK.md finding 8)
+  2. JLC's placement preview: looked over by the owner (2026-12-31); every pin-1 and polarity mark
+     matches the board (BOARD_CHECK.md finding 9). A zoomed look at the USB-C's pins on their
+     pads is left.
 
 Done since the check: USB D+/D- ESD diodes D3, D4 changed to TPD1E10B06DYAR (12 pF typ, same
 footprint and pads); R16 4.7k -> 1k against the SS34's leakage with the cell only (still to
