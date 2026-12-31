@@ -343,6 +343,7 @@ Calipers, on the breakout board in its 3D-printed case, the rig that passed the 
 | Switch corner, from the case's bottom edge | 10 mm | 18.6 mm from the insertion edge (`NOTCH_H` 10 above the tab base): more than needed, kept |
 | The Pocket's lip, from the case's bottom edge | about 10 mm | 15 mm from the insertion edge: kept, the safer figure |
 | The Pocket's top, from the case's bottom edge | about 64 mm (10 + 54), about a whole Game Boy cartridge | 64 mm (y = 86) |
+| The Pocket's top, its full height from the insertion edge | about 65 mm | the back's 2.7 mm part starts at 66 mm; the microSD window's lower edge is at 64.8 mm (see the fit drawing, item 1) |
 | Pin 1 (VCC), seen from the contacts with the fingers down | left | left |
 | The fingers and the parts | one face, toward the Pocket's back | the same |
 | Board thickness | 0.85 mm | 0.8 mm |
@@ -365,7 +366,8 @@ for the Pocket's top is slightly under 64 mm. 64 is the safe side: it places par
 4. **0.8 mm board** (`THICKNESS`), with the shell's 1.7 mm wall behind it in the recess too
    (`BACK_WALL`, `case/`): 2.5 mm together, as the rig.
 5. **The shell's fastening:** two M2 screws from the back at the two top holes, the only ones above
-   the line; the back is 2.7 mm thick there, room for the counterbores and for pockets under the
+   the line; the back is 2.7 mm thick from 66 mm up (1 mm above the Pocket's full top, 65 mm), room
+   for the counterbores and for pockets under the
    USB-C's legs (about 1 mm proud) and the microSD's pegs. The four holes in the recess take the
    front's locating pins, which go on into blind holes in the wall. No screw in the recess: the
    wall is 1.7 mm and slides on the Pocket.

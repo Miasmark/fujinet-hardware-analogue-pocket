@@ -75,7 +75,8 @@ screw_d  = 2.4;     // M2 clearance through the back
 head_d   = 4.2;     // M2 pan head counterbore
 head_h   = 1.4;
 back_top_t = 2.7;   // the back above slot_y (outside the Pocket): room for the counterbores
-back_end_clr = 1.0; // the thick part stops this far above slot_y
+back_end_clr = 2.0; // the thick part stops this far above slot_y: the Pocket's full top measures
+                    // 65 mm from the insertion edge (slot_y is 64), so the step clears it by 1 mm
 relief_d = 1.3;     // pockets for leads and pegs through the board (USB-C legs ~1 mm proud)
 relief_min = 0.5;   // wall left under a pocket
 usb_win  = [9.6, 3.8];   // USB-C window in the west wall: along y, along z (from the board's front - 0.2)
