@@ -246,7 +246,7 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
 
 ![front](docs/board-top.png) ![back](docs/board-bottom.png)
 
-- **Size and stack:** 51.4 x 91 mm, 0.8 mm thick, 4 layers:
+- **Size and stack:** 51.4 x 92 mm, 0.8 mm thick, 4 layers:
   - F.Cu: signals and a GND pour;
   - In1: GND plane;
   - In2: +3V3 plane;
@@ -260,8 +260,8 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
   case's bottom edge, so this has margin.
 - **The Pocket's cartridge recess** (measured on a Pocket, 2026-12-24; both lines drawn on the
   board's Fab layers):
-  - **The line:** 64 mm from the insertion edge (`SLOT_Y` = 86). Below it the board is in the
-    recess; the top 27 mm stand clear of the Pocket.
+  - **The line:** 65 mm from the insertion edge (`SLOT_Y` = 85), the Pocket's top with its side
+    walls. Below it the board is in the recess; the top 27 mm stand clear of the Pocket.
   - **Back:** the board does not lie against the Pocket. The shell's 1.7 mm wall is behind it in
     the recess, down to the insertion edge: board and wall, about 2.5 mm, make the contacts press.
     Nothing is placed on the back.
@@ -278,11 +278,11 @@ See `docs/NET_CORES_SCOPING.md`, section 2.
 - **In the recess, on the front:** the reset and BOOT buttons and the three LEDs down the west
   side (they face the Pocket's open back); below the module, the charger and power path, the
   TPS63001, the CP2102N.
-- **Why 91 mm:** a USB-C plug's overmold is up to 12.35 mm wide and the shell's microSD window
-  12.4 mm. An 88 mm board gives them 17.45 mm between the band and the line, enough for the two
+- **Why 92 mm:** a USB-C plug's overmold is up to 12.35 mm wide and the shell's microSD window
+  12.4 mm. An 89 mm board gives them 17.45 mm between the band and the line, enough for the two
   connectors alone; but the TF-015's courtyard is 17.5 mm across, so the top screw holes, above
-  the connectors by the corners, need about 90.4 mm. At 91 mm the plug's overmold spans y 70.3 to
-  82.7 and the card window 72.8 to 85.2, against the line at 86.
+  the connectors by the corners, need about 91.4 mm. At 92 mm the plug's overmold spans y 69.3 to
+  81.7 and the card window 71.8 to 84.2, against the line at 85: 3.3 and 0.8 mm clear.
 - **The battery, on a shelf in the shell:**
   - the cell lies over the components, on a shelf whose top face is 4.4 mm above the board. The
     tallest parts under it are the module and USB-C, at 3.1-3.2 mm.
@@ -329,7 +329,7 @@ measured (below) and in the layout.
 | # | Measure | In the layout | Setting |
 |---|---|---|---|
 | 1 | **Voltage switch:** how far above the tab base the left corner must stay at the tab's width | 10 mm; **measured: 10 mm from the case's bottom edge**, so this has margin | `NOTCH_H` |
-| 2 | **Seated depth:** how far from the insertion edge the board is in the Pocket's recess | **64 mm (y = 86), measured** | `SLOT_Y` (gen_pcb.py and placement.py) |
+| 2 | **Seated depth:** how far from the insertion edge the board is in the Pocket's recess | **65 mm (y = 85), measured** | `SLOT_Y` (gen_pcb.py and placement.py) |
 | 3 | **Lip:** how far up the component side the Pocket's lip covers (low parts only below) | 15 mm (y = 135); **measured: about 10 mm**, 15 kept as the safer | `LIP_Y` (gen_pcb.py and placement.py) |
 | 4 | **Board thickness** the slot wants | **0.8 mm, with the shell's 1.7 mm wall behind it** (the working rig: 0.85 mm + 1.7 mm) | `THICKNESS`, `BACK_WALL`, and the shell |
 | 5 | **Pin 1 side:** VCC (pin 1) on the left, seen from the contact side with the fingers down | as Gekkio's footprint; **confirmed** | `make_edge_fp.py` |
@@ -342,31 +342,31 @@ Calipers, on the breakout board in its 3D-printed case, the rig that passed the 
 |---|---|---|
 | Switch corner, from the case's bottom edge | 10 mm | 18.6 mm from the insertion edge (`NOTCH_H` 10 above the tab base): more than needed, kept |
 | The Pocket's lip, from the case's bottom edge | about 10 mm | 15 mm from the insertion edge: kept, the safer figure |
-| The Pocket's top, from the case's bottom edge | about 64 mm (10 + 54), about a whole Game Boy cartridge | 64 mm (y = 86) |
-| The Pocket's top, its full height from the insertion edge | about 65 mm | the back's 2.7 mm part starts at 66 mm; the microSD window's lower edge is at 64.8 mm (see the fit drawing, item 1) |
+| The Pocket's top, from the case's bottom edge | about 64 mm (10 + 54), about a whole Game Boy cartridge | (first figure; superseded below) |
+| The Pocket's top, its full height from the insertion edge, side walls included | about 65 mm | 65 mm (y = 85); the back's 2.7 mm part starts at 66 mm |
 | Pin 1 (VCC), seen from the contacts with the fingers down | left | left |
 | The fingers and the parts | one face, toward the Pocket's back | the same |
 | Board thickness | 0.85 mm | 0.8 mm |
 | Case wall behind the board | about 1.7 mm | 1.7 mm, in the recess down to the insertion edge |
 | Board and wall together, for the contacts to press properly | about 2.5 mm | 2.5 mm |
 
-The case's bottom edge stands a little past the contacts, so from the insertion edge the last figure
-for the Pocket's top is slightly under 64 mm. 64 is the safe side: it places parts a little higher.
+The first figure, 64 mm, was to where the recess starts; measured since to the Pocket's full top, side
+walls included, it is 65 mm, and the layout follows that.
 
 **What this layout changed for them (2026-12-24):**
 
-1. **The recess line:** `SLOT_Y` = 86 (150 - 64).
+1. **The recess line:** `SLOT_Y` = 85 (150 - 65).
 2. **USB-C and the microSD** moved up above the line, below the antenna band: USB-C centred at
-   y = 76.5, the microSD at y = 79. They open to the sides, so they cannot be in the recess. The
+   y = 75.5, the microSD at y = 78. They open to the sides, so they cannot be in the recess. The
    buttons and LEDs moved down into it, on the west side: they face the Pocket's open back.
-3. **A taller board: 91 mm** (82 before), the top edge at y = 59. The connectors alone would fit at
-   88 mm (17.45 mm between the band, 6.25 mm deep, and the line, for a 12.35 mm plug overmold and a
+3. **A taller board: 92 mm** (82 before), the top edge at y = 58. The connectors alone would fit at
+   89 mm (17.45 mm between the band, 6.25 mm deep, and the line, for a 12.35 mm plug overmold and a
    12.4 mm card window), but the two top screw holes then have nowhere to go: they sit above the
-   connectors by the corners, and the microSD's 17.5 mm courtyard needs about 90.4 mm for that.
+   connectors by the corners, and the microSD's 17.5 mm courtyard needs about 91.4 mm for that.
 4. **0.8 mm board** (`THICKNESS`), with the shell's 1.7 mm wall behind it in the recess too
    (`BACK_WALL`, `case/`): 2.5 mm together, as the rig.
 5. **The shell's fastening:** two M2 screws from the back at the two top holes, the only ones above
-   the line; the back is 2.7 mm thick from 66 mm up (1 mm above the Pocket's full top, 65 mm), room
+   the line; the back is 2.7 mm thick from 66 mm up (1 mm above the Pocket's top, 65 mm), room
    for the counterbores and for pockets under the
    USB-C's legs (about 1 mm proud) and the microSD's pegs. The four holes in the recess take the
    front's locating pins, which go on into blind holes in the wall. No screw in the recess: the
@@ -375,7 +375,7 @@ for the Pocket's top is slightly under 64 mm. 64 is the safe side: it places par
 ### After the re-route
 
 **Final pass, after the measurements and the re-route:** clear the DRC warnings left then.
-After the 91 mm re-route (2026-12-24) these are 2 dangling vias (the UART0 escapes', whose lines
+After the 92 mm re-route these are 2 dangling vias (the UART0 escapes', whose lines
 the router finished on F.Cu) and 2 segments of the microSD's silkscreen near the east edge. Re-check the
 renders and the shell anchors, and fit a printed blank.
 

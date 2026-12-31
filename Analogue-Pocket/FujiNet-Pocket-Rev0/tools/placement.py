@@ -1,9 +1,10 @@
 """Component placement for gen_pcb.py: design.py key -> (x, y, rot).  KiCad frame, top view of
 the component side (F.Cu), y down, rotation CCW; mm.
 
-Board (gen_pcb.py): body x 74.3..125.7 from the top edge Y0 = 59 down to the tab base 141.4; the
-49.2 mm tab below with the 32 fingers; insertion edge y = 150 (a 91 mm board).  The Pocket's shell
-top is at SLOT_Y = 86, measured on a Pocket (2026-12-24: 64 mm from the insertion edge).  Below that
+Board (gen_pcb.py): body x 74.3..125.7 from the top edge Y0 = 58 down to the tab base 141.4; the
+49.2 mm tab below with the 32 fingers; insertion edge y = 150 (a 92 mm board).  The Pocket's shell
+top is at SLOT_Y = 85, measured on a Pocket: 65 mm from the insertion edge to its full height, its
+side walls included (2026-12-24 gave 64 to where the recess starts; 65 since).  Below that
 line the board is in the Pocket's cartridge recess with the shell's 1.7 mm back wall behind it
 (the board does not lie against the Pocket), and the component side (the fingers' side) faces the
 recess's open side, covered by the Pocket's lip below LIP_Y = 135: there only low parts go.
@@ -11,11 +12,11 @@ recess's open side, covered by the Pocket's lip below LIP_Y = 135: there only lo
 Fingers (x = 100 + make_edge_fp.pin_x): pin 1 CART_VCC 76.6, pin 5 POCKET_TX 82.75, pin 31
 POCKET_RX 121.75, pin 32 GND 123.4.
 
-Why 91 mm: USB-C and the microSD open to the sides, so their mouths must be above SLOT_Y and below
+Why 92 mm: USB-C and the microSD open to the sides, so their mouths must be above SLOT_Y and below
 the antenna band (the module's keep-out ends 6.75 mm below its centre, 6.25 mm from the top edge).
-A USB-C plug's overmold is up to 12.35 mm wide and the shell's microSD window 12.4 mm, which an 88 mm
+A USB-C plug's overmold is up to 12.35 mm wide and the shell's microSD window 12.4 mm, which an 89 mm
 board would just fit (17.45 mm between the band and the line); but the TF-015's courtyard is 17.5 mm
-across, so the two top screw holes (above the connectors, by the top corners) need about 90.4 mm.
+across, so the two top screw holes (above the connectors, by the top corners) need about 91.4 mm.
 
 Regions:
   above SLOT_Y      the ESP32-S3 top centre, antenna flush with the top edge over its keep-out band
@@ -35,7 +36,7 @@ Regions:
 The shell's holes (gen_pcb.HOLES) keep 3 mm rings clear of parts.
 """
 
-SLOT_Y = 86.0
+SLOT_Y = 85.0
 LIP_Y = 135.0
 
 
@@ -60,23 +61,23 @@ def do_placement(place, fiducials):
     place('TP_3V3', 104.0, 122.0, 0)
 
     # ---- above the line: the module, USB-C (west), the microSD (east) ---------------
-    place('U_S3', 100.0, 72.0, 0)            # antenna end at the top edge (courtyard top Y0 + 0.15)
-    place('C_S3BULK', 88.9, 68.0, 90)        # by 3V3 (pad 2) and EN (pad 3), below the antenna band
-    place('C_S3', 88.9, 71.3, 90)
-    place('R_EN', 88.9, 74.4, 90)
-    place('C_EN', 88.9, 77.5, 90)
+    place('U_S3', 100.0, 71, 0)            # antenna end at the top edge (courtyard top Y0 + 0.15)
+    place('C_S3BULK', 88.9, 67, 90)        # by 3V3 (pad 2) and EN (pad 3), below the antenna band
+    place('C_S3', 88.9, 70.3, 90)
+    place('R_EN', 88.9, 73.4, 90)
+    place('C_EN', 88.9, 76.5, 90)
     # USB-C on the west edge (plug in from the west): its mouth and a plug's 12.35 mm overmold
-    # (70.3..82.7) between the band and SLOT_Y; ESD and CC in a column beside its pins
-    place('J_USB', 77.5, 76.5, 270)
-    place('D_ESDV', 85.4, 72.1, 90)
-    place('D_ESDP', 85.4, 74.6, 90)
-    place('D_ESDM', 85.4, 77.1, 90)
-    place('R_CC1', 85.4, 80.1, 90)
-    place('R_CC2', 85.4, 83.3, 90)
-    place('C_VBUS', 86.6, 67.7, 90)
-    place('C_VBUSHF', 84.4, 67.7, 90)
-    # microSD on the east edge (card in from the east): the card window (72.8..85.2) above SLOT_Y
-    place('J_SD', 116.3, 79.0, 90)
+    # (69.3..81.7) between the band and SLOT_Y; ESD and CC in a column beside its pins
+    place('J_USB', 77.5, 75.5, 270)
+    place('D_ESDV', 85.4, 71.1, 90)
+    place('D_ESDP', 85.4, 73.6, 90)
+    place('D_ESDM', 85.4, 76.1, 90)
+    place('R_CC1', 85.4, 79.1, 90)
+    place('R_CC2', 85.4, 82.3, 90)
+    place('C_VBUS', 86.6, 66.7, 90)
+    place('C_VBUSHF', 84.4, 66.7, 90)
+    # microSD on the east edge (card in from the east): the card window (71.8..84.2) above SLOT_Y
+    place('J_SD', 116.3, 78, 90)
 
     # ---- in the recess, west: the buttons and LEDs face the Pocket's open back ------------
     place('SW_S3EN', 83.65, 88.55, 90)

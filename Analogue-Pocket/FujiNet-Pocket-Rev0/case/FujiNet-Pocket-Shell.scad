@@ -7,7 +7,7 @@
 // How the board sits in the Pocket (measured on a Pocket, 2026-12-24, with the breakout rig that
 // passed the link test):
 //   * the board's BACK (B.Cu, no parts) does NOT lie against the Pocket: inside the cartridge
-//     recess (below slot_y, 64 mm from the insertion edge) the back piece's wall, back_wall =
+//     recess (below slot_y, 65 mm from the insertion edge) the back piece's wall, back_wall =
 //     1.7 mm, is behind it, down to the insertion edge.  Board and wall together, about 2.5 mm,
 //     are what makes the slot's contacts press (the rig: 0.85 mm board + 1.7 mm wall);
 //   * the COMPONENT side (F.Cu, the fingers' side) faces the recess's open side, covered only by
@@ -75,8 +75,7 @@ screw_d  = 2.4;     // M2 clearance through the back
 head_d   = 4.2;     // M2 pan head counterbore
 head_h   = 1.4;
 back_top_t = 2.7;   // the back above slot_y (outside the Pocket): room for the counterbores
-back_end_clr = 2.0; // the thick part stops this far above slot_y: the Pocket's full top measures
-                    // 65 mm from the insertion edge (slot_y is 64), so the step clears it by 1 mm
+back_end_clr = 1.0; // the thick part stops this far above slot_y (the Pocket's full top, 65 mm)
 relief_d = 1.3;     // pockets for leads and pegs through the board (USB-C legs ~1 mm proud)
 relief_min = 0.5;   // wall left under a pocket
 usb_win  = [9.6, 3.8];   // USB-C window in the west wall: along y, along z (from the board's front - 0.2)

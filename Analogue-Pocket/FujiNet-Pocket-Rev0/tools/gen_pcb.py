@@ -4,8 +4,8 @@
 Board (KiCad frame, mm, y down): the Game Boy / GBA cartridge tab of the Pocket's slot (x 75.4..
 124.6, y 141.4..150, y = 150 the insertion edge; make_edge_fp.py has the geometry, from Gekkio's
 GB-CART32K-A) under a 51.4 mm wide body (x 74.3..125.7) that runs up to the top edge Y0.  The
-Pocket's shell top is at SLOT_Y = 86 (measured on a Pocket, 2026-12-24: 64 mm from the insertion
-edge): below it the board is in the Pocket's cartridge recess.  The board does not lie against the
+Pocket's shell top is at SLOT_Y = 85 (measured on a Pocket: 65 mm from the insertion edge to its
+full height, side walls included): below it the board is in the Pocket's cartridge recess.  The board does not lie against the
 Pocket there: the shell's 1.7 mm wall is behind it (THICKNESS + BACK_WALL, about 2.5 mm, is what
 makes the contacts press, as on the rig that passed the link test).  The component side (the
 fingers' side) faces the recess's open side, covered by the Pocket's lip below LIP_Y = 135 (lip
@@ -48,11 +48,11 @@ TAB_X0, TAB_X1 = XC - EG.TAB_HALF, XC + EG.TAB_HALF  # tab 49.2 wide
 EDGE_FP_Y = 146.0               # the edge footprint's origin (its insertion edge at local +4.0)
 Y1 = EDGE_FP_Y + EG.EDGE_Y      # 150: insertion edge
 TAB_Y = EDGE_FP_Y + EG.TAB_TOP  # 141.4: tab base = bottom of the body
-Y0 = 59.0                       # top edge: the antenna (91 mm board: see placement.py)
+Y0 = 58.0                       # top edge: the antenna (92 mm board: see placement.py)
 PAD_TOP_Y = EDGE_FP_Y - 3.0     # finger copper starts here
 THICKNESS = 0.8                 # the rig that works: 0.85 mm board + 1.7 mm wall behind it
 BACK_WALL = 1.7                 # the shell's wall behind the board inside the recess (case/)
-SLOT_Y = 86.0                   # the Pocket's shell top, measured (placement.py): in the recess below
+SLOT_Y = 85.0                   # the Pocket's shell top, 65 mm, measured (placement.py): in the recess below
 LIP_Y = 135.0                   # the Pocket's lip over the component side (measured ~10 mm in; 15 kept)
 CH_TOP, CH_SH, CH_TAB = 2.0, 0.6, EG.R_CORNER      # chamfers: top corners, tab shoulders, insertion corners
 # the voltage-switch corner: on the left (pin 1's side, seen from the component side with the
@@ -71,7 +71,7 @@ BODY = [(X0, Y0), (X1, Y0), (X1, TAB_Y), (TAB_X0, TAB_Y), (TAB_X0, NOTCH[1]), (X
 # band and the two side connectors (the only holes above SLOT_Y); four inside the recess for the
 # front piece's locating pins, which go on into the back wall (case/README.md).  Parts keep
 # HOLE_KEEP from each centre.
-HOLES = [(77.5, 67.2, 2.2), (122.5, 67.2, 2.2), (77.5, 116.0, 2.2), (122.5, 116.0, 2.2),
+HOLES = [(77.5, 66.2, 2.2), (122.5, 66.2, 2.2), (77.5, 116.0, 2.2), (122.5, 116.0, 2.2),
          (81.0, 127.5, 2.2), (119.0, 127.5, 2.2)]   # the last two clear of the switch notch
 HOLE_KEEP = 3.0
 USB_HAND_B = False              # the 82 mm board's hand route, USB ESD -> CP2102N on B.Cu (add_fanout)

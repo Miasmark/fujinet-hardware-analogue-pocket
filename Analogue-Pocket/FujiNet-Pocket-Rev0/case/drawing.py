@@ -42,8 +42,7 @@ notch = A['switch_notch']
 usb_y, sd_y = A['usb_c_west'][1], A['microsd_east'][1]
 LIP_MEASURED = 10.0                 # the Pocket's lip, measured from the case's bottom edge
 PLUG_W = 12.35                      # USB-C plug overmold, widest the spec allows
-TOP_FULL = 65.0                     # the Pocket's full top, measured from the insertion edge
-                                    # (slot_y's 64 is where the recess starts holding the board)
+TOP_FULL = A['insertion_edge_y'] - A['slot_y']   # the Pocket's top, side walls included (measured 65)
 off = clr + wall                    # wall outside the board's edge
 
 z_f = pcb_t                                  # board front (z = 0 at the board's back)
@@ -65,17 +64,17 @@ W_SHELL = X1 - X0 + 2 * off
 
 ITEMS = [   # n, what, design value, how, pass
     (1, 'Pocket top to the microSD window (east)',
-     '%.1f mm above the %.0f mm line, %.1f against the full %.0f mm top (window\'s lower edge %.1f mm from the insertion edge)' % (
-         fe(sd_lo) - fe(slot_y), fe(slot_y), fe(sd_lo) - TOP_FULL, TOP_FULL, fe(sd_lo)),
+     '%.1f mm (window\'s lower edge %.1f mm from the insertion edge; the Pocket\'s top, side walls included, %.0f)' % (
+         fe(sd_lo) - TOP_FULL, fe(sd_lo), TOP_FULL),
      'Seat the blank. Feeler gauge or calipers from the Pocket\'s side wall top (east) to the window\'s lower edge.',
-     'A gap of at least 0.3 mm; a card goes in and out (push-push) without touching the Pocket. If the side walls reach %.0f mm, the window is %.1f mm too low: note it.' % (TOP_FULL, TOP_FULL - fe(sd_lo))),
+     'A gap of at least 0.3 mm; a card goes in and out (push-push) without touching the Pocket.'),
     (2, 'Pocket top to a USB-C plug (west)',
-     '%.1f mm to the full %.0f mm top (a %.2f mm overmold\'s lower edge %.1f mm from the insertion edge)' % (
+     '%.1f mm to the %.0f mm top (a %.2f mm overmold\'s lower edge %.1f mm from the insertion edge)' % (
          fe(plug_lo) - TOP_FULL, TOP_FULL, PLUG_W, fe(plug_lo)),
      'Measure your cable\'s overmold width. Seat the blank and plug the cable in.',
      'The plug seats fully; its overmold is clear of the Pocket\'s top and of the shell.'),
     (3, 'The back\'s step above the Pocket top',
-     '%.1f mm above the full %.0f mm top (the 2.7 mm back ends %.1f mm from the insertion edge)' % (
+     '%.1f mm above the %.0f mm top (the 2.7 mm back ends %.1f mm from the insertion edge)' % (
          fe(back_y_end) - TOP_FULL, TOP_FULL, fe(back_y_end)),
      'Seat the blank and look along the back: the step must be outside the recess.',
      'The 1.7 mm wall lies flat on the recess floor; the step does not ride on the Pocket\'s top.'),
@@ -246,12 +245,11 @@ rect(*fv(X0 - off - 14, usb_y - PLUG_W / 2), *fv(X0 - off - 0.6, usb_y + PLUG_W 
 text(*fv(X0 - off - 7.3, usb_y + 0.8), 'plug %.2f' % PLUG_W, 1.8, GREY, 'middle')
 # the Pocket's lines
 xa, xb = fv(X0 - off - 16, 0)[0], fv(X1 + off + 40, 0)[0]
-for y, lab, c, dash in ((slot_y, 'recess line 64', RED, '3,1.2'),
-                        (y_full, 'Pocket top %.0f' % TOP_FULL, RED, None),
+for y, lab, c, dash in ((y_full, 'Pocket top %.0f' % TOP_FULL, RED, None),
                         (Y1 - LIP_MEASURED, 'Pocket lip (~%.0f)' % LIP_MEASURED, RED, '1.2,1'),
                         (lip_y, 'lip line used', GREY, '1.2,1')):
     line(xa, fv(0, y)[1], xb, fv(0, y)[1], 0.25, c, dash)
-    dy = -0.7 if y == y_full else (2.4 if y == slot_y else 0.7)   # the two top lines are 1 mm apart
+    dy = 0.7
     text(xb + 0.8, fv(0, y)[1] + dy, lab, 1.9, c, 'start')
 # dimensions from the insertion edge (right side)
 ye = fv(0, Y1)[1]
@@ -348,16 +346,14 @@ rect(*db(0, DBy0), *db(roof_top, DBy0 + 23), w=0.3, c=BLUE, fill='#eaf1fb')
 rect(*db(z_f - 0.2, sd_y - sd_win[0] / 2), *db(z_f - 0.2 + sd_win[1], sd_y + sd_win[0] / 2), w=0.3, c=BLUE, fill='#fff')
 text(*db(z_f + 1.1, sd_y), 'window', 2.0, BLUE, 'middle', rot=-90)
 hatch(*db(-back_wall - 2.5, y_full), *db(-back_wall, DBy0 + 23), step=2.0)
-line(*db(-back_top_t - 2.5, slot_y), *db(roof_top + 2, slot_y), 0.35, RED, '3,1.2')
-text(*db(roof_top + 2.3, slot_y + 0.6), 'recess line (64)', 2.0, RED)
 line(*db(-back_top_t - 2.5, y_full), *db(roof_top + 2, y_full), 0.35, RED)
-text(*db(roof_top + 2.3, y_full - 0.3), 'Pocket top, full (%.0f)' % TOP_FULL, 2.0, RED)
+text(*db(roof_top + 3.6, y_full - 0.3), 'Pocket top (%.0f)' % TOP_FULL, 2.0, RED)
 vdim(db(roof_top + 1.2, 0)[0], db(0, sd_lo)[1], db(0, slot_y)[1], '%.1f' % (slot_y - sd_lo), ext_from=db(z_f, 0)[0], size=2.0)
 vdim(db(-back_top_t - 1.4, 0)[0], db(0, back_y_end)[1], db(0, y_full)[1], '%.1f' % (y_full - back_y_end), side=-1,
      ext_from=db(-back_wall, 0)[0], size=2.0)
 balloon(*db(z_f + 1.0, (sd_lo + slot_y) / 2), 3.4, 1, *db(roof_top + 4.5, sd_lo - 4))
 balloon(*db(-back_wall - 0.4, (back_y_end + y_full) / 2), 3.0, 3, *db(-back_top_t - 4.5, back_y_end - 4))
-text(DBX - 2, db(0, DBy0 + 23)[1] + 6, 'The USB-C window (west) is the same, with %.1f mm from the full top to a %.2f mm plug (2).' % (
+text(DBX - 2, db(0, DBy0 + 23)[1] + 6, 'The USB-C window (west) is the same, with %.1f mm from the Pocket\'s top to a %.2f mm plug (2).' % (
     y_full - plug_lo, PLUG_W), 2.1)
 
 # ---- the table ------------------------------------------------------------------------

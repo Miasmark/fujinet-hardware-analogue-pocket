@@ -3,122 +3,120 @@
 <rect width="420" height="297" fill="#fff"/>
 <rect x="5" y="5" width="410" height="287" fill="none" stroke="#111" stroke-width="0.5"/>
 <text x="10.000" y="13.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="4.20" fill="#111" text-anchor="start" font-weight="bold">FujiNet Pocket Rev0: shell fit drawing (draft)</text>
-<text x="10.000" y="18.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="normal">Board 51.4 x 91 mm, 0.8 thick; the shell's back wall 1.7 behind it in the recess. Mm; distances from the insertion edge unless marked. Red circles: measure these on a Pocket (table).</text>
+<text x="10.000" y="18.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="normal">Board 51.4 x 92 mm, 0.8 thick; the shell's back wall 1.7 behind it in the recess. Mm; distances from the insertion edge unless marked. Red circles: measure these on a Pocket (table).</text>
 <text x="14.000" y="26.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.60" fill="#111" text-anchor="start" font-weight="bold">FRONT VIEW  1:1</text>
 <text x="14.000" y="29.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">the component side, which faces the Pocket's open back; insertion edge down</text>
-<polygon points="41.100,125.200 41.100,131.800 42.000,132.700 89.400,132.700 90.300,131.800 90.300,125.200 92.104,125.200 93.100,124.204 93.100,42.996 90.104,40.000 41.296,40.000 38.300,42.996 38.300,114.204 39.400,115.304 39.400,125.200" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.35"/>
-<polygon points="42.000,41.700 89.400,41.700 91.400,43.700 91.400,123.500 90.800,124.100 90.300,124.100 90.300,131.800 89.400,132.700 42.000,132.700 41.100,131.800 41.100,114.100 40.600,114.100 40.000,113.500 40.000,43.700" fill="#dcefd8" stroke="#2d6b2d" stroke-width="0.30"/>
-<polygon points="41.950,125.700 42.950,125.700 42.950,131.200 41.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="43.450,125.700 44.450,125.700 44.450,131.200 43.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="44.950,125.700 45.950,125.700 45.950,131.200 44.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="46.450,125.700 47.450,125.700 47.450,131.200 46.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="47.950,125.700 48.950,125.700 48.950,131.200 47.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="49.450,125.700 50.450,125.700 50.450,131.200 49.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="50.950,125.700 51.950,125.700 51.950,131.200 50.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="52.450,125.700 53.450,125.700 53.450,131.200 52.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="53.950,125.700 54.950,125.700 54.950,131.200 53.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="55.450,125.700 56.450,125.700 56.450,131.200 55.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="56.950,125.700 57.950,125.700 57.950,131.200 56.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="58.450,125.700 59.450,125.700 59.450,131.200 58.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="59.950,125.700 60.950,125.700 60.950,131.200 59.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="61.450,125.700 62.450,125.700 62.450,131.200 61.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="62.950,125.700 63.950,125.700 63.950,131.200 62.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="64.450,125.700 65.450,125.700 65.450,131.200 64.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="65.950,125.700 66.950,125.700 66.950,131.200 65.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="67.450,125.700 68.450,125.700 68.450,131.200 67.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="68.950,125.700 69.950,125.700 69.950,131.200 68.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="70.450,125.700 71.450,125.700 71.450,131.200 70.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="71.950,125.700 72.950,125.700 72.950,131.200 71.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="73.450,125.700 74.450,125.700 74.450,131.200 73.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="74.950,125.700 75.950,125.700 75.950,131.200 74.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="76.450,125.700 77.450,125.700 77.450,131.200 76.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="77.950,125.700 78.950,125.700 78.950,131.200 77.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="79.450,125.700 80.450,125.700 80.450,131.200 79.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="80.950,125.700 81.950,125.700 81.950,131.200 80.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="82.450,125.700 83.450,125.700 83.450,131.200 82.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="83.950,125.700 84.950,125.700 84.950,131.200 83.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="85.450,125.700 86.450,125.700 86.450,131.200 85.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="86.950,125.700 87.950,125.700 87.950,131.200 86.950,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
-<polygon points="88.450,125.700 89.450,125.700 89.450,131.200 88.450,131.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="41.100,126.200 41.100,132.800 42.000,133.700 89.400,133.700 90.300,132.800 90.300,126.200 92.104,126.200 93.100,125.204 93.100,42.996 90.104,40.000 41.296,40.000 38.300,42.996 38.300,115.204 39.400,116.304 39.400,126.200" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.35"/>
+<polygon points="42.000,41.700 89.400,41.700 91.400,43.700 91.400,124.500 90.800,125.100 90.300,125.100 90.300,132.800 89.400,133.700 42.000,133.700 41.100,132.800 41.100,115.100 40.600,115.100 40.000,114.500 40.000,43.700" fill="#dcefd8" stroke="#2d6b2d" stroke-width="0.30"/>
+<polygon points="41.950,126.700 42.950,126.700 42.950,132.200 41.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="43.450,126.700 44.450,126.700 44.450,132.200 43.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="44.950,126.700 45.950,126.700 45.950,132.200 44.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="46.450,126.700 47.450,126.700 47.450,132.200 46.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="47.950,126.700 48.950,126.700 48.950,132.200 47.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="49.450,126.700 50.450,126.700 50.450,132.200 49.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="50.950,126.700 51.950,126.700 51.950,132.200 50.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="52.450,126.700 53.450,126.700 53.450,132.200 52.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="53.950,126.700 54.950,126.700 54.950,132.200 53.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="55.450,126.700 56.450,126.700 56.450,132.200 55.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="56.950,126.700 57.950,126.700 57.950,132.200 56.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="58.450,126.700 59.450,126.700 59.450,132.200 58.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="59.950,126.700 60.950,126.700 60.950,132.200 59.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="61.450,126.700 62.450,126.700 62.450,132.200 61.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="62.950,126.700 63.950,126.700 63.950,132.200 62.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="64.450,126.700 65.450,126.700 65.450,132.200 64.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="65.950,126.700 66.950,126.700 66.950,132.200 65.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="67.450,126.700 68.450,126.700 68.450,132.200 67.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="68.950,126.700 69.950,126.700 69.950,132.200 68.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="70.450,126.700 71.450,126.700 71.450,132.200 70.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="71.950,126.700 72.950,126.700 72.950,132.200 71.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="73.450,126.700 74.450,126.700 74.450,132.200 73.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="74.950,126.700 75.950,126.700 75.950,132.200 74.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="76.450,126.700 77.450,126.700 77.450,132.200 76.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="77.950,126.700 78.950,126.700 78.950,132.200 77.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="79.450,126.700 80.450,126.700 80.450,132.200 79.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="80.950,126.700 81.950,126.700 81.950,132.200 80.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="82.450,126.700 83.450,126.700 83.450,132.200 82.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="83.950,126.700 84.950,126.700 84.950,132.200 83.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="85.450,126.700 86.450,126.700 86.450,132.200 85.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="86.950,126.700 87.950,126.700 87.950,132.200 86.950,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
+<polygon points="88.450,126.700 89.450,126.700 89.450,132.200 88.450,132.200" fill="#f3d27a" stroke="#b8860b" stroke-width="0.10"/>
 <circle cx="43.200" cy="49.900" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
 <circle cx="88.200" cy="49.900" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
-<circle cx="43.200" cy="98.700" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
-<circle cx="88.200" cy="98.700" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
-<circle cx="46.700" cy="110.200" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
-<circle cx="84.700" cy="110.200" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
+<circle cx="43.200" cy="99.700" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
+<circle cx="88.200" cy="99.700" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
+<circle cx="46.700" cy="111.200" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
+<circle cx="84.700" cy="111.200" r="1.10" fill="#fff" stroke="#111" stroke-width="0.25"/>
 <polygon points="39.050,54.730 47.300,54.730 47.300,63.670 39.050,63.670" fill="#d9d9d9" stroke="#111" stroke-width="0.25"/>
 <text x="48.200" y="60.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">USB-C</text>
 <polygon points="75.600,54.300 91.800,54.300 91.800,69.100 75.600,69.100" fill="#d9d9d9" stroke="#111" stroke-width="0.25"/>
 <text x="76.400" y="58.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">microSD</text>
-<polygon points="53.700,61.700 83.700,61.700 83.700,111.700 53.700,111.700" fill="none" stroke="#8a8a8a" stroke-width="0.20" stroke-dasharray="1.2,0.8"/>
-<text x="68.700" y="86.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#8a8a8a" text-anchor="middle" font-weight="normal">cell (on the shelf)</text>
-<polygon points="51.700,59.700 85.700,59.700 85.700,113.700 51.700,113.700" fill="none" stroke="#1f5fbf" stroke-width="0.25" stroke-dasharray="2,1"/>
+<polygon points="53.700,62.700 83.700,62.700 83.700,112.700 53.700,112.700" fill="none" stroke="#8a8a8a" stroke-width="0.20" stroke-dasharray="1.2,0.8"/>
+<text x="68.700" y="87.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#8a8a8a" text-anchor="middle" font-weight="normal">cell (on the shelf)</text>
+<polygon points="51.700,60.700 85.700,60.700 85.700,114.700 51.700,114.700" fill="none" stroke="#1f5fbf" stroke-width="0.25" stroke-dasharray="2,1"/>
 <polygon points="38.300,54.400 39.700,54.400 39.700,64.000 38.300,64.000" fill="#fff" stroke="#1f5fbf" stroke-width="0.20"/>
 <polygon points="91.700,55.500 93.100,55.500 93.100,67.900 91.700,67.900" fill="#fff" stroke="#1f5fbf" stroke-width="0.20"/>
 <polygon points="24.300,53.025 37.700,53.025 37.700,65.375 24.300,65.375" fill="none" stroke="#8a8a8a" stroke-width="0.25" stroke-dasharray="1,0.6"/>
 <text x="31.000" y="60.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.80" fill="#8a8a8a" text-anchor="middle" font-weight="normal">plug 12.35</text>
-<line x1="22.300" y1="68.700" x2="133.100" y2="68.700" stroke="#d0021b" stroke-width="0.25" stroke-dasharray="3,1.2"/>
-<text x="133.900" y="71.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#d0021b" text-anchor="start" font-weight="normal">recess line 64</text>
-<line x1="22.300" y1="67.700" x2="133.100" y2="67.700" stroke="#d0021b" stroke-width="0.25"/>
-<text x="133.900" y="67.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket top 65</text>
-<line x1="22.300" y1="122.700" x2="133.100" y2="122.700" stroke="#d0021b" stroke-width="0.25" stroke-dasharray="1.2,1"/>
-<text x="133.900" y="123.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket lip (~10)</text>
-<line x1="22.300" y1="117.700" x2="133.100" y2="117.700" stroke="#8a8a8a" stroke-width="0.25" stroke-dasharray="1.2,1"/>
-<text x="133.900" y="118.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#8a8a8a" text-anchor="start" font-weight="normal">lip line used</text>
-<line x1="97.100" y1="67.900" x2="97.100" y2="132.700" stroke="#111" stroke-width="0.18"/>
+<line x1="22.300" y1="68.700" x2="133.100" y2="68.700" stroke="#d0021b" stroke-width="0.25"/>
+<text x="133.900" y="69.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket top 65</text>
+<line x1="22.300" y1="123.700" x2="133.100" y2="123.700" stroke="#d0021b" stroke-width="0.25" stroke-dasharray="1.2,1"/>
+<text x="133.900" y="124.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket lip (~10)</text>
+<line x1="22.300" y1="118.700" x2="133.100" y2="118.700" stroke="#8a8a8a" stroke-width="0.25" stroke-dasharray="1.2,1"/>
+<text x="133.900" y="119.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#8a8a8a" text-anchor="start" font-weight="normal">lip line used</text>
+<line x1="97.100" y1="67.900" x2="97.100" y2="133.700" stroke="#111" stroke-width="0.18"/>
 <polygon points="97.100,67.900 97.573,69.429 96.627,69.429" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="97.100,132.700 96.627,131.171 97.573,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="97.100,133.700 96.627,132.171 97.573,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
 <line x1="93.100" y1="67.900" x2="98.100" y2="67.900" stroke="#111" stroke-width="0.12"/>
-<line x1="93.100" y1="132.700" x2="98.100" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="98.300" y="101.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">64.8</text>
-<line x1="104.600" y1="67.700" x2="104.600" y2="132.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="104.600,67.700 105.073,69.229 104.127,69.229" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="104.600,132.700 104.127,131.171 105.073,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="93.100" y1="67.700" x2="105.600" y2="67.700" stroke="#111" stroke-width="0.12"/>
-<line x1="93.100" y1="132.700" x2="105.600" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="105.800" y="101.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">65.0</text>
-<line x1="112.100" y1="66.700" x2="112.100" y2="132.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="112.100,66.700 112.573,68.229 111.627,68.229" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="112.100,132.700 111.627,131.171 112.573,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="93.100" y1="66.700" x2="113.100" y2="66.700" stroke="#111" stroke-width="0.12"/>
-<line x1="93.100" y1="132.700" x2="113.100" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="113.300" y="100.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">66.0</text>
-<line x1="119.600" y1="117.700" x2="119.600" y2="132.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="119.600,117.700 120.073,119.229 119.127,119.229" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="119.600,132.700 119.127,131.171 120.073,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="93.100" y1="117.700" x2="120.600" y2="117.700" stroke="#111" stroke-width="0.12"/>
-<line x1="93.100" y1="132.700" x2="120.600" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="120.800" y="126.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">15.0</text>
-<line x1="127.100" y1="125.200" x2="127.100" y2="132.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="127.100,125.200 127.573,126.729 126.627,126.729" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="127.100,132.700 126.627,131.171 127.573,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="93.100" y1="125.200" x2="128.100" y2="125.200" stroke="#111" stroke-width="0.12"/>
-<line x1="93.100" y1="132.700" x2="128.100" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="128.300" y="129.750" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">7.5</text>
-<line x1="20.300" y1="65.375" x2="20.300" y2="132.700" stroke="#111" stroke-width="0.18"/>
+<line x1="93.100" y1="133.700" x2="98.100" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="98.300" y="101.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">65.8</text>
+<line x1="104.600" y1="68.700" x2="104.600" y2="133.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="104.600,68.700 105.073,70.229 104.127,70.229" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="104.600,133.700 104.127,132.171 105.073,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="93.100" y1="68.700" x2="105.600" y2="68.700" stroke="#111" stroke-width="0.12"/>
+<line x1="93.100" y1="133.700" x2="105.600" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="105.800" y="102.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">65.0</text>
+<line x1="112.100" y1="67.700" x2="112.100" y2="133.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="112.100,67.700 112.573,69.229 111.627,69.229" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="112.100,133.700 111.627,132.171 112.573,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="93.100" y1="67.700" x2="113.100" y2="67.700" stroke="#111" stroke-width="0.12"/>
+<line x1="93.100" y1="133.700" x2="113.100" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="113.300" y="101.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">66.0</text>
+<line x1="119.600" y1="118.700" x2="119.600" y2="133.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="119.600,118.700 120.073,120.229 119.127,120.229" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="119.600,133.700 119.127,132.171 120.073,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="93.100" y1="118.700" x2="120.600" y2="118.700" stroke="#111" stroke-width="0.12"/>
+<line x1="93.100" y1="133.700" x2="120.600" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="120.800" y="127.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">15.0</text>
+<line x1="127.100" y1="126.200" x2="127.100" y2="133.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="127.100,126.200 127.573,127.729 126.627,127.729" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="127.100,133.700 126.627,132.171 127.573,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="93.100" y1="126.200" x2="128.100" y2="126.200" stroke="#111" stroke-width="0.12"/>
+<line x1="93.100" y1="133.700" x2="128.100" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="128.300" y="130.750" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="start" font-weight="normal">7.5</text>
+<line x1="20.300" y1="65.375" x2="20.300" y2="133.700" stroke="#111" stroke-width="0.18"/>
 <polygon points="20.300,65.375 20.773,66.904 19.827,66.904" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="20.300,132.700 19.827,131.171 20.773,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="20.300,133.700 19.827,132.171 20.773,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
 <line x1="37.800" y1="65.375" x2="19.300" y2="65.375" stroke="#111" stroke-width="0.12"/>
-<line x1="37.800" y1="132.700" x2="19.300" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="19.100" y="99.837" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="end" font-weight="normal">67.3</text>
-<line x1="34.300" y1="114.100" x2="34.300" y2="132.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="34.300,114.100 34.773,115.629 33.827,115.629" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="34.300,132.700 33.827,131.171 34.773,131.171" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="38.300" y1="114.100" x2="33.300" y2="114.100" stroke="#111" stroke-width="0.12"/>
-<line x1="38.300" y1="132.700" x2="33.300" y2="132.700" stroke="#111" stroke-width="0.12"/>
-<text x="33.100" y="124.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="end" font-weight="normal">18.6</text>
+<line x1="37.800" y1="133.700" x2="19.300" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="19.100" y="100.337" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="end" font-weight="normal">68.3</text>
+<line x1="34.300" y1="115.100" x2="34.300" y2="133.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="34.300,115.100 34.773,116.629 33.827,116.629" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="34.300,133.700 33.827,132.171 34.773,132.171" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="38.300" y1="115.100" x2="33.300" y2="115.100" stroke="#111" stroke-width="0.12"/>
+<line x1="38.300" y1="133.700" x2="33.300" y2="133.700" stroke="#111" stroke-width="0.12"/>
+<text x="33.100" y="125.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="end" font-weight="normal">18.6</text>
 <line x1="38.300" y1="37.000" x2="93.100" y2="37.000" stroke="#111" stroke-width="0.18"/>
 <polygon points="38.300,37.000 39.829,36.527 39.829,37.473" fill="#111" stroke="#111" stroke-width="0.10"/>
 <polygon points="93.100,37.000 91.571,37.473 91.571,36.527" fill="#111" stroke="#111" stroke-width="0.10"/>
 <line x1="38.300" y1="43.700" x2="38.300" y2="36.000" stroke="#111" stroke-width="0.12"/>
 <line x1="93.100" y1="43.700" x2="93.100" y2="36.000" stroke="#111" stroke-width="0.12"/>
 <text x="65.700" y="36.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="middle" font-weight="normal">54.8 over the walls</text>
-<line x1="41.100" y1="136.700" x2="90.300" y2="136.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="41.100,136.700 42.629,136.227 42.629,137.173" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="90.300,136.700 88.771,137.173 88.771,136.227" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="41.100" y1="132.700" x2="41.100" y2="137.700" stroke="#111" stroke-width="0.12"/>
-<line x1="90.300" y1="132.700" x2="90.300" y2="137.700" stroke="#111" stroke-width="0.12"/>
-<text x="65.700" y="139.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="middle" font-weight="normal">49.2 tab</text>
+<line x1="41.100" y1="137.700" x2="90.300" y2="137.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="41.100,137.700 42.629,137.227 42.629,138.173" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="90.300,137.700 88.771,138.173 88.771,137.227" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="41.100" y1="133.700" x2="41.100" y2="138.700" stroke="#111" stroke-width="0.12"/>
+<line x1="90.300" y1="133.700" x2="90.300" y2="138.700" stroke="#111" stroke-width="0.12"/>
+<text x="65.700" y="140.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#111" text-anchor="middle" font-weight="normal">49.2 tab</text>
 <circle cx="92.800" cy="68.200" r="2.20" fill="none" stroke="#d0021b" stroke-width="0.45"/>
 <line x1="94.431" y1="69.676" x2="97.469" y2="72.424" stroke="#d0021b" stroke-width="0.30"/>
 <circle cx="99.100" cy="73.900" r="2.2" fill="#d0021b"/>
@@ -127,65 +125,65 @@
 <line x1="29.738" y1="67.197" x2="26.732" y2="70.705" stroke="#d0021b" stroke-width="0.30"/>
 <circle cx="25.300" cy="72.375" r="2.2" fill="#d0021b"/>
 <text x="25.300" y="73.375" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
-<circle cx="37.700" cy="114.100" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="35.949" y1="112.459" x2="32.905" y2="109.605" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="31.300" cy="108.100" r="2.2" fill="#d0021b"/>
-<text x="31.300" y="109.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
-<circle cx="65.700" cy="125.200" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="67.397" y1="123.503" x2="71.144" y2="119.756" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="72.700" cy="118.200" r="2.2" fill="#d0021b"/>
-<text x="72.700" y="119.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
-<circle cx="92.900" cy="94.700" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="94.625" y1="93.031" x2="97.519" y2="90.230" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="99.100" cy="88.700" r="2.2" fill="#d0021b"/>
-<text x="99.100" y="89.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="37.700" cy="115.100" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="35.949" y1="113.459" x2="32.905" y2="110.605" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="31.300" cy="109.100" r="2.2" fill="#d0021b"/>
+<text x="31.300" y="110.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="65.700" cy="126.200" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="67.397" y1="124.503" x2="71.144" y2="120.756" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="72.700" cy="119.200" r="2.2" fill="#d0021b"/>
+<text x="72.700" y="120.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="92.900" cy="95.700" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="94.625" y1="94.031" x2="97.519" y2="91.230" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="99.100" cy="89.700" r="2.2" fill="#d0021b"/>
+<text x="99.100" y="90.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
 <text x="140.000" y="26.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.60" fill="#111" text-anchor="start" font-weight="bold">SIDE SECTION  1:1</text>
 <text x="140.000" y="29.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">through the middle; back face left</text>
-<clipPath id="h140"><rect x="146.300" y="67.700" width="4.000" height="66.500"/></clipPath>
-<g clip-path="url(#h140)"><line x1="79.800" y1="134.200" x2="146.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="81.000" y1="134.200" x2="147.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="82.200" y1="134.200" x2="148.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="83.400" y1="134.200" x2="149.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="84.600" y1="134.200" x2="151.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="85.800" y1="134.200" x2="152.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="87.000" y1="134.200" x2="153.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="88.200" y1="134.200" x2="154.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="89.400" y1="134.200" x2="155.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="90.600" y1="134.200" x2="157.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="91.800" y1="134.200" x2="158.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="93.000" y1="134.200" x2="159.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="94.200" y1="134.200" x2="160.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="95.400" y1="134.200" x2="161.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="96.600" y1="134.200" x2="163.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="97.800" y1="134.200" x2="164.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="99.000" y1="134.200" x2="165.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="100.200" y1="134.200" x2="166.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="101.400" y1="134.200" x2="167.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="102.600" y1="134.200" x2="169.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="103.800" y1="134.200" x2="170.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="105.000" y1="134.200" x2="171.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="106.200" y1="134.200" x2="172.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="107.400" y1="134.200" x2="173.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="108.600" y1="134.200" x2="175.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="109.800" y1="134.200" x2="176.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="111.000" y1="134.200" x2="177.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="112.200" y1="134.200" x2="178.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="113.400" y1="134.200" x2="179.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="114.600" y1="134.200" x2="181.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="115.800" y1="134.200" x2="182.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="117.000" y1="134.200" x2="183.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="118.200" y1="134.200" x2="184.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="119.400" y1="134.200" x2="185.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="120.600" y1="134.200" x2="187.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="121.800" y1="134.200" x2="188.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="123.000" y1="134.200" x2="189.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="124.200" y1="134.200" x2="190.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="125.400" y1="134.200" x2="191.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="126.600" y1="134.200" x2="193.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="127.800" y1="134.200" x2="194.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="129.000" y1="134.200" x2="195.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="130.200" y1="134.200" x2="196.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="131.400" y1="134.200" x2="197.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="132.600" y1="134.200" x2="199.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="133.800" y1="134.200" x2="200.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="135.000" y1="134.200" x2="201.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="136.200" y1="134.200" x2="202.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="137.400" y1="134.200" x2="203.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="138.600" y1="134.200" x2="205.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="139.800" y1="134.200" x2="206.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="141.000" y1="134.200" x2="207.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="142.200" y1="134.200" x2="208.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="143.400" y1="134.200" x2="209.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="144.600" y1="134.200" x2="211.100" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.800" y1="134.200" x2="212.300" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="147.000" y1="134.200" x2="213.500" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="148.200" y1="134.200" x2="214.700" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.400" y1="134.200" x2="215.900" y2="67.700" stroke="#8a8a8a" stroke-width="0.15"/></g>
-<polygon points="146.300,67.700 150.300,67.700 150.300,134.200 146.300,134.200" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
+<clipPath id="h138"><rect x="146.300" y="68.700" width="4.000" height="66.500"/></clipPath>
+<g clip-path="url(#h138)"><line x1="79.800" y1="135.200" x2="146.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="81.000" y1="135.200" x2="147.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="82.200" y1="135.200" x2="148.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="83.400" y1="135.200" x2="149.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="84.600" y1="135.200" x2="151.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="85.800" y1="135.200" x2="152.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="87.000" y1="135.200" x2="153.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="88.200" y1="135.200" x2="154.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="89.400" y1="135.200" x2="155.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="90.600" y1="135.200" x2="157.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="91.800" y1="135.200" x2="158.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="93.000" y1="135.200" x2="159.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="94.200" y1="135.200" x2="160.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="95.400" y1="135.200" x2="161.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="96.600" y1="135.200" x2="163.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="97.800" y1="135.200" x2="164.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="99.000" y1="135.200" x2="165.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="100.200" y1="135.200" x2="166.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="101.400" y1="135.200" x2="167.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="102.600" y1="135.200" x2="169.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="103.800" y1="135.200" x2="170.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="105.000" y1="135.200" x2="171.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="106.200" y1="135.200" x2="172.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="107.400" y1="135.200" x2="173.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="108.600" y1="135.200" x2="175.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="109.800" y1="135.200" x2="176.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="111.000" y1="135.200" x2="177.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="112.200" y1="135.200" x2="178.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="113.400" y1="135.200" x2="179.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="114.600" y1="135.200" x2="181.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="115.800" y1="135.200" x2="182.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="117.000" y1="135.200" x2="183.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="118.200" y1="135.200" x2="184.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="119.400" y1="135.200" x2="185.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="120.600" y1="135.200" x2="187.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="121.800" y1="135.200" x2="188.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="123.000" y1="135.200" x2="189.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="124.200" y1="135.200" x2="190.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="125.400" y1="135.200" x2="191.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="126.600" y1="135.200" x2="193.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="127.800" y1="135.200" x2="194.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="129.000" y1="135.200" x2="195.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="130.200" y1="135.200" x2="196.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="131.400" y1="135.200" x2="197.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="132.600" y1="135.200" x2="199.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="133.800" y1="135.200" x2="200.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="135.000" y1="135.200" x2="201.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="136.200" y1="135.200" x2="202.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="137.400" y1="135.200" x2="203.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="138.600" y1="135.200" x2="205.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="139.800" y1="135.200" x2="206.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="141.000" y1="135.200" x2="207.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="142.200" y1="135.200" x2="208.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="143.400" y1="135.200" x2="209.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="144.600" y1="135.200" x2="211.100" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.800" y1="135.200" x2="212.300" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="147.000" y1="135.200" x2="213.500" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="148.200" y1="135.200" x2="214.700" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.400" y1="135.200" x2="215.900" y2="68.700" stroke="#8a8a8a" stroke-width="0.15"/></g>
+<polygon points="146.300,68.700 150.300,68.700 150.300,135.200 146.300,135.200" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
 <text x="146.000" y="86.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.80" fill="#8a8a8a" text-anchor="end" font-weight="normal">Pocket recess floor</text>
-<clipPath id="h144"><rect x="156.000" y="122.700" width="3.400" height="11.500"/></clipPath>
-<g clip-path="url(#h144)"><line x1="144.500" y1="134.200" x2="156.000" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.700" y1="134.200" x2="157.200" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="146.900" y1="134.200" x2="158.400" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="148.100" y1="134.200" x2="159.600" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.300" y1="134.200" x2="160.800" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="150.500" y1="134.200" x2="162.000" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="151.700" y1="134.200" x2="163.200" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="152.900" y1="134.200" x2="164.400" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="154.100" y1="134.200" x2="165.600" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="155.300" y1="134.200" x2="166.800" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="156.500" y1="134.200" x2="168.000" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="157.700" y1="134.200" x2="169.200" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="158.900" y1="134.200" x2="170.400" y2="122.700" stroke="#8a8a8a" stroke-width="0.15"/></g>
-<polygon points="156.000,122.700 159.400,122.700 159.400,134.200 156.000,134.200" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
-<text x="159.900" y="128.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.80" fill="#8a8a8a" text-anchor="start" font-weight="normal">Pocket lip</text>
-<polygon points="149.300,40.000 152.000,40.000 152.000,132.700 150.300,132.700 150.300,66.700 149.300,66.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
-<polygon points="152.000,41.700 152.800,41.700 152.800,132.700 152.000,132.700" fill="#b9dcb2" stroke="#2d6b2d" stroke-width="0.25"/>
-<polygon points="152.800,40.000 157.200,40.000 157.200,117.700 155.400,117.700 155.400,125.200 154.600,125.200 154.600,118.500 156.400,117.700 156.400,41.400 152.800,41.400" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
-<polygon points="157.200,59.700 162.700,59.700 162.700,61.100 157.200,61.100" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
-<polygon points="157.200,112.300 162.700,112.300 162.700,113.700 157.200,113.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
-<polygon points="157.200,59.700 163.900,59.700 163.900,113.700 157.200,113.700" fill="none" stroke="#1f5fbf" stroke-width="0.25" stroke-dasharray="1,0.6"/>
-<polygon points="162.700,59.700 163.900,59.700 163.900,113.700 162.700,113.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
-<polygon points="157.300,61.700 162.200,61.700 162.200,111.700 157.300,111.700" fill="none" stroke="#8a8a8a" stroke-width="0.20" stroke-dasharray="1,0.6"/>
+<clipPath id="h142"><rect x="156.000" y="123.700" width="3.400" height="11.500"/></clipPath>
+<g clip-path="url(#h142)"><line x1="144.500" y1="135.200" x2="156.000" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.700" y1="135.200" x2="157.200" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="146.900" y1="135.200" x2="158.400" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="148.100" y1="135.200" x2="159.600" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.300" y1="135.200" x2="160.800" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="150.500" y1="135.200" x2="162.000" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="151.700" y1="135.200" x2="163.200" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="152.900" y1="135.200" x2="164.400" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="154.100" y1="135.200" x2="165.600" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="155.300" y1="135.200" x2="166.800" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="156.500" y1="135.200" x2="168.000" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="157.700" y1="135.200" x2="169.200" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/><line x1="158.900" y1="135.200" x2="170.400" y2="123.700" stroke="#8a8a8a" stroke-width="0.15"/></g>
+<polygon points="156.000,123.700 159.400,123.700 159.400,135.200 156.000,135.200" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
+<text x="159.900" y="129.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.80" fill="#8a8a8a" text-anchor="start" font-weight="normal">Pocket lip</text>
+<polygon points="149.300,40.000 152.000,40.000 152.000,133.700 150.300,133.700 150.300,67.700 149.300,67.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
+<polygon points="152.000,41.700 152.800,41.700 152.800,133.700 152.000,133.700" fill="#b9dcb2" stroke="#2d6b2d" stroke-width="0.25"/>
+<polygon points="152.800,40.000 157.200,40.000 157.200,118.700 155.400,118.700 155.400,126.200 154.600,126.200 154.600,119.500 156.400,118.700 156.400,41.400 152.800,41.400" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
+<polygon points="157.200,60.700 162.700,60.700 162.700,62.100 157.200,62.100" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
+<polygon points="157.200,113.300 162.700,113.300 162.700,114.700 157.200,114.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
+<polygon points="157.200,60.700 163.900,60.700 163.900,114.700 157.200,114.700" fill="none" stroke="#1f5fbf" stroke-width="0.25" stroke-dasharray="1,0.6"/>
+<polygon points="162.700,60.700 163.900,60.700 163.900,114.700 162.700,114.700" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.25"/>
+<polygon points="157.300,62.700 162.200,62.700 162.200,112.700 157.300,112.700" fill="none" stroke="#8a8a8a" stroke-width="0.20" stroke-dasharray="1,0.6"/>
 <line x1="144.300" y1="68.700" x2="166.900" y2="68.700" stroke="#d0021b" stroke-width="0.25" stroke-dasharray="3,1.2"/>
 <line x1="149.300" y1="37.000" x2="163.900" y2="37.000" stroke="#111" stroke-width="0.18"/>
 <polygon points="149.300,37.000 150.829,36.527 150.829,37.473" fill="#111" stroke="#111" stroke-width="0.10"/>
 <polygon points="163.900,37.000 162.371,37.473 162.371,36.527" fill="#111" stroke="#111" stroke-width="0.10"/>
 <text x="156.600" y="36.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#111" text-anchor="middle" font-weight="normal">14.6</text>
-<line x1="150.300" y1="136.700" x2="152.800" y2="136.700" stroke="#111" stroke-width="0.18"/>
-<polygon points="150.300,136.700 151.829,136.227 151.829,137.173" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="152.800,136.700 151.271,137.173 151.271,136.227" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="150.300" y1="132.700" x2="150.300" y2="137.700" stroke="#111" stroke-width="0.12"/>
-<line x1="152.800" y1="132.700" x2="152.800" y2="137.700" stroke="#111" stroke-width="0.12"/>
-<text x="151.550" y="139.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#111" text-anchor="middle" font-weight="normal">2.5</text>
-<circle cx="150.700" cy="67.200" r="2.00" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="149.025" y1="66.107" x2="145.643" y2="63.902" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="143.800" cy="62.700" r="2.2" fill="#d0021b"/>
-<text x="143.800" y="63.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
-<circle cx="157.100" cy="81.700" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="159.310" y1="82.636" x2="166.874" y2="85.842" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="168.900" cy="86.700" r="2.2" fill="#d0021b"/>
-<text x="168.900" y="87.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
-<circle cx="162.900" cy="113.700" r="2.20" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="164.590" y1="115.108" x2="167.210" y2="117.292" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="168.900" cy="118.700" r="2.2" fill="#d0021b"/>
-<text x="168.900" y="119.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
+<line x1="150.300" y1="137.700" x2="152.800" y2="137.700" stroke="#111" stroke-width="0.18"/>
+<polygon points="150.300,137.700 151.829,137.227 151.829,138.173" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="152.800,137.700 151.271,138.173 151.271,137.227" fill="#111" stroke="#111" stroke-width="0.10"/>
+<line x1="150.300" y1="133.700" x2="150.300" y2="138.700" stroke="#111" stroke-width="0.12"/>
+<line x1="152.800" y1="133.700" x2="152.800" y2="138.700" stroke="#111" stroke-width="0.12"/>
+<text x="151.550" y="140.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="1.90" fill="#111" text-anchor="middle" font-weight="normal">2.5</text>
+<circle cx="150.700" cy="68.200" r="2.00" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="149.025" y1="67.107" x2="145.643" y2="64.902" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="143.800" cy="63.700" r="2.2" fill="#d0021b"/>
+<text x="143.800" y="64.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="157.100" cy="82.700" r="2.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="159.310" y1="83.636" x2="166.874" y2="86.842" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="168.900" cy="87.700" r="2.2" fill="#d0021b"/>
+<text x="168.900" y="88.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
+<circle cx="162.900" cy="114.700" r="2.20" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="164.590" y1="116.108" x2="167.210" y2="118.292" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="168.900" cy="119.700" r="2.2" fill="#d0021b"/>
+<text x="168.900" y="120.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
 <text x="193.000" y="26.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.60" fill="#111" text-anchor="start" font-weight="bold">DETAIL A  4:1  (the slot end, section)</text>
-<clipPath id="h180"><rect x="195.000" y="40.000" width="10.000" height="94.000"/></clipPath>
-<g clip-path="url(#h180)"><line x1="101.000" y1="134.000" x2="195.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="103.000" y1="134.000" x2="197.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="105.000" y1="134.000" x2="199.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="107.000" y1="134.000" x2="201.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="109.000" y1="134.000" x2="203.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="111.000" y1="134.000" x2="205.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="113.000" y1="134.000" x2="207.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="115.000" y1="134.000" x2="209.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="117.000" y1="134.000" x2="211.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="119.000" y1="134.000" x2="213.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="121.000" y1="134.000" x2="215.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="123.000" y1="134.000" x2="217.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="125.000" y1="134.000" x2="219.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="127.000" y1="134.000" x2="221.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="129.000" y1="134.000" x2="223.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="131.000" y1="134.000" x2="225.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="133.000" y1="134.000" x2="227.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="135.000" y1="134.000" x2="229.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="137.000" y1="134.000" x2="231.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="139.000" y1="134.000" x2="233.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="141.000" y1="134.000" x2="235.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="143.000" y1="134.000" x2="237.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.000" y1="134.000" x2="239.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="147.000" y1="134.000" x2="241.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.000" y1="134.000" x2="243.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="151.000" y1="134.000" x2="245.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="153.000" y1="134.000" x2="247.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="155.000" y1="134.000" x2="249.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="157.000" y1="134.000" x2="251.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="159.000" y1="134.000" x2="253.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="161.000" y1="134.000" x2="255.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="163.000" y1="134.000" x2="257.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="165.000" y1="134.000" x2="259.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="167.000" y1="134.000" x2="261.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="169.000" y1="134.000" x2="263.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="171.000" y1="134.000" x2="265.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="173.000" y1="134.000" x2="267.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="175.000" y1="134.000" x2="269.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="177.000" y1="134.000" x2="271.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="179.000" y1="134.000" x2="273.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="181.000" y1="134.000" x2="275.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="183.000" y1="134.000" x2="277.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="185.000" y1="134.000" x2="279.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="187.000" y1="134.000" x2="281.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="189.000" y1="134.000" x2="283.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="191.000" y1="134.000" x2="285.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="193.000" y1="134.000" x2="287.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="195.000" y1="134.000" x2="289.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="197.000" y1="134.000" x2="291.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="199.000" y1="134.000" x2="293.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="201.000" y1="134.000" x2="295.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="203.000" y1="134.000" x2="297.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
+<clipPath id="h178"><rect x="195.000" y="40.000" width="10.000" height="94.000"/></clipPath>
+<g clip-path="url(#h178)"><line x1="101.000" y1="134.000" x2="195.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="103.000" y1="134.000" x2="197.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="105.000" y1="134.000" x2="199.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="107.000" y1="134.000" x2="201.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="109.000" y1="134.000" x2="203.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="111.000" y1="134.000" x2="205.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="113.000" y1="134.000" x2="207.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="115.000" y1="134.000" x2="209.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="117.000" y1="134.000" x2="211.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="119.000" y1="134.000" x2="213.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="121.000" y1="134.000" x2="215.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="123.000" y1="134.000" x2="217.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="125.000" y1="134.000" x2="219.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="127.000" y1="134.000" x2="221.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="129.000" y1="134.000" x2="223.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="131.000" y1="134.000" x2="225.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="133.000" y1="134.000" x2="227.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="135.000" y1="134.000" x2="229.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="137.000" y1="134.000" x2="231.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="139.000" y1="134.000" x2="233.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="141.000" y1="134.000" x2="235.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="143.000" y1="134.000" x2="237.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="145.000" y1="134.000" x2="239.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="147.000" y1="134.000" x2="241.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="149.000" y1="134.000" x2="243.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="151.000" y1="134.000" x2="245.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="153.000" y1="134.000" x2="247.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="155.000" y1="134.000" x2="249.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="157.000" y1="134.000" x2="251.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="159.000" y1="134.000" x2="253.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="161.000" y1="134.000" x2="255.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="163.000" y1="134.000" x2="257.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="165.000" y1="134.000" x2="259.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="167.000" y1="134.000" x2="261.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="169.000" y1="134.000" x2="263.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="171.000" y1="134.000" x2="265.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="173.000" y1="134.000" x2="267.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="175.000" y1="134.000" x2="269.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="177.000" y1="134.000" x2="271.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="179.000" y1="134.000" x2="273.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="181.000" y1="134.000" x2="275.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="183.000" y1="134.000" x2="277.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="185.000" y1="134.000" x2="279.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="187.000" y1="134.000" x2="281.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="189.000" y1="134.000" x2="283.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="191.000" y1="134.000" x2="285.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="193.000" y1="134.000" x2="287.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="195.000" y1="134.000" x2="289.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="197.000" y1="134.000" x2="291.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="199.000" y1="134.000" x2="293.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="201.000" y1="134.000" x2="295.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="203.000" y1="134.000" x2="297.000" y2="40.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
 <polygon points="195.000,40.000 205.000,40.000 205.000,134.000 195.000,134.000" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
-<clipPath id="h183"><rect x="228.600" y="90.000" width="7.200" height="44.000"/></clipPath>
-<g clip-path="url(#h183)"><line x1="184.600" y1="134.000" x2="228.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="186.600" y1="134.000" x2="230.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="188.600" y1="134.000" x2="232.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="190.600" y1="134.000" x2="234.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="192.600" y1="134.000" x2="236.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="194.600" y1="134.000" x2="238.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="196.600" y1="134.000" x2="240.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="198.600" y1="134.000" x2="242.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="200.600" y1="134.000" x2="244.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="202.600" y1="134.000" x2="246.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="204.600" y1="134.000" x2="248.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="206.600" y1="134.000" x2="250.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="208.600" y1="134.000" x2="252.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="210.600" y1="134.000" x2="254.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="212.600" y1="134.000" x2="256.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="214.600" y1="134.000" x2="258.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="216.600" y1="134.000" x2="260.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="218.600" y1="134.000" x2="262.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="220.600" y1="134.000" x2="264.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="222.600" y1="134.000" x2="266.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="224.600" y1="134.000" x2="268.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="226.600" y1="134.000" x2="270.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="228.600" y1="134.000" x2="272.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="230.600" y1="134.000" x2="274.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="232.600" y1="134.000" x2="276.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="234.600" y1="134.000" x2="278.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
+<clipPath id="h181"><rect x="228.600" y="90.000" width="7.200" height="44.000"/></clipPath>
+<g clip-path="url(#h181)"><line x1="184.600" y1="134.000" x2="228.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="186.600" y1="134.000" x2="230.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="188.600" y1="134.000" x2="232.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="190.600" y1="134.000" x2="234.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="192.600" y1="134.000" x2="236.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="194.600" y1="134.000" x2="238.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="196.600" y1="134.000" x2="240.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="198.600" y1="134.000" x2="242.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="200.600" y1="134.000" x2="244.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="202.600" y1="134.000" x2="246.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="204.600" y1="134.000" x2="248.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="206.600" y1="134.000" x2="250.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="208.600" y1="134.000" x2="252.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="210.600" y1="134.000" x2="254.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="212.600" y1="134.000" x2="256.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="214.600" y1="134.000" x2="258.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="216.600" y1="134.000" x2="260.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="218.600" y1="134.000" x2="262.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="220.600" y1="134.000" x2="264.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="222.600" y1="134.000" x2="266.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="224.600" y1="134.000" x2="268.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="226.600" y1="134.000" x2="270.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="228.600" y1="134.000" x2="272.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="230.600" y1="134.000" x2="274.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="232.600" y1="134.000" x2="276.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="234.600" y1="134.000" x2="278.600" y2="90.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
 <polygon points="228.600,90.000 235.800,90.000 235.800,134.000 228.600,134.000" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
 <text x="232.200" y="86.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#8a8a8a" text-anchor="middle" font-weight="normal">lip</text>
 <text x="200.000" y="48.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.20" fill="#8a8a8a" text-anchor="middle" font-weight="normal">floor</text>
@@ -226,123 +224,120 @@
 <circle cx="237.400" cy="126.000" r="2.2" fill="#d0021b"/>
 <text x="237.400" y="127.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
 <text x="193.000" y="156.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.60" fill="#111" text-anchor="start" font-weight="bold">DETAIL B  4:1  (east wall, the microSD window)</text>
-<polygon points="205.000,162.000 215.800,162.000 215.800,254.000 209.000,254.000 209.000,220.000 205.000,220.000" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
+<polygon points="205.000,162.000 215.800,162.000 215.800,254.000 209.000,254.000 209.000,224.000 205.000,224.000" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
 <polygon points="215.800,162.000 236.600,162.000 236.600,254.000 215.800,254.000" fill="#eaf1fb" stroke="#1f5fbf" stroke-width="0.30"/>
 <polygon points="218.200,175.200 228.600,175.200 228.600,224.800 218.200,224.800" fill="#fff" stroke="#1f5fbf" stroke-width="0.30"/>
 <text x="223.400" y="200.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#1f5fbf" text-anchor="middle" font-weight="normal" transform="rotate(-90 223.400 200.000)">window</text>
-<clipPath id="h229"><rect x="199.000" y="224.000" width="10.000" height="30.000"/></clipPath>
-<g clip-path="url(#h229)"><line x1="169.000" y1="254.000" x2="199.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="171.000" y1="254.000" x2="201.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="173.000" y1="254.000" x2="203.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="175.000" y1="254.000" x2="205.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="177.000" y1="254.000" x2="207.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="179.000" y1="254.000" x2="209.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="181.000" y1="254.000" x2="211.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="183.000" y1="254.000" x2="213.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="185.000" y1="254.000" x2="215.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="187.000" y1="254.000" x2="217.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="189.000" y1="254.000" x2="219.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="191.000" y1="254.000" x2="221.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="193.000" y1="254.000" x2="223.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="195.000" y1="254.000" x2="225.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="197.000" y1="254.000" x2="227.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="199.000" y1="254.000" x2="229.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="201.000" y1="254.000" x2="231.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="203.000" y1="254.000" x2="233.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="205.000" y1="254.000" x2="235.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="207.000" y1="254.000" x2="237.000" y2="224.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
-<polygon points="199.000,224.000 209.000,224.000 209.000,254.000 199.000,254.000" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
-<line x1="195.000" y1="228.000" x2="244.600" y2="228.000" stroke="#d0021b" stroke-width="0.35" stroke-dasharray="3,1.2"/>
-<text x="245.800" y="230.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#d0021b" text-anchor="start" font-weight="normal">recess line (64)</text>
-<line x1="195.000" y1="224.000" x2="244.600" y2="224.000" stroke="#d0021b" stroke-width="0.35"/>
-<text x="245.800" y="222.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket top, full (65)</text>
+<clipPath id="h227"><rect x="199.000" y="228.000" width="10.000" height="26.000"/></clipPath>
+<g clip-path="url(#h227)"><line x1="173.000" y1="254.000" x2="199.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="175.000" y1="254.000" x2="201.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="177.000" y1="254.000" x2="203.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="179.000" y1="254.000" x2="205.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="181.000" y1="254.000" x2="207.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="183.000" y1="254.000" x2="209.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="185.000" y1="254.000" x2="211.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="187.000" y1="254.000" x2="213.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="189.000" y1="254.000" x2="215.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="191.000" y1="254.000" x2="217.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="193.000" y1="254.000" x2="219.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="195.000" y1="254.000" x2="221.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="197.000" y1="254.000" x2="223.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="199.000" y1="254.000" x2="225.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="201.000" y1="254.000" x2="227.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="203.000" y1="254.000" x2="229.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="205.000" y1="254.000" x2="231.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/><line x1="207.000" y1="254.000" x2="233.000" y2="228.000" stroke="#8a8a8a" stroke-width="0.15"/></g>
+<polygon points="199.000,228.000 209.000,228.000 209.000,254.000 199.000,254.000" fill="none" stroke="#8a8a8a" stroke-width="0.20"/>
+<line x1="195.000" y1="228.000" x2="244.600" y2="228.000" stroke="#d0021b" stroke-width="0.35"/>
+<text x="251.000" y="226.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#d0021b" text-anchor="start" font-weight="normal">Pocket top (65)</text>
 <line x1="241.400" y1="224.800" x2="241.400" y2="228.000" stroke="#111" stroke-width="0.18"/>
 <polygon points="241.400,224.800 241.873,226.329 240.927,226.329" fill="#111" stroke="#111" stroke-width="0.10"/>
 <polygon points="241.400,228.000 240.927,226.471 241.873,226.471" fill="#111" stroke="#111" stroke-width="0.10"/>
 <line x1="219.000" y1="224.800" x2="242.400" y2="224.800" stroke="#111" stroke-width="0.12"/>
 <line x1="219.000" y1="228.000" x2="242.400" y2="228.000" stroke="#111" stroke-width="0.12"/>
 <text x="242.600" y="227.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">0.8</text>
-<line x1="199.400" y1="220.000" x2="199.400" y2="224.000" stroke="#111" stroke-width="0.18"/>
-<polygon points="199.400,220.000 199.873,221.529 198.927,221.529" fill="#111" stroke="#111" stroke-width="0.10"/>
-<polygon points="199.400,224.000 198.927,222.471 199.873,222.471" fill="#111" stroke="#111" stroke-width="0.10"/>
-<line x1="209.000" y1="220.000" x2="198.400" y2="220.000" stroke="#111" stroke-width="0.12"/>
+<line x1="199.400" y1="224.000" x2="199.400" y2="228.000" stroke="#111" stroke-width="0.18"/>
+<polygon points="199.400,224.000 199.873,225.529 198.927,225.529" fill="#111" stroke="#111" stroke-width="0.10"/>
+<polygon points="199.400,228.000 198.927,226.471 199.873,226.471" fill="#111" stroke="#111" stroke-width="0.10"/>
 <line x1="209.000" y1="224.000" x2="198.400" y2="224.000" stroke="#111" stroke-width="0.12"/>
-<text x="198.200" y="222.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="end" font-weight="normal">1.0</text>
+<line x1="209.000" y1="228.000" x2="198.400" y2="228.000" stroke="#111" stroke-width="0.12"/>
+<text x="198.200" y="226.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="end" font-weight="normal">1.0</text>
 <circle cx="223.000" cy="226.400" r="3.40" fill="none" stroke="#d0021b" stroke-width="0.45"/>
 <line x1="225.970" y1="224.746" x2="252.678" y2="209.870" stroke="#d0021b" stroke-width="0.30"/>
 <circle cx="254.600" cy="208.800" r="2.2" fill="#d0021b"/>
 <text x="254.600" y="209.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
-<circle cx="207.400" cy="222.000" r="3.00" fill="none" stroke="#d0021b" stroke-width="0.45"/>
-<line x1="205.150" y1="220.015" x2="188.650" y2="205.456" stroke="#d0021b" stroke-width="0.30"/>
-<circle cx="187.000" cy="204.000" r="2.2" fill="#d0021b"/>
-<text x="187.000" y="205.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
-<text x="193.000" y="260.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.10" fill="#111" text-anchor="start" font-weight="normal">The USB-C window (west) is the same, with 2.3 mm from the full top to a 12.35 mm plug (2).</text>
+<circle cx="207.400" cy="226.000" r="3.00" fill="none" stroke="#d0021b" stroke-width="0.45"/>
+<line x1="205.150" y1="224.015" x2="188.650" y2="209.456" stroke="#d0021b" stroke-width="0.30"/>
+<circle cx="187.000" cy="208.000" r="2.2" fill="#d0021b"/>
+<text x="187.000" y="209.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="193.000" y="260.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.10" fill="#111" text-anchor="start" font-weight="normal">The USB-C window (west) is the same, with 3.3 mm from the Pocket's top to a 12.35 mm plug (2).</text>
 <text x="262.000" y="26.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.60" fill="#111" text-anchor="start" font-weight="bold">WHAT TO MEASURE</text>
 <circle cx="264.20" cy="31.20" r="2.2" fill="#d0021b"/>
 <text x="264.200" y="32.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
 <text x="268.000" y="32.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Pocket top to the microSD window (east)</text>
-<text x="268.000" y="35.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 0.8 mm above the 64 mm line, -0.2 against the full 65 mm top (window's lower</text>
-<text x="268.000" y="37.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">edge 64.8 mm from the insertion edge)</text>
+<text x="268.000" y="35.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 0.8 mm (window's lower edge 65.8 mm from the insertion edge; the Pocket's top,</text>
+<text x="268.000" y="37.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">side walls included, 65)</text>
 <text x="268.000" y="40.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank. Feeler gauge or calipers from the Pocket's side wall top</text>
 <text x="268.000" y="43.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">(east) to the window's lower edge.</text>
 <text x="268.000" y="45.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: A gap of at least 0.3 mm; a card goes in and out (push-push) without touching</text>
-<text x="268.000" y="48.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">the Pocket. If the side walls reach 65 mm, the window is 0.2 mm too low: note</text>
-<text x="268.000" y="51.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">it.</text>
-<line x1="262.000" y1="54.500" x2="410.000" y2="54.500" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="56.70" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="57.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
-<text x="268.000" y="57.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Pocket top to a USB-C plug (west)</text>
-<text x="268.000" y="60.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 2.3 mm to the full 65 mm top (a 12.35 mm overmold's lower edge 67.3 mm from</text>
-<text x="268.000" y="63.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">the insertion edge)</text>
-<text x="268.000" y="65.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure your cable's overmold width. Seat the blank and plug the cable in.</text>
-<text x="268.000" y="68.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The plug seats fully; its overmold is clear of the Pocket's top and of the</text>
-<text x="268.000" y="71.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">shell.</text>
-<line x1="262.000" y1="74.600" x2="410.000" y2="74.600" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="76.80" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="77.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
-<text x="268.000" y="77.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The back's step above the Pocket top</text>
-<text x="268.000" y="80.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 1.0 mm above the full 65 mm top (the 2.7 mm back ends 66.0 mm from the</text>
-<text x="268.000" y="83.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">insertion edge)</text>
-<text x="268.000" y="86.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank and look along the back: the step must be outside the recess.</text>
-<text x="268.000" y="88.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The 1.7 mm wall lies flat on the recess floor; the step does not ride on the</text>
-<text x="268.000" y="91.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pocket's top.</text>
-<line x1="262.000" y1="94.700" x2="410.000" y2="94.700" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="96.90" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="97.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
-<text x="268.000" y="97.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The stack at the contacts: wall + board</text>
-<text x="268.000" y="100.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 1.7 + 0.8 = 2.5 mm (the rig: 1.7 + 0.85)</text>
-<text x="268.000" y="103.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Calipers over the printed wall at the tab, then over wall + a 0.8 mm board (or</text>
-<text x="268.000" y="106.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">blank).</text>
-<text x="268.000" y="108.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: 2.5 mm +- 0.1; on the bench, the slot's contacts press (the rig's link test).</text>
-<line x1="262.000" y1="112.100" x2="410.000" y2="112.100" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="114.30" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="115.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
-<text x="268.000" y="115.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Under the Pocket's lip: back face to the low band</text>
-<text x="268.000" y="118.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 5.1 mm (wall 1.7 + board 0.8 + parts 1.45 + 0.35 + roof 0.8), from 7.5 to 15.0</text>
-<text x="268.000" y="120.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">mm up</text>
-<text x="268.000" y="123.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure the Pocket's opening under the lip: recess floor to the lip's</text>
-<text x="268.000" y="126.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">underside.</text>
-<text x="268.000" y="128.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The opening is at least 5.4 mm (0.3 to slide); the blank goes in without</text>
-<text x="268.000" y="131.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">force.</text>
-<line x1="262.000" y1="134.900" x2="410.000" y2="134.900" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="137.10" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="138.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
-<text x="268.000" y="137.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The voltage-switch corner (left, pin 1's side)</text>
-<text x="268.000" y="140.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the shell steps out 18.6 mm from the insertion edge (the switch needs 10)</text>
-<text x="268.000" y="143.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank fully and check the switch; with a board, measure pin 1.</text>
-<text x="268.000" y="146.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The switch is never pressed: the slot stays at 3.3 V.</text>
-<line x1="262.000" y1="149.600" x2="410.000" y2="149.600" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="151.80" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="152.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
-<text x="268.000" y="152.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Width in the recess</text>
-<text x="268.000" y="155.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 54.8 mm over the walls (board 51.4 + 2 x 1.7); the tab 49.2</text>
-<text x="268.000" y="158.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Calipers across the recess, and between the shoulder buttons.</text>
-<text x="268.000" y="161.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: It slides in without force; at most 57 mm where it stands between the shoulder</text>
-<text x="268.000" y="163.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">buttons, and they are not pressed.</text>
-<line x1="262.000" y1="167.000" x2="410.000" y2="167.000" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="169.20" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="170.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
-<text x="268.000" y="170.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The front band's end to the contacts</text>
-<text x="268.000" y="173.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the band ends 7.5 mm from the insertion edge; the fingers run 7.0 mm up</text>
-<text x="268.000" y="175.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Look into the slot: how far up do the contact springs reach?</text>
-<text x="268.000" y="178.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The springs touch only the fingers (they reach less than 7.5 mm up).</text>
-<line x1="262.000" y1="181.700" x2="410.000" y2="181.700" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="183.90" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="184.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
-<text x="268.000" y="184.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The battery bay's lower end to the lip</text>
-<text x="268.000" y="187.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the bay ends 19.0 mm from the insertion edge, 13.6 mm high off the back face;</text>
-<text x="268.000" y="190.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">the lip is about 10</text>
-<text x="268.000" y="193.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank with the bay and lid on.</text>
-<text x="268.000" y="195.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: No contact between the bay and the lip.</text>
-<line x1="262.000" y1="199.100" x2="410.000" y2="199.100" stroke="#8a8a8a" stroke-width="0.10"/>
-<circle cx="264.20" cy="201.30" r="2.2" fill="#d0021b"/>
-<text x="264.200" y="202.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
-<text x="268.000" y="202.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">How far the shell stands out of the recess</text>
-<text x="268.000" y="205.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 13.6 mm from the back face to the lid</text>
-<text x="268.000" y="207.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure the recess depth (floor to the Pocket's back surface) beside the slot.</text>
-<text x="268.000" y="210.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: For the record: nothing on the Pocket touches the bay or the lid.</text>
-<line x1="262.000" y1="213.800" x2="410.000" y2="213.800" stroke="#8a8a8a" stroke-width="0.10"/>
+<text x="268.000" y="48.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">the Pocket.</text>
+<line x1="262.000" y1="51.800" x2="410.000" y2="51.800" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="54.00" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="55.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="268.000" y="54.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Pocket top to a USB-C plug (west)</text>
+<text x="268.000" y="57.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 3.3 mm to the 65 mm top (a 12.35 mm overmold's lower edge 68.3 mm from the</text>
+<text x="268.000" y="60.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">insertion edge)</text>
+<text x="268.000" y="63.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure your cable's overmold width. Seat the blank and plug the cable in.</text>
+<text x="268.000" y="65.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The plug seats fully; its overmold is clear of the Pocket's top and of the</text>
+<text x="268.000" y="68.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">shell.</text>
+<line x1="262.000" y1="71.900" x2="410.000" y2="71.900" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="74.10" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="75.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="268.000" y="74.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The back's step above the Pocket top</text>
+<text x="268.000" y="77.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 1.0 mm above the 65 mm top (the 2.7 mm back ends 66.0 mm from the insertion</text>
+<text x="268.000" y="80.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">edge)</text>
+<text x="268.000" y="83.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank and look along the back: the step must be outside the recess.</text>
+<text x="268.000" y="86.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The 1.7 mm wall lies flat on the recess floor; the step does not ride on the</text>
+<text x="268.000" y="88.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pocket's top.</text>
+<line x1="262.000" y1="92.000" x2="410.000" y2="92.000" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="94.20" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="95.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="268.000" y="95.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The stack at the contacts: wall + board</text>
+<text x="268.000" y="98.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 1.7 + 0.8 = 2.5 mm (the rig: 1.7 + 0.85)</text>
+<text x="268.000" y="100.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Calipers over the printed wall at the tab, then over wall + a 0.8 mm board (or</text>
+<text x="268.000" y="103.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">blank).</text>
+<text x="268.000" y="106.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: 2.5 mm +- 0.1; on the bench, the slot's contacts press (the rig's link test).</text>
+<line x1="262.000" y1="109.400" x2="410.000" y2="109.400" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="111.60" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="112.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<text x="268.000" y="112.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Under the Pocket's lip: back face to the low band</text>
+<text x="268.000" y="115.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 5.1 mm (wall 1.7 + board 0.8 + parts 1.45 + 0.35 + roof 0.8), from 7.5 to 15.0</text>
+<text x="268.000" y="118.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">mm up</text>
+<text x="268.000" y="120.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure the Pocket's opening under the lip: recess floor to the lip's</text>
+<text x="268.000" y="123.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">underside.</text>
+<text x="268.000" y="126.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The opening is at least 5.4 mm (0.3 to slide); the blank goes in without</text>
+<text x="268.000" y="128.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">force.</text>
+<line x1="262.000" y1="132.200" x2="410.000" y2="132.200" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="134.40" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="135.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<text x="268.000" y="135.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The voltage-switch corner (left, pin 1's side)</text>
+<text x="268.000" y="138.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the shell steps out 18.6 mm from the insertion edge (the switch needs 10)</text>
+<text x="268.000" y="140.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank fully and check the switch; with a board, measure pin 1.</text>
+<text x="268.000" y="143.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The switch is never pressed: the slot stays at 3.3 V.</text>
+<line x1="262.000" y1="146.900" x2="410.000" y2="146.900" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="149.10" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="150.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">7</text>
+<text x="268.000" y="149.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">Width in the recess</text>
+<text x="268.000" y="152.900" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 54.8 mm over the walls (board 51.4 + 2 x 1.7); the tab 49.2</text>
+<text x="268.000" y="155.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Calipers across the recess, and between the shoulder buttons.</text>
+<text x="268.000" y="158.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: It slides in without force; at most 57 mm where it stands between the shoulder</text>
+<text x="268.000" y="161.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">buttons, and they are not pressed.</text>
+<line x1="262.000" y1="164.300" x2="410.000" y2="164.300" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="166.50" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="167.500" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">8</text>
+<text x="268.000" y="167.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The front band's end to the contacts</text>
+<text x="268.000" y="170.300" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the band ends 7.5 mm from the insertion edge; the fingers run 7.0 mm up</text>
+<text x="268.000" y="173.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Look into the slot: how far up do the contact springs reach?</text>
+<text x="268.000" y="175.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: The springs touch only the fingers (they reach less than 7.5 mm up).</text>
+<line x1="262.000" y1="179.000" x2="410.000" y2="179.000" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="181.20" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="182.200" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">9</text>
+<text x="268.000" y="182.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">The battery bay's lower end to the lip</text>
+<text x="268.000" y="185.000" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: the bay ends 19.0 mm from the insertion edge, 13.6 mm high off the back face;</text>
+<text x="268.000" y="187.700" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">the lip is about 10</text>
+<text x="268.000" y="190.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Seat the blank with the bay and lid on.</text>
+<text x="268.000" y="193.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: No contact between the bay and the lip.</text>
+<line x1="262.000" y1="196.400" x2="410.000" y2="196.400" stroke="#8a8a8a" stroke-width="0.10"/>
+<circle cx="264.20" cy="198.60" r="2.2" fill="#d0021b"/>
+<text x="264.200" y="199.600" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#fff" text-anchor="middle" font-weight="bold">10</text>
+<text x="268.000" y="199.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.40" fill="#111" text-anchor="start" font-weight="bold">How far the shell stands out of the recess</text>
+<text x="268.000" y="202.400" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">Design: 13.6 mm from the back face to the lid</text>
+<text x="268.000" y="205.100" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#111" text-anchor="start" font-weight="normal">How: Measure the recess depth (floor to the Pocket's back surface) beside the slot.</text>
+<text x="268.000" y="207.800" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.00" fill="#2d6b2d" text-anchor="start" font-weight="normal">Pass: For the record: nothing on the Pocket touches the bay or the lid.</text>
+<line x1="262.000" y1="211.100" x2="410.000" y2="211.100" stroke="#8a8a8a" stroke-width="0.10"/>
 <polygon points="12.000,282.000 22.000,282.000 22.000,284.000 12.000,284.000" fill="#111" stroke="#111" stroke-width="0.20"/>
 <polygon points="22.000,282.000 32.000,282.000 32.000,284.000 22.000,284.000" fill="#fff" stroke="#111" stroke-width="0.20"/>
 <polygon points="32.000,282.000 42.000,282.000 42.000,284.000 32.000,284.000" fill="#111" stroke="#111" stroke-width="0.20"/>
