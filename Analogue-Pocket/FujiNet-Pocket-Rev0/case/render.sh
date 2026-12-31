@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Re-render the draft shell after the layout has re-run (tools/gen_pcb.py writes board-anchors.scad):
 # the four STLs in stl/, and shell-front.png and shell-back.png (each part from outside and from
-# inside, side by side).  shell-parts.png (lid and plungers) is left as it is.
+# inside, side by side), and the fit drawing (drawing.py).  shell-parts.png (lid and plungers) is
+# left as it is.
 # Needs OpenSCAD 2021.01, and for the pictures xvfb-run (OpenSCAD draws them with OpenGL) and
 # Python 3 with Pillow.  CERN-OHL-W-2.0, FujiNet Pocket Rev0.
 set -euo pipefail
@@ -30,4 +31,5 @@ for a, b, out in (('f_out', 'f_in', 'shell-front.png'), ('b_out', 'b_in', 'shell
     im.paste(i1, (0, 0)); im.paste(i2, (i1.width, 0))
     im.save(out)
 EOF
+python3 drawing.py || echo "render.sh: drawing.py needs shapely and cairosvg"
 echo "render.sh: stl/*.stl, shell-front.png, shell-back.png"

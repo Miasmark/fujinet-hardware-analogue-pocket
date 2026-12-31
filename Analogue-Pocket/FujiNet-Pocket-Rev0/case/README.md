@@ -8,7 +8,12 @@ it has to respect.
 `FujiNet-Pocket-Shell.scad` (OpenSCAD 2021.01) builds three parts from `board-anchors.scad`, so it
 follows the board whenever the layout is re-run. Pick the part with `-D 'part="front"'`, `"lid"`,
 `"plungers"`, `"back"`, `"assembly"` or `"all"`; ready STLs are in `stl/`. `render.sh` re-renders the
-STLs and the two pictures below after the layout has re-run.
+STLs and the two pictures below after the layout has re-run, and `drawing.py` the fit drawing.
+
+**Fit drawing:** `FujiNet-Pocket-Fit.pdf` (A3; print at 100 %, the 50 mm bar must measure 50 mm):
+front and side views 1:1, the slot end and the microSD window 4:1, and ten clearances circled and
+numbered, each with its design value, how to measure it on a Pocket, and what passes. Fit a
+printed blank against it before ordering boards.
 
 | Part | What | Print |
 |---|---|---|
