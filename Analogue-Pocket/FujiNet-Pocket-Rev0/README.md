@@ -383,8 +383,11 @@ renders and the shell anchors, and fit a printed blank.
 
 1. **Edge:** measured (2026-12-24, above), and the layout follows it: the recess line, the
    connectors, the board's height and thickness, the wall behind it.
-2. **Shell:** print a blank with the GBA-shaped corner first, and check that it seats fully and
-   clears the voltage switch and the shoulder buttons (`case/README.md`).
+2. **Shell:** the ten clearances on the fit drawing (`case/FujiNet-Pocket-Fit.pdf`) were measured
+   on a Pocket (2026-12-31) and look right, with the Pocket's top at 65 mm, side walls included.
+   Still to do: print a blank with the GBA-shaped corner, and check that it seats fully, clears
+   the voltage switch and the shoulder buttons, and that board and wall make the contacts press
+   (`case/README.md`).
 3. **Sourcing:** no LCSC code chosen yet for SN74LVC1G34DBVR, MCP73831T-2ACI/OT, TPS63001DRCR,
    SWPA4030S1R5NT and the green LED (`FujiNet-Pocket-Rev0-BOM.csv`).
 4. **The inductor's saturation current** against the TPS63001's switch current limit (datasheet).

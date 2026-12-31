@@ -12,8 +12,9 @@ STLs and the two pictures below after the layout has re-run, and `drawing.py` th
 
 **Fit drawing:** `FujiNet-Pocket-Fit.pdf` (A3; print at 100 %, the 50 mm bar must measure 50 mm):
 front and side views 1:1, the slot end and the microSD window 4:1, and ten clearances circled and
-numbered, each with its design value, how to measure it on a Pocket, and what passes. Fit a
-printed blank against it before ordering boards.
+numbered, each with its design value, how to measure it on a Pocket, and what passes. Measured
+on a Pocket against it (2026-12-31): all ten look right, with the Pocket's top at 65 mm. A printed
+blank has not been fitted yet; fit one before ordering boards.
 
 | Part | What | Print |
 |---|---|---|
