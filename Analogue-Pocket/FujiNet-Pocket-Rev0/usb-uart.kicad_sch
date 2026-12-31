@@ -1208,177 +1208,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:ESD5Zxx"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESD5Zxx"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SOD-523"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ESD Protection Diode, SOD-523"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "esd tvs unidirectional diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D?SOD?523*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESD5Zxx_0_1"
-				(polyline
-					(pts
-						(xy -1.27 -1.27)
-						(xy -1.27 1.27)
-						(xy -0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0)
-						(xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27)
-						(xy 1.27 1.27)
-						(xy -1.27 0)
-						(xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD5Zxx_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_USB:CP2102N-Axx-xQFN28"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2841,7 +2670,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:ESD5Zxx")
+		(lib_id "Device:D_TVS")
 		(at 81.28 54.61 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2858,7 +2687,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ESD5Z5.0T1G"
+		(property "Value" "TPD1E10B06"
 			(at 78.74 55.88 90)
 			(effects
 				(font
@@ -2876,7 +2705,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd5z2.5t1-d.pdf"
+		(property "Datasheet" ""
 			(at 81.28 54.61 90)
 			(effects
 				(font
@@ -2885,7 +2714,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ESD"
+		(property "Description" "ESD 12pF bidir"
 			(at 81.28 54.61 90)
 			(effects
 				(font
@@ -2894,7 +2723,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ESD5Z5.0T1G"
+		(property "MPN" "TPD1E10B06DYAR"
 			(at 81.28 54.61 90)
 			(effects
 				(font
@@ -2903,7 +2732,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C82044"
+		(property "LCSC" "C3712135"
 			(at 81.28 54.61 90)
 			(effects
 				(font
@@ -2945,7 +2774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "4.7uF"
 			(at 97.282 55.88 0)
 			(effects
 				(font
@@ -2981,7 +2810,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 93.98 54.61 0)
 			(effects
 				(font
@@ -2990,7 +2819,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C19666"
 			(at 93.98 54.61 0)
 			(effects
 				(font
@@ -3631,7 +3460,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "4.7k"
 			(at 121.666 55.88 0)
 			(effects
 				(font
@@ -3667,7 +3496,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF2202T5E"
+		(property "MPN" "0603WAF4701T5E"
 			(at 119.38 54.61 0)
 			(effects
 				(font
@@ -3676,7 +3505,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C31850"
+		(property "LCSC" "C23162"
 			(at 119.38 54.61 0)
 			(effects
 				(font
@@ -3718,7 +3547,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "10k"
 			(at 131.826 76.2 0)
 			(effects
 				(font
@@ -3754,7 +3583,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF4702T5E"
+		(property "MPN" "0603WAF1002T5E"
 			(at 129.54 74.93 0)
 			(effects
 				(font
@@ -3763,7 +3592,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C25804"
 			(at 129.54 74.93 0)
 			(effects
 				(font

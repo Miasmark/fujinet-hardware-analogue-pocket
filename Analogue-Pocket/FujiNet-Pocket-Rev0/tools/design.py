@@ -207,7 +207,9 @@ add('U', 'RF_Module:ESP32-S3-WROOM-1', 'ESP32-S3-WROOM-1-N16R8', FP('ESP32-S3-WR
 C('22uF', '+3V3', desc='S3 bulk (WiFi TX bursts)', key='C_S3BULK')
 C('100nF', '+3V3', desc='S3 decoupling', key='C_S3')
 R('10k', '+3V3', 'S3_EN', desc='EN pull-up', key='R_EN')
-C('1uF', 'S3_EN', desc='EN power-on delay', key='C_EN')
+# 4.7 uF, not Espressif's 1 uF: one part type fewer at JLC (each costs a feeder fee); 10k x 4.7 uF
+# = 47 ms, a slower but still clean power-on reset.
+C('4.7uF', 'S3_EN', desc='EN power-on delay', key='C_EN')
 SW('S3_RST', 'S3_EN', 'ESP32-S3 EN (reset)', key='SW_S3EN')
 SW('S3_BOOT', 'S3_IO0', 'ESP32-S3 BOOT (IO0)', key='SW_S3BOOT')
 add('J', '%s:MicroSD_TF015' % LIB, 'microSD', FP('TF-SMD_TF-015'),
@@ -216,7 +218,7 @@ add('J', '%s:MicroSD_TF015' % LIB, 'microSD', FP('TF-SMD_TF-015'),
     mpn='TF-015', lcsc='C113206', desc='microSD push-push, SPI mode', key='J_SD')
 RN('4x10k', ['SD_CS', 'SD_MISO', 'SD_DAT1', 'SD_DAT2'], '+3V3', desc='SD pull-ups', key='RN_SD')
 R('10k', '+3V3', 'SD_CD', desc='card-detect pull-up', key='R_SDCD')
-C('10uF', '+3V3', desc='microSD supply', key='C_SD')
+C('4.7uF', '+3V3', desc='microSD supply', key='C_SD')   # 4.7 uF: one part type fewer; 3 x 22 uF on the rail
 # status LEDs, active low from +3V3 (the WS2812 of the 7800 board needs 3.7 V or more; this board
 # has no 5 V rail): WiFi (green) and bus activity (red)
 R('1k', '+3V3', 'LED_WIFI_A', desc='WiFi LED series', key='R_LWIFI')
@@ -233,16 +235,16 @@ add('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C', FP('USB_C_Receptacle_
     mpn='TYPE-C-31-M-12', lcsc='C165948', desc='charging + S3 programming', key='J_USB')
 R('5.1k', 'CC1', 'GND', desc='UFP Rd', key='R_CC1')
 R('5.1k', 'CC2', 'GND', desc='UFP Rd', key='R_CC2')
-# VBUS: ESD5Z5.0T1G (80 pF max, harmless on a supply).  D+/D-: TPD1E10B06 in the same SOD-523,
-# bidirectional, 12 pF typ (TI data sheet) -- the ESD5Z's 80 pF max on each data line was too
-# much for full-speed USB.
+# ESD: TPD1E10B06 on D+, D- and VBUS, one part type (each costs a feeder fee at JLC): SOD-523,
+# bidirectional, 12 pF typ (TI data sheet; the ESD5Z5.0T1G it replaced had 80 pF max, too much
+# for full-speed USB), 5.5 V working voltage (the ESD5Z's was 5.0 V).
 # (added in this order so the references stay D3 = D+, D4 = D-, D5 = VBUS)
-for n, k in (('UBRG_DP', 'D_ESDP'), ('UBRG_DM', 'D_ESDM')):
+for n, k in (('UBRG_DP', 'D_ESDP'), ('UBRG_DM', 'D_ESDM'), ('VBUS', 'D_ESDV')):
     add('D', 'Device:D_TVS', 'TPD1E10B06', FP('D_SOD-523'), {1: n, 2: 'GND'},
         mpn='TPD1E10B06DYAR', lcsc='C3712135', desc='ESD 12pF bidir', key=k)
-add('D', 'Diode:ESD5Zxx', 'ESD5Z5.0T1G', FP('D_SOD-523'), {1: 'VBUS', 2: 'GND'},
-    mpn='ESD5Z5.0T1G', lcsc='C82044', desc='ESD', key='D_ESDV')
-C('1uF', 'VBUS', desc='VBUS decoupling at the connector', key='C_VBUS')
+# 4.7 uF (one part type fewer): with C_CHGIN 4.7 uF and C_VBUSHF 0.1 uF, VBUS carries 9.5 uF,
+# under USB 2.0's 10 uF limit for a device
+C('4.7uF', 'VBUS', desc='VBUS decoupling at the connector', key='C_VBUS')
 C('100nF', 'VBUS', desc='VBUS HF decoupling at the connector', key='C_VBUSHF')
 cp = {i: NC for i in range(1, 30)}
 cp.update({3: 'GND', 4: 'UBRG_DP', 5: 'UBRG_DM', 6: '+3V3', 7: '+3V3', 8: 'VBUS_SNS',
@@ -253,8 +255,10 @@ add('U', 'Interface_USB:CP2102N-Axx-xQFN28', 'CP2102N-A02-GQFN28', FP('QFN-28-1E
     key='U_UART')
 C('100nF', '+3V3', desc='CP2102N VDD', key='C_UART')
 C('4.7uF', '+3V3', desc='CP2102N VDD bulk', key='C_UARTBULK')
-R('22k', 'VBUS', 'VBUS_SNS', desc='VBUS sense divider', key='R_VBSH')
-R('47k', 'VBUS_SNS', 'GND', desc='VBUS sense divider', key='R_VBSL')
+# VBUS sense divider: Silicon Labs' 22.1k / 47.5k ratio (0.68) from values the board already has
+# (two part types fewer): 4.7k / 10k, 3.57 V on the pin at 5.25 V, 0.36 mA while USB is in
+R('4.7k', 'VBUS', 'VBUS_SNS', desc='VBUS sense divider', key='R_VBSH')
+R('10k', 'VBUS_SNS', 'GND', desc='VBUS sense divider', key='R_VBSL')
 R('10k', '+3V3', 'CP_RST', desc='/RST pull-up', key='R_CPRST')
 add('U', 'Transistor_BJT:UMH3N', 'UMH3N', FP('SOT-363_SC-70-6'),
     {1: 'UART_RTS', 2: 'UART_DTR', 6: 'S3_EN', 3: 'S3_IO0', 4: 'UART_DTR', 5: 'UART_RTS'},

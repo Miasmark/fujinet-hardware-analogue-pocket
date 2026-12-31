@@ -2996,7 +2996,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "4.7uF"
 			(at 92.202 53.34 0)
 			(effects
 				(font
@@ -3032,7 +3032,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A105KB8NNNC"
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 88.9 52.07 0)
 			(effects
 				(font
@@ -3041,7 +3041,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C19666"
 			(at 88.9 52.07 0)
 			(effects
 				(font
@@ -3805,7 +3805,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 231.14 127 0)
+		(at 233.68 127 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3813,7 +3813,7 @@
 		(dnp no)
 		(uuid "dc50c116-3dde-51fd-9105-16a508a896f9")
 		(property "Reference" "R6"
-			(at 233.426 125.73 0)
+			(at 235.966 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3822,7 +3822,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 233.426 128.27 0)
+			(at 235.966 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3831,7 +3831,7 @@
 			)
 		)
 		(property "Footprint" "FujiNet-Pocket:R_0603_1608Metric"
-			(at 231.14 127 0)
+			(at 233.68 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3840,7 +3840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 127 0)
+			(at 233.68 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3849,7 +3849,7 @@
 			)
 		)
 		(property "Description" "card-detect pull-up"
-			(at 231.14 127 0)
+			(at 233.68 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3858,7 +3858,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1002T5E"
-			(at 231.14 127 0)
+			(at 233.68 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3867,7 +3867,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 231.14 127 0)
+			(at 233.68 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3908,7 +3908,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "4.7uF"
 			(at 224.282 128.27 0)
 			(effects
 				(font
@@ -3944,7 +3944,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "CL10A475KO8NNNC"
 			(at 220.98 127 0)
 			(effects
 				(font
@@ -3953,7 +3953,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C19666"
 			(at 220.98 127 0)
 			(effects
 				(font
@@ -4694,15 +4694,15 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 231.14 123.19 0)
+		(at 233.68 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8c9e8213-ade4-5a6f-8311-e170d4f2defe")
+		(uuid "2c3ff914-bbf2-525a-96d7-046cb3c41fd9")
 		(property "Reference" "#PWR022"
-			(at 231.14 116.84 0)
+			(at 233.68 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4711,7 +4711,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 231.14 119.38 0)
+			(at 233.68 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4719,7 +4719,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 231.14 123.19 0)
+			(at 233.68 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4728,7 +4728,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 123.19 0)
+			(at 233.68 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4737,7 +4737,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 231.14 123.19 0)
+			(at 233.68 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5656,14 +5656,14 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 130.81)
-			(xy 231.14 133.35)
+			(xy 233.68 130.81)
+			(xy 233.68 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d88fa14-fbac-5b44-b2ee-3b6170f6d289")
+		(uuid "d927b2e3-5f8b-5f9e-b475-cf4f4a108018")
 	)
 	(wire
 		(pts
@@ -6102,14 +6102,14 @@
 		(uuid "6da34b70-607e-5805-81f7-dd340c44aaa3")
 	)
 	(label "SD_CD"
-		(at 231.14 133.35 270)
+		(at 233.68 133.35 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "fd892f17-15c9-541f-aa12-cac55d72c3ca")
+		(uuid "91a907b2-e720-58d2-b4b7-4897591f222c")
 	)
 	(embedded_fonts no)
 )

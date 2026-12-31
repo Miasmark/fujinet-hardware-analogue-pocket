@@ -219,7 +219,7 @@ def esp32s3_sd(sh):
         sh.wire(p, (gx, p[1]))
     sh.wire(*[(gx, y) for y in ys])
     sh.sup((gx, ys[0]), '+3V3')
-    sh.place('R_SDCD', X + 104.14, Y + 38.1, fields='right')
+    sh.place('R_SDCD', X + 106.68, Y + 38.1, fields='right')
     sh.sup(sh.P('R_SDCD', 1), '+3V3')
     e = sh.stub(sh.P('R_SDCD', 2))
     sh.label(e, 'SD_CD', 'D')

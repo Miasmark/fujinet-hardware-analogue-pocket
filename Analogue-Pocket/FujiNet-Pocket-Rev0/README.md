@@ -185,7 +185,7 @@ remove that care.
 FujiNet-7800-Rev0's circuits, unchanged except as noted:
 - **ESP32-S3-WROOM-1-N16R8:** with its EN RC, S3_RST and S3_BOOT buttons, and 22 uF bulk.
 - **microSD:** TF-015, SPI, with pull-ups.
-- **USB-C:** HRO TYPE-C-31-M-12, 5.1k Rd; ESD: TPD1E10B06 (12 pF) on D+ / D-, ESD5Z5.0T1G on VBUS.
+- **USB-C:** HRO TYPE-C-31-M-12, 5.1k Rd; ESD: TPD1E10B06 (12 pF) on D+, D- and VBUS.
 - **CP2102N:** on UART0, with the UMH3N esptool auto-program pair.
 
 Changed:

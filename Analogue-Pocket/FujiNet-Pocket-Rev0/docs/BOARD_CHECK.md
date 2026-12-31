@@ -108,6 +108,13 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    switches, inductor, array and microSD on their pads. The USB-C sits about 1 mm past the west edge
    in both JLC's and KiCad's renders (its mouth at the edge, by design); its pins on the pads want a
    zoomed look in the preview.
+10. **Part types merged for JLC's standard assembly** (2026-12-31): every unique part costs a
+    $1.55 feeder loading fee there, basic or extended (31 types: $48.05 in the owner's quote).
+    Five fewer, with no footprint or layout change: C5 (EN delay) and C7 (VBUS) 1 uF -> 4.7 uF
+    (47 ms reset delay; 9.5 uF on VBUS, under USB's 10 uF); C6 (microSD) 10 uF -> 4.7 uF (three
+    22 uF on the same rail); the CP2102N's VBUS divider 22k / 47k -> 4.7k / 10k (the same 0.68
+    ratio as Silicon Labs' 22.1k / 47.5k); D5 (VBUS ESD) ESD5Z5.0T1G -> TPD1E10B06, as D3 / D4
+    (5.5 V working voltage against the ESD5Z's 5.0 V). 26 types: $7.75 less.
 
 ## Left for you
 
