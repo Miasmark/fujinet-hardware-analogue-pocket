@@ -397,8 +397,8 @@ power-up lists.
    (2026-12-31). Still to do: print a blank with the GBA-shaped corner, and check that it seats fully, clears
    the voltage switch and the shoulder buttons, and that board and wall make the contacts press
    (`case/README.md`).
-3. **Sourcing:** no LCSC code chosen yet for SN74LVC1G34DBVR, MCP73831T-2ACI/OT, TPS63001DRCR,
-   SWPA4030S1R5NT and the green LED (`FujiNet-Pocket-Rev0-BOM.csv`).
+3. **Sourcing:** every part has an LCSC code (`FujiNet-Pocket-Rev0-BOM.csv`); the owner checked
+   JLC's stock (2026-12-31).
 4. **The inductor's saturation current** against the TPS63001's switch current limit (datasheet).
 5. **The microSD card-detect polarity:** it is wired to IO42 and set NC in `pocket.h` until known.
 6. **The back in the recess:** the shell's 1.7 mm wall covers it and slides on the Pocket; check

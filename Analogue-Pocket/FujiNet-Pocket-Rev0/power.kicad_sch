@@ -3212,6 +3212,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C424093"
+			(at 106.68 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "9ac1daf1-724c-5db9-87a7-29921739a09f")
 		)
@@ -4128,6 +4137,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C28060"
+			(at 180.34 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "eef81963-4d1e-51a6-98dd-457b3dd7a5c3")
 		)
@@ -4465,6 +4483,15 @@
 			)
 		)
 		(property "MPN" "SWPA4030S1R5NT"
+			(at 165.1 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C42100"
 			(at 165.1 101.6 0)
 			(effects
 				(font

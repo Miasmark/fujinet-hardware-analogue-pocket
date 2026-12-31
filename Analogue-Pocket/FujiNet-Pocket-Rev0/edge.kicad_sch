@@ -2243,6 +2243,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC" "C840096"
+			(at 167.64 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "428e2047-0189-58a7-99aa-4556b9501dda")
 		)
@@ -2561,6 +2570,15 @@
 			)
 		)
 		(property "MPN" "SN74LVC1G34DBVR"
+			(at 162.56 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C840096"
 			(at 162.56 88.9 0)
 			(effects
 				(font

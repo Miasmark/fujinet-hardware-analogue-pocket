@@ -156,7 +156,7 @@ def TP(net, label, desc='test pad', **k):
 
 
 def LED(color, k_net, a_net, desc, **k):
-    mpn, lcsc = {'red': ('KT-0603R', 'C2286'), 'green': ('KT-0603G', '')}[color]
+    mpn, lcsc = {'red': ('KT-0603R', 'C2286'), 'green': ('KT-0603G', 'C12624')}[color]
     return add('D', 'Device:LED', color, FP('LED_0603_1608Metric'), {1: k_net, 2: a_net},
                mpn=mpn, lcsc=lcsc, desc=desc, **k)
 
@@ -165,7 +165,7 @@ def BUF(a, y, vcc, desc, **k):
     """SN74LVC1G34 single buffer, SOT-23-5 (DBV): 1 NC, 2 A, 3 GND, 4 Y, 5 VCC.  Ioff: with VCC
     at 0 V neither its input nor its output draws or sources current (partial power-down)."""
     return add('U', '74xGxx:74LVC1G34', '74LVC1G34', FP('SOT-23-5'), {1: NC, 2: a, 3: 'GND', 4: y, 5: vcc},
-               mpn='SN74LVC1G34DBVR', lcsc='', desc=desc, **k)
+               mpn='SN74LVC1G34DBVR', lcsc='C840096', desc=desc, **k)
 
 
 # =========================================================================
@@ -275,7 +275,7 @@ add('J', 'Connector_Generic:Conn_01x02', 'LiPo', FP('LiPo_Leads'), {1: 'VBAT', 2
 # Charger: MCP73831-2 (4.20 V), I = 1000 V / R_PROG: 4.7k = 213 mA, about 0.5 C for 400 mAh.
 add('U', 'Battery_Management:MCP73831-2-OT', 'MCP73831-2', FP('SOT-23-5'),
     {1: 'CHG_STAT', 2: 'GND', 3: 'VBAT', 4: 'VBUS', 5: 'CHG_PROG'},
-    mpn='MCP73831T-2ACI/OT', lcsc='', desc='1S LiPo charger, 4.20 V, from USB only', key='U_CHG')
+    mpn='MCP73831T-2ACI/OT', lcsc='C424093', desc='1S LiPo charger, 4.20 V, from USB only', key='U_CHG')
 C('4.7uF', 'VBUS', desc='charger input', key='C_CHGIN')
 C('4.7uF', 'VBAT', desc='charger output', key='C_CHGOUT')
 R('4.7k', 'CHG_PROG', 'GND', desc='charge current 213 mA (1000 V / R)', key='R_PROG')
@@ -305,9 +305,9 @@ C('100nF', 'VSYS', desc='buck-boost VINA', key='C_VINA')
 add('U', 'Regulator_Switching:TPS63001', 'TPS63001', FP('Texas_DRC0010J'),
     {1: '+3V3', 2: 'REG_L2', 3: 'GND', 4: 'REG_L1', 5: 'VSYS', 6: 'PWR_EN', 7: 'GND', 8: 'VSYS',
      9: 'GND', 10: '+3V3', 11: 'GND'},
-    mpn='TPS63001DRCR', lcsc='', desc='3.3 V buck-boost, 1.2 A (buck) / 800 mA from 2.4 V (boost)', key='U_REG')
+    mpn='TPS63001DRCR', lcsc='C28060', desc='3.3 V buck-boost, 1.2 A (buck) / 800 mA from 2.4 V (boost)', key='U_REG')
 add('L', 'Device:L', '1.5uH', FP('L_Sunlord_SWPA4030S'), {1: 'REG_L1', 2: 'REG_L2'},
-    mpn='SWPA4030S1R5NT', lcsc='', desc='buck-boost inductor (datasheet: 1.5 uH)', key='L_REG')
+    mpn='SWPA4030S1R5NT', lcsc='C42100', desc='buck-boost inductor (datasheet: 1.5 uH)', key='L_REG')
 C('22uF', '+3V3', desc='buck-boost output', key='C_REGOUT1')
 C('22uF', '+3V3', desc='buck-boost output', key='C_REGOUT2')
 TP('VBAT', 'VBAT', desc='bring-up: the cell', key='TP_VBAT')

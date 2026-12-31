@@ -1,9 +1,10 @@
 # FujiNet Pocket Rev0: board check (2026-12-31)
 
 **Ready for your own checks, not for ordering yet.** The copper, the order files and the rules
-pass, and the USB data lines' ESD diodes are now low-capacitance parts. Before boards are ordered:
-three parts are out of stock at LCSC and five have no LCSC code, and the printed blank has not
-been fitted (the real-size paper print fits).
+pass, the USB data lines' ESD diodes are now low-capacitance parts, R16 is 1k, and every part has
+an LCSC code (in stock at JLC, per the owner). A polarity error in JLC's placement file for the red
+LEDs was found and fixed (finding 8). Before boards are ordered: the printed blank has not been
+fitted (the real-size paper print fits), and the placement preview wants the owner's look.
 
 The board checked: 51.4 x 92 mm, 0.8 mm, 4 layers, as `tools/build_all.sh` (LAYOUT=1) generates it
 from commit 8ff150b plus this check's additions (teardrops, the JLC placement file, the back
@@ -19,7 +20,7 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
 | 1 | Undriven nets (Pocket off, USB in; S3 in reset / bootloader; cell flat; USB absent) | each has a defined level: RXB_IN, LINK_TX, PWR_EN 100k down; EN 10k up; IO0 internal up; SD lines 10k up; Q1's gate via R16; CART_VCC floats with the Pocket off and feeds only U2 (Ioff) and D8's anode. See finding 2 for VBUS with the cell only |
 | 1 | Straps and dual-purpose pins | IO0 (BOOT button), IO3/45/46 unconnected (defaults: 3.3 V flash), IO35-37 unused (PSRAM); IO39-42 (JTAG pins) used for the microSD: free with USB-JTAG, the default |
 | 1 | Wrong plug | USB-C is reversible. The cartridge only goes in one way inside the shell; a bare board flipped would put the Pocket's 3.3 V onto GND through U2's protection diode and press the voltage switch: never insert a bare board. The cell has no reverse-polarity protection (sheet: meter J4 before soldering) |
-| 2 | Footprints against JLC's (EasyEDA) footprint for the same LCSC part, pad by pad | 21 part numbers matched, RMS 0.00-0.20 mm (0603/0805, LEDs, SOD-523, SMA, SOT-23, SC-70-6, 4x0603 array, TF-015 13 pads, USB-C 8, ESP32-S3 41, QFN-28 29). TS-1187A: same geometry, different numbering (see finding 6). Not matched (no LCSC code): TPS63001 DRC0010J, MCP73831 SOT-23-5, 74LVC1G34 SOT-23-5, SWPA4030 inductor, green LED; these are KiCad stock footprints, not compared with the maker's PDF here |
+| 2 | Footprints against JLC's (EasyEDA) footprint for the same LCSC part, pad by pad | every part number matched, RMS 0.00-0.20 mm (0603/0805, LEDs, SOD-523, SMA, SOT-23, SOT-23-5, SC-70-6, 4x0603 array, 4x4 inductor, TF-015 13 pads, USB-C 8, ESP32-S3 41, QFN-28 29, VSON-10 11). TS-1187A: same geometry, different numbering (see finding 6). Two-pad polarised parts compared by their cathode marks, not pad numbers (finding 8) |
 | 2 | Sizes the layout assumes about the Pocket | measured on a Pocket against `case/FujiNet-Pocket-Fit.pdf` (2026-12-31): all ten clearances look right |
 | 3 | Planes (zones filled, from the Gerbers) | In1 GND one island, In2 +3V3 one island, no merged slots; signals on F/B have the GND plane under them |
 | 3 | Supplies: narrowest track, vias | VBUS 0.30-0.40 mm, 6 vias; VSYS 0.30 mm, 43 mm, no vias (70 mOhm by calculation, 42 mV at 0.6 A); VBAT 0.50 mm; CART_VCC 0.40 mm; +3V3 plane plus 23 vias; GND plane plus 248 vias |
@@ -36,7 +37,7 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
 | 7 | Against the 82 mm board (13d9188) | meant to change: the outline, SLOT_Y, the connectors' and buttons' places, thickness, holes, the shell. The schematic is unchanged: no pad changes net; the only footprint change is the edge's description. Every net's copper changed (re-placed and re-routed) |
 | 8 | Silkscreen | revision on the front ("FujiNet Pocket Rev0"); 1 / 32 at the fingers on both faces now; no text over pads (`fix_silk`, 0 left). References hidden for lack of room: J1, R8, U7 |
 | 9 | Stock and price (LCSC, 2026-12-31) | see finding 3. 1-off prices: ESP32-S3-WROOM-1-N16R8 $5.63, CP2102N $1.80, USB-C $0.19, TF-015 $0.13 |
-| 9 | JLC placement | `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv` (`tools/jlc_cpl.py`): rotations +180 for the red LEDs, SOT-23s and UMH3N, +270 for the array; centre offsets for USB-C (1.57 mm) and the module (3.63 mm). LED and SS34 polarity compared by eye: cathode on pad 1 in both libraries |
+| 9 | JLC placement | `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv` (`tools/jlc_cpl.py`): rotations +180 for the SOT-23s, the 74LVC1G34s and UMH3N, +270 for the array and the MCP73831; centre offsets for USB-C (1.57 mm) and the module (3.63 mm). Diodes and LEDs matched by cathode (finding 8); 55 parts, none left out |
 | 10 | Edge | fingers end 1.0 mm (pins 1, 32) and 1.5 mm from the insertion edge; no inner copper or vias in the tab. A 30 or 45 degree bevel takes 0.4-0.7 mm at 0.8 mm (calculation): fine. 20 degrees (about 1.1 mm) would reach pins 1 and 32: do not choose it |
 | 10 | 5 V on the cart rail | only if the voltage switch were pressed (the shell prevents it): U2 (LVC, 5.5 V max) survives but its input threshold rises above the S3's 3.3 V, U1's input is 5 V tolerant, the regulator's EN (7 V max) is fine |
 | 11 | Real-size sheet | `docs/check-before-ordering.pdf`: outline, fingers, connectors, holes, the Pocket's lines, a 50 mm bar, what to meter, first power-up |
@@ -59,11 +60,12 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    reach 0.4 V. Cost: about 5 mA (26 mW in the 0603, rated 100 mW) from USB while plugged in. The
    P-FET's gate still sees VBUS with USB in and 0 V without. Measure on the first board (sheet,
    power-up step 5); a calculation, not a measurement.
-3. **Parts:** at LCSC on 2026-12-31 these show 0 in stock: ESP32-S3-WROOM-1-N16R8 (C2913202),
-   CL21A226MAQNNNE 22 uF 0805 (C45783), CL10A105KB8NNNC 1 uF 0603 (C15849). JLC's assembly stock is
-   separate: check there. Any ESP32-S3-WROOM-1 variant fits the pin map (IO35-37 are left free for
-   octal PSRAM); keep 16 MB flash if the firmware needs it. No LCSC code yet: D1 (green LED),
-   L1, U1 / U2, U6, U7 (LCSC's search refused automated queries, so none were chosen here).
+3. **Parts: settled.** The owner chose the missing codes (2026-12-31): D1 KT-0603G C12624, L1
+   SWPA4030S1R5NT C42100, U1 / U2 SN74LVC1G34DBVR C840096, U6 MCP73831T-2ACI/OT C424093, U7
+   TPS63001DRCR C28060. Each checked against LCSC's record (maker, MPN, package; C42100 from
+   EasyEDA's, LCSC's page returned nothing) and its JLC footprint against KiCad's. Stock: the owner
+   sees the ESP32-S3-WROOM-1-N16R8 (over 25k) and both Samsung capacitors (millions) in stock at JLC;
+   LCSC's product API still read 0 for those three, so its figure is not JLC's.
 4. **Silkscreen:** R8, U7 and J1 have no reference on the board (no room); J2's outline runs past
    the edge (clipped by the fab).
 5. **C6 (microSD supply, 10 uF)** sits 14 mm from the socket's VDD pin. It works through the +3V3
@@ -73,6 +75,13 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    drawing, and meter it on the first board (sheet).
 7. Open from before: the microSD card-detect polarity; the inductor's saturation current against
    the TPS63001's current limit.
+8. **JLC placement, red LEDs: fixed.** JLC's footprint for KT-0603R (C2286) has its cathode on pad 2
+   (its symbol's K is pin 2; the footprint's "-" mark and chamfered silk corner are at that end).
+   KiCad's LED has it on pad 1, at the same end. The board check matched the pads by number and
+   gave +180 degrees, which would have placed D2 and D6 backwards; matched by cathode it is 0.
+   `tools/jlc_cpl.py` now says so. The other polarised two-pad parts (KT-0603G, SS34, ESD5Z) have
+   the cathode on pad 1 in both libraries; TPD1E10B06 is bidirectional. Look at the LEDs and
+   diodes in JLC's preview all the same.
 
 ## Left for you
 
@@ -82,12 +91,11 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
   the parts themselves on it when they arrive.
 - Look over the copper and JLC's placement preview with `exports/FujiNet-Pocket-Rev0-cpl-jlc.csv`.
 - ERC and DRC once more in KiCad itself.
-- Choose the missing LCSC codes (finding 3).
 - On the first board: the meter list and the power-up list on the sheet.
 
 ## Not checked
 
-- Footprints for the five parts without an LCSC code against their makers' drawings.
+- Footprints against the makers' own drawings (they were compared with JLC's and KiCad's).
 - Signal integrity beyond rules (USB is full speed only; no clocks leave the module).
 - Thermal behaviour, and anything that needs a real board: every result above is from the files,
   a calculation or a script.
