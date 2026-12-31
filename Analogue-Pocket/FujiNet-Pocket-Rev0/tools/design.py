@@ -283,13 +283,15 @@ R('1k', 'VBUS', 'CHG_LED_A', desc='charge LED series', key='R_CHGLED')
 LED('red', 'CHG_STAT', 'CHG_LED_A', desc='charging (STAT low)', key='D_CHG')
 # Power path (Microchip AN1149, as the 7800 board's 5 V OR): USB VBUS through the SS34 onto VSYS;
 # the cell through the AO3401A (G = VBUS, S = VSYS, D = VBAT), on without USB, off with it, so
-# the charger charges the cell while USB runs the board.  4.7k holds the gate down against the
-# SS34's reverse leakage, as on the 7800 board.
+# the charger charges the cell while USB runs the board.  1k holds the gate down against the
+# SS34's reverse leakage (4.7k on the 7800 board): with the cell only, that leakage flows into
+# this node and on through D8 to PWR_EN; it takes 0.4 mA to reach the TPS63001's 0.4 V EN low
+# limit through 1k, against 85 uA through 4.7k.  Costs about 5 mA (26 mW) from USB while plugged.
 add('D', 'Diode:SS34', 'SS34', FP('D_SMA'), {1: 'VSYS', 2: 'VBUS'}, mpn='SS34', lcsc='C8678',
     desc='USB VBUS onto VSYS', key='D_VBUS')
 add('Q', 'Transistor_FET:AO3401A', 'AO3401A', FP('SOT-23'), {1: 'VBUS', 2: 'VSYS', 3: 'VBAT'},
     mpn='AO3401A', lcsc='C15127', desc='cell onto VSYS without USB: G = VBUS, S = VSYS, D = VBAT', key='Q_BAT')
-R('4.7k', 'VBUS', 'GND', desc='P-FET gate pull-down against the SS34 reverse leakage', key='R_VBPD')
+R('1k', 'VBUS', 'GND', desc='P-FET gate pull-down against the SS34 reverse leakage', key='R_VBPD')
 # Enable: the Pocket's cart rail (it is on) or USB (charging, flashing) -- the board sleeps with
 # the Pocket and needs no switch.  Pin 1 carries only this sense current (about 30 uA).
 add('D', 'Diode:BAT54C', 'BAT54C', FP('SOT-23'), {1: 'CART_VCC', 2: 'VBUS', 3: 'PWR_EN'},

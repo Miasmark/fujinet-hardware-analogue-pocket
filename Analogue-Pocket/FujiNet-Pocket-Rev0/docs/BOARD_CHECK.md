@@ -52,11 +52,12 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    KiCad's at 0 degrees (pads at +-0.75 against +-0.70 mm). D5 on VBUS stays ESD5Z5.0T1G.
    Alternatives looked at: ST USBLC6-2SC6 (C7519, about 3 pF, SOT-23-6: would need the hand route
    redone) and ElecSuper's TPD1E10B06DYAR(ES) clone (C46970792, 4.5 pF, 5,360 in stock).
-2. **D7 (SS34) leaks back into the VBUS node with only the cell connected.** R16 (4.7k) holds that
-   node down, D8 carries it to PWR_EN. By calculation: tens of uA at room temperature gives under
-   0.2 V, fine; hot, the SS34's leakage rises tenfold and more and PWR_EN can approach the
-   TPS63001's 0.4 V low limit, so the device could half-wake on its cell. Options: R16 to 1k
-   (5 mA from USB while plugged), or a lower-leakage diode. Measure on the first board (sheet,
+2. **D7 (SS34) leaks back into the VBUS node with only the cell connected: R16 now 1k.** R16 held
+   that node down with 4.7k, and D8 carries it to PWR_EN. By calculation, hot, the SS34's leakage
+   could bring PWR_EN near the TPS63001's 0.4 V low limit through 4.7k (85 uA is enough), so the
+   device could half-wake on its cell. R16 is now 1k (0603WAF1001T5E, C21190): it takes 0.4 mA to
+   reach 0.4 V. Cost: about 5 mA (26 mW in the 0603, rated 100 mW) from USB while plugged in. The
+   P-FET's gate still sees VBUS with USB in and 0 V without. Measure on the first board (sheet,
    power-up step 5); a calculation, not a measurement.
 3. **Parts:** at LCSC on 2026-12-31 these show 0 in stock: ESP32-S3-WROOM-1-N16R8 (C2913202),
    CL21A226MAQNNNE 22 uF 0805 (C45783), CL10A105KB8NNNC 1 uF 0603 (C15849). JLC's assembly stock is

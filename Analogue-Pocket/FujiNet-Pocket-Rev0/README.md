@@ -214,7 +214,8 @@ ESP32-S3 on WiFi averages more than that and peaks several times higher (openFPG
   - USB VBUS goes through an SS34 onto VSYS.
   - The cell goes through an AO3401A, gate on VBUS: on without USB, off with it, so USB runs the
     board while the cell charges.
-  - 4.7k holds the gate down against the SS34's leakage.
+  - 1k (R16) holds the gate down against the SS34's leakage, which with the cell only would
+    otherwise lift VBUS and PWR_EN; it draws about 5 mA from USB while plugged.
 - **3.3 V:** a TPS63001 buck-boost, 1.8-5.5 V in. It holds 3.3 V over the cell's whole 3.0-4.2 V
   and through WiFi bursts.
   - PS/SYNC is tied low: power-save mode at light load.

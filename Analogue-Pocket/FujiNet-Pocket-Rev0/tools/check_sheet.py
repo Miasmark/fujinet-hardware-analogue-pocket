@@ -106,7 +106,7 @@ y = para('Meter on the first board (unpowered)', [
     '  the cell; there is no reverse-polarity protection.',
 ], y)
 y = para('First power-up', [
-    '1. Resistance to GND, unpowered: VBUS about 4.4 kohm (R16 4.7k with',
+    '1. Resistance to GND, unpowered: VBUS about 1.0 kohm (R16 1k with',
     '   R11+R12 69k; less one way round, through D7); VSYS, VBAT, +3V3:',
     '   none below 100 ohm.',
     '2. USB only (no cell, out of the Pocket), current limit 300 mA: VBUS',

@@ -9,13 +9,14 @@ Checked:
   - teardrops added; JLC placement file with per-part rotations (FujiNet-Pocket-Rev0-cpl-jlc.csv)
 
 Open before ordering:
-  1. SS34 leakage into VBUS with the cell only (R16 4.7k): review, measure on the first board
-  2. Out of stock at LCSC: ESP32-S3-WROOM-1-N16R8, 22 uF 0805, 1 uF 0603; no LCSC code yet for
+  1. Out of stock at LCSC: ESP32-S3-WROOM-1-N16R8, 22 uF 0805, 1 uF 0603; no LCSC code yet for
      D1, L1, U1/U2, U6, U7
-  3. A printed blank shell not yet fitted in a Pocket (the real-size paper print fits)
-  4. The owner's own look over the copper and JLC's placement preview
+  2. A printed blank shell not yet fitted in a Pocket (the real-size paper print fits)
+  3. The owner's own look over the copper and JLC's placement preview
 
 Done since the check: USB D+/D- ESD diodes D3, D4 changed to TPD1E10B06DYAR (12 pF typ, same
-footprint and pads; rebuilt, DRC 0, re-traced from these Gerbers: 0 shorts, 0 opens).
+footprint and pads); R16 4.7k -> 1k against the SS34's leakage with the cell only (still to
+measure on the first board, sheet step 5). Rebuilt, DRC 0, re-traced from these Gerbers:
+0 shorts, 0 opens.
 
 Remove this file only when the owner says so.

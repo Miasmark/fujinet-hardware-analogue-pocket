@@ -3996,7 +3996,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "1k"
 			(at 106.934 106.68 0)
 			(effects
 				(font
@@ -4032,7 +4032,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF4701T5E"
+		(property "MPN" "0603WAF1001T5E"
 			(at 109.22 105.41 0)
 			(effects
 				(font
@@ -4041,7 +4041,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C23162"
+		(property "LCSC" "C21190"
 			(at 109.22 105.41 0)
 			(effects
 				(font

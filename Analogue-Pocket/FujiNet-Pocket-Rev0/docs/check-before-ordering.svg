@@ -86,7 +86,7 @@
 <text x="112.00" y="74.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- J4 + (VBAT) and - (GND) as marked on the silk: check before soldering</text>
 <text x="112.00" y="77.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  the cell; there is no reverse-polarity protection.</text>
 <text x="112.00" y="83.40" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#111" text-anchor="start" font-weight="bold">First power-up</text>
-<text x="112.00" y="87.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">1. Resistance to GND, unpowered: VBUS about 4.4 kohm (R16 4.7k with</text>
+<text x="112.00" y="87.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">1. Resistance to GND, unpowered: VBUS about 1.0 kohm (R16 1k with</text>
 <text x="112.00" y="90.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">   R11+R12 69k; less one way round, through D7); VSYS, VBAT, +3V3:</text>
 <text x="112.00" y="93.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">   none below 100 ohm.</text>
 <text x="112.00" y="96.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">2. USB only (no cell, out of the Pocket), current limit 300 mA: VBUS</text>
