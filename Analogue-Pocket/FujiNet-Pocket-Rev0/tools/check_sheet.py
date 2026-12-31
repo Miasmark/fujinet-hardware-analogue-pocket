@@ -95,8 +95,8 @@ y = para('Lay on it', [
     '- The printed shell (case/): fit it to the outline, then to a Pocket.',
 ], TY)
 y = para('Meter on the first board (unpowered)', [
-    '- J1 pin 1 - TP1, pin 5 - TP2, pin 31 - TP3 via 100R, pin 32 - TP4: 0 ohm',
-    '  (pin 31: 100 ohm, R4).',
+    '- J1 pin 1 - TP1, pin 5 - TP2, pin 31 - TP3, pin 32 - TP4: 0 ohm',
+    '  (pin 31: 1 kohm, R4).',
     '- Each switch: the two pads on one side (top, bottom) 0 ohm; across',
     '  open; pressed 0 ohm (XKB pairs A-B and C-D, as the footprint).',
     '- USB-C CC1, CC2 to GND: 5.1 kohm each (R9, R10).',

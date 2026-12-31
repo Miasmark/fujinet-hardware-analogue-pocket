@@ -8,8 +8,8 @@ Checks, each a hard failure:
     function's net, and no other pad carries that net;
   * no used GPIO is a strapping pin (0, 3, 45, 46 -- IO0 only as BOOT) or the N16R8's octal
     PSRAM (35-37);
-  * slot pin 5 -> 100R -> the RX buffer's input; its output is UART1 RX; the RX buffer runs on +3V3;
-  * UART1 TX -> the TX buffer's input; its output -> 100R -> slot pin 31; the TX buffer runs on the
+  * slot pin 5 -> 1k -> the RX buffer's input; its output is UART1 RX; the RX buffer runs on +3V3;
+  * UART1 TX -> the TX buffer's input; its output -> 1k -> slot pin 31; the TX buffer runs on the
     slot's rail (pin 1) and nothing else on that rail but its decoupling, the enable diode and pads.
 
 Usage: python3 tools/check_pins.py

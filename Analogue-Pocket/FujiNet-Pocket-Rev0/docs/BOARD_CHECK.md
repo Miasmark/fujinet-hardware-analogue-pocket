@@ -114,7 +114,9 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
     (47 ms reset delay; 9.5 uF on VBUS, under USB's 10 uF); C6 (microSD) 10 uF -> 4.7 uF (three
     22 uF on the same rail); the CP2102N's VBUS divider 22k / 47k -> 4.7k / 10k (the same 0.68
     ratio as Silicon Labs' 22.1k / 47.5k); D5 (VBUS ESD) ESD5Z5.0T1G -> TPD1E10B06, as D3 / D4
-    (5.5 V working voltage against the ESD5Z's 5.0 V). 26 types: $7.75 less.
+    (5.5 V working voltage against the ESD5Z's 5.0 V). Then, the owner's choice: D1 (WiFi LED)
+    green -> red, as D2 / D6; R1 / R4 (link series at the fingers) 100R -> 1k, the LEDs' value
+    (1k with a few pF is nanoseconds at 115,200 baud). 24 types: $10.85 less.
 
 ## Left for you
 

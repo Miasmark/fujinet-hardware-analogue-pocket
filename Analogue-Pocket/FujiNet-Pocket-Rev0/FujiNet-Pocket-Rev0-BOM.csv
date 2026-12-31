@@ -2,8 +2,7 @@ References,Qty,Value,Footprint,Manufacturer,MPN,LCSC,DNP,Description
 C1 C2 C4 C8 C9 C14,6,100nF,C_0603_1608Metric,YAGEO,CC0603KRX7R9BB104,C14663,,RX buffer VCC
 C3 C13 C15 C16,4,22uF,C_0805_2012Metric,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,,S3 bulk (WiFi TX bursts)
 C5 C6 C7 C10 C11 C12,6,4.7uF,C_0603_1608Metric,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,,EN power-on delay
-D1,1,green,LED_0603_1608Metric,Hubei KENTO Elec,KT-0603G,C12624,,"WiFi LED (IO14, low = on)"
-D2 D6,2,red,LED_0603_1608Metric,Hubei KENTO Elec,KT-0603R,C2286,,"bus activity LED (IO16, low = on)"
+D1 D2 D6,3,red,LED_0603_1608Metric,Hubei KENTO Elec,KT-0603R,C2286,,"WiFi LED (IO14, low = on)"
 D3 D4 D5,3,TPD1E10B06,D_SOD-523,Texas Instruments,TPD1E10B06DYAR,C3712135,,ESD 12pF bidir
 D7,1,SS34,D_SMA,MDD (Microdiode Semiconductor),SS34,C8678,,USB VBUS onto VSYS
 D8,1,BAT54C,SOT-23,Nexperia,"BAT54C,215",C37704,,"PWR_EN = CART_VCC or VBUS, common cathode"
@@ -11,10 +10,9 @@ J2,1,microSD,TF-SMD_TF-015,SOFNG,TF-015,C113206,,"microSD push-push, SPI mode"
 J3,1,USB-C,USB_C_Receptacle_HRO_TYPE-C-31-M-12,Korean Hroparts Elec,TYPE-C-31-M-12,C165948,,charging + S3 programming
 L1,1,1.5uH,L_Sunlord_SWPA4030S,Sunlord,SWPA4030S1R5NT,C42100,,buck-boost inductor (datasheet: 1.5 uH)
 Q1,1,AO3401A,SOT-23,Alpha & Omega Semiconductor,AO3401A,C15127,,"cell onto VSYS without USB: G = VBUS, S = VSYS, D = VBAT"
-R1 R4,2,100R,R_0603_1608Metric,UNI-ROYAL,0603WAF1000T5E,C22775,,link RX: series at the finger
+R1 R4 R7 R8 R15 R16,6,1k,R_0603_1608Metric,UNI-ROYAL,0603WAF1001T5E,C21190,,link RX: series at the finger
 R2 R3 R17,3,100k,R_0603_1608Metric,UNI-ROYAL,0603WAF1003T5E,C25803,,link RX: defined low with the Pocket off
 R5 R6 R12 R13,4,10k,R_0603_1608Metric,UNI-ROYAL,0603WAF1002T5E,C25804,,EN pull-up
-R7 R8 R15 R16,4,1k,R_0603_1608Metric,UNI-ROYAL,0603WAF1001T5E,C21190,,WiFi LED series
 R9 R10,2,5.1k,R_0603_1608Metric,UNI-ROYAL,0603WAF5101T5E,C23186,,UFP Rd
 R11 R14,2,4.7k,R_0603_1608Metric,UNI-ROYAL,0603WAF4701T5E,C23162,,VBUS sense divider
 RN1,1,4x10k,R_Array_Convex_4x0603,UNI-ROYAL,4D03WGJ0103T5E,C29718,,SD pull-ups

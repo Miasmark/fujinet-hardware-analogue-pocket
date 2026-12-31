@@ -63,9 +63,9 @@ def tap_tp(sh, key, pt, up=True, fields='right'):
 @sheet('edge', 'A4')
 def edge(sh):
     """The Pocket's slot on the left, everything but its rail, ground and two link pins left open.
-    Pin 5 (the core's TX) comes in through 100R into the RX buffer on the device's +3V3 and leaves
+    Pin 5 (the core's TX) comes in through 1k into the RX buffer on the device's +3V3 and leaves
     as LINK_RX; LINK_TX from the S3 goes out through the TX buffer, powered from the slot's own
-    rail, and 100R to pin 31 (the core's RX).  The rail (pin 1) leaves as CART_VCC for the power
+    rail, and 1k to pin 31 (the core's RX).  The rail (pin 1) leaves as CART_VCC for the power
     sheet's enable."""
     J = 'J_EDGE'
     X, Y = 60.96, 104.14
@@ -82,7 +82,7 @@ def edge(sh):
     sh.flag((91.44, ty), 'CART_VCC')
     sh.place('TP_GNDE', 76.2, 134.62, fields='right')
     sh.gnd(sh.P('TP_GNDE', 1))
-    # RX: pin 5 -> 100R -> (100k down) -> buffer on +3V3 -> LINK_RX
+    # RX: pin 5 -> 1k -> (100k down) -> buffer on +3V3 -> LINK_RX
     p = sh.P(J, 5)
     ry = p[1]
     tap_tp(sh, 'TP_PTX', (76.2, ry))
@@ -103,7 +103,7 @@ def edge(sh):
     sh.place('C_RXBUF', 99.06, ry - 11.43)
     sh.sup(sh.P('C_RXBUF', 1), '+3V3')
     sh.gnd(sh.P('C_RXBUF', 2))
-    # TX: LINK_TX (100k down) -> buffer on CART_VCC -> 100R -> pin 31
+    # TX: LINK_TX (100k down) -> buffer on CART_VCC -> 1k -> pin 31
     q = sh.P(J, 31)
     ty2 = Y
     sh.wire(q, (78.74, q[1]), (78.74, ty2), (82.55, ty2))

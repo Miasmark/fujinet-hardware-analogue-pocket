@@ -20,7 +20,7 @@ footprint and pads); R16 4.7k -> 1k against the SS34's leakage with the cell onl
 measure on the first board, sheet step 5); every part has an LCSC code and JLC stock (owner);
 JLC placement file: red LEDs' rotation fixed, new parts' rotations added; inductor saturation,
 microSD card detect (now IO42 in pocket.h), switch pairing and SS34 leakage checked against
-their data sheets; five part types merged for JLC's per-type feeder fee (31 -> 26). Rebuilt, DRC 0,
+their data sheets; seven part types merged for JLC's per-type feeder fee (31 -> 24). Rebuilt, DRC 0,
 re-traced from these Gerbers: 0 shorts, 0 opens.
 
 Remove this file only when the owner says so.

@@ -173,10 +173,11 @@ sheet('edge')
 add('J', '%s:Pocket_Cart_Edge_32' % LIB, 'Pocket_Cart_Edge_32', FP('Pocket_Cart_Edge_32'), EDGE,
     desc='Analogue Pocket cartridge slot (GB / GBA edge): 32 fingers at 1.5 mm, one face', bom=False,
     key='J_EDGE')
-# Pocket -> device (pin 5, the core's TX): 100R at the finger, a buffer on the device's +3V3.
+# Pocket -> device (pin 5, the core's TX): 1k at the finger, a buffer on the device's +3V3.  1k, the
+# board's LED value, not 100R: one part type fewer at JLC, and at 115,200 baud 1k x a few pF is ns.
 # With the device off (its battery flat) the buffer's Ioff input takes nothing from the Pocket;
 # with the Pocket off the 100k holds the buffer's input low (a break, never a start bit train).
-R('100R', 'POCKET_TX', 'RXB_IN', desc='link RX: series at the finger', key='R_RXIN')
+R('1k', 'POCKET_TX', 'RXB_IN', desc='link RX: series at the finger', key='R_RXIN')
 R('100k', 'RXB_IN', 'GND', desc='link RX: defined low with the Pocket off', key='R_RXPD')
 BUF('RXB_IN', 'LINK_RX', '+3V3', desc='link RX buffer on +3V3 (Pocket TX -> S3 UART1 RX)', key='U_RXBUF')
 C('100nF', '+3V3', desc='RX buffer VCC', key='C_RXBUF')
@@ -189,7 +190,7 @@ R('100k', 'LINK_TX', 'GND', desc='link TX: defined low with the S3 off (the core
 BUF('LINK_TX', 'TXB_OUT', 'CART_VCC', desc='link TX buffer on the Pocket\'s cart rail (S3 UART1 TX -> Pocket RX)',
     key='U_TXBUF')
 C('100nF', 'CART_VCC', desc='TX buffer VCC (the Pocket\'s rail)', key='C_TXBUF')
-R('100R', 'POCKET_RX', 'TXB_OUT', desc='link TX: series at the finger', key='R_TXOUT')
+R('1k', 'POCKET_RX', 'TXB_OUT', desc='link TX: series at the finger', key='R_TXOUT')
 TP('CART_VCC', 'CART_VCC', desc='bring-up: the Pocket\'s cart rail (pin 1)', key='TP_CVCC')
 TP('POCKET_TX', 'P_TX', desc='bring-up: pin 5, the core\'s TX', key='TP_PTX')
 TP('POCKET_RX', 'P_RX', desc='bring-up: pin 31, the core\'s RX', key='TP_PRX')
@@ -222,7 +223,8 @@ C('4.7uF', '+3V3', desc='microSD supply', key='C_SD')   # 4.7 uF: one part type 
 # status LEDs, active low from +3V3 (the WS2812 of the 7800 board needs 3.7 V or more; this board
 # has no 5 V rail): WiFi (green) and bus activity (red)
 R('1k', '+3V3', 'LED_WIFI_A', desc='WiFi LED series', key='R_LWIFI')
-LED('green', 'LED_WIFI', 'LED_WIFI_A', desc='WiFi LED (IO14, low = on)', key='D_LWIFI')
+# red, as the bus LED: one part type fewer at JLC
+LED('red', 'LED_WIFI', 'LED_WIFI_A', desc='WiFi LED (IO14, low = on)', key='D_LWIFI')
 R('1k', '+3V3', 'LED_BUS_A', desc='bus LED series', key='R_LBUS')
 LED('red', 'LED_BUS', 'LED_BUS_A', desc='bus activity LED (IO16, low = on)', key='D_LBUS')
 

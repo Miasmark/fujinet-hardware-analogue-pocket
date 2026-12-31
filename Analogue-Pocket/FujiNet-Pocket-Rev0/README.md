@@ -42,8 +42,8 @@ also regenerates the board and its outputs. It needs:
 ## Block diagram
 
 ```
-Pocket slot ──pin 5──100R──[LVC1G34 on +3V3]──────── UART1 RX (IO17) ┐
-            ──pin 31─100R──[LVC1G34 on CART_VCC]──── UART1 TX (IO18) ├ ESP32-S3-WROOM-1-N16R8 ── microSD
+Pocket slot ──pin 5──1k────[LVC1G34 on +3V3]──────── UART1 RX (IO17) ┐
+            ──pin 31─1k────[LVC1G34 on CART_VCC]──── UART1 TX (IO18) ├ ESP32-S3-WROOM-1-N16R8 ── microSD
             ──pin 1 (CART_VCC) ─┐                                    │   UART0 ── CP2102N ── USB-C
                                 └─ BAT54C ─ PWR_EN ─ TPS63001 (3.3 V)┘                         │
                                      VBUS ─┘           ▲ VSYS                                  │
@@ -70,7 +70,7 @@ The Pocket's slot is a GB / GBA edge: 32 fingers at 1.5 mm on one face.
   - **TX buffer:** runs on the Pocket's own rail (pin 1).
   - The Pocket can be on with the device's cell flat, and the device can be on (charging, flashing)
   with the Pocket off.
-- **100R in series at each finger.**
+- **1k in series at each finger** (the LEDs' value: one part type fewer at JLC).
 - **100k pull-downs** hold an unpowered side's line low:
   - The core counts a line only once it has idled high for 1 ms, so a low pin 31 is never heard.
   - The S3 sees a break, not noise.
@@ -111,7 +111,7 @@ personality this board is to run. In order:
 **What it settles for this board:** the pins, their directions, the idle level, the baud rate and
 the protocol, both ways, including a whole game pushed into the core.
 
-**What it does not:** the two LVC1G34 buffers and the 100R values, the TX buffer's supply from
+**What it does not:** the two LVC1G34 buffers and the 1k series resistors, the TX buffer's supply from
 pin 1 and the enable diode (pin 1 was left open), the ESP32-S3 build and `pocket.h`, the battery
 and power path, speeds above 115,200, and everything mechanical (below).
 
@@ -193,8 +193,9 @@ Changed:
   RUN / BOOTSEL lines.
 - **Status LEDs:** two plain LEDs, active low from +3V3, replace the WS2812C, which needs 3.7 V
   or more; this board has no 5 V rail.
-  - WiFi: green, IO14.
+  - WiFi: red, IO14.
   - Bus: red, IO16.
+  - Both red, one part type at JLC (D1 was green).
 
 ## Power (sheet 5)
 
