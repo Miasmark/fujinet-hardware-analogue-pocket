@@ -79,10 +79,10 @@
 <text x="112.00" y="53.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- J1 pin 1 - TP1, pin 5 - TP2, pin 31 - TP3 via 100R, pin 32 - TP4: 0 ohm</text>
 <text x="112.00" y="56.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  (pin 31: 100 ohm, R4).</text>
 <text x="112.00" y="59.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- Each switch: the two pads on one side (top, bottom) 0 ohm; across</text>
-<text x="112.00" y="62.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  open; pressed 0 ohm. If a side reads open, the pairing is the other way.</text>
+<text x="112.00" y="62.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  open; pressed 0 ohm (XKB pairs A-B and C-D, as the footprint).</text>
 <text x="112.00" y="65.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- USB-C CC1, CC2 to GND: 5.1 kohm each (R9, R10).</text>
-<text x="112.00" y="68.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- microSD card detect (IO42) to GND, with and without a card: note</text>
-<text x="112.00" y="71.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  which reads 0 ohm (sets PIN_CARD_DETECT in pocket.h).</text>
+<text x="112.00" y="68.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- microSD card detect (IO42) to GND: open without a card, 0 ohm with</text>
+<text x="112.00" y="71.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  one (SOFNG drawing; pocket.h reads low = card in).</text>
 <text x="112.00" y="74.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">- J4 + (VBAT) and - (GND) as marked on the silk: check before soldering</text>
 <text x="112.00" y="77.90" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">  the cell; there is no reverse-polarity protection.</text>
 <text x="112.00" y="83.40" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.80" fill="#111" text-anchor="start" font-weight="bold">First power-up</text>
@@ -94,7 +94,7 @@
 <text x="112.00" y="102.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">3. Flash over USB (esptool auto-reset via DTR / RTS); the console prints.</text>
 <text x="112.00" y="105.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">4. Cell in, USB in: CHG LED on, charge current about 210 mA.</text>
 <text x="112.00" y="108.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">5. Cell only, out of the Pocket: +3V3 off, PWR_EN under 0.4 V, VBUS</text>
-<text x="112.00" y="111.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">   node under 0.4 V (the SS34's leakage into R16), battery drain in uA.</text>
+<text x="112.00" y="111.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">   node under 50 mV at room temperature (SS34 leakage into R16).</text>
 <text x="112.00" y="114.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">6. In the Pocket, FujiNet core: +3V3 on with the Pocket, off with it;</text>
 <text x="112.00" y="117.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">   TP2 idles at 3.3 V; the core sees the device (the rig's link test).</text>
 <text x="112.00" y="120.60" font-family="DejaVu Sans, Arial, sans-serif" font-size="2.05" fill="#111" text-anchor="start" font-weight="normal">7. microSD: a card mounts; WiFi joins; the LEDs light (low = on).</text>

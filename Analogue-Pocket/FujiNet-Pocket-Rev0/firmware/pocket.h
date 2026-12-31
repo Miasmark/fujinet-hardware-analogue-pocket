@@ -17,10 +17,12 @@
  */
 #ifdef PINMAP_FUJINET_POCKET
 
-/* SD Card - fnFsSD.cpp (the socket's detect switch is wired to IO42 but not
- * used until its polarity is checked on hardware) */
-#define PIN_CARD_DETECT         GPIO_NUM_NC
-#define PIN_CARD_DETECT_FIX     GPIO_NUM_NC
+/* SD Card - fnFsSD.cpp.  Card detect on IO42: the TF-015's switch is open with
+ * no card and closes to its grounded shell with one (SOFNG's drawing), against
+ * a 10k pull-up, so low = card in: fnSystem.cpp's default (no CARD_DETECT_HIGH).
+ * The RS232 build on an S3 enables it (PIN_BUTTON_C is defined, as NC). */
+#define PIN_CARD_DETECT         GPIO_NUM_42
+#define PIN_CARD_DETECT_FIX     GPIO_NUM_42
 #define PIN_SD_HOST_CS          GPIO_NUM_41
 #define PIN_SD_HOST_SCK         GPIO_NUM_39
 #define PIN_SD_HOST_MISO        GPIO_NUM_40

@@ -25,7 +25,8 @@ H = os.path.join(HERE, '..', 'firmware', 'pocket.h')
 WANT = {'PIN_UART0_RX': 'S3_RXD', 'PIN_UART0_TX': 'S3_TXD',
         'PIN_UART1_RX': 'LINK_RX', 'PIN_UART1_TX': 'LINK_TX',
         'PIN_SD_HOST_CS': 'SD_CS', 'PIN_SD_HOST_SCK': 'SD_SCK', 'PIN_SD_HOST_MISO': 'SD_MISO',
-        'PIN_SD_HOST_MOSI': 'SD_MOSI', 'PIN_LED_WIFI': 'LED_WIFI', 'PIN_LED_BUS': 'LED_BUS'}
+        'PIN_SD_HOST_MOSI': 'SD_MOSI', 'PIN_LED_WIFI': 'LED_WIFI', 'PIN_LED_BUS': 'LED_BUS',
+        'PIN_CARD_DETECT': 'SD_CD', 'PIN_CARD_DETECT_FIX': 'SD_CD'}
 NC_REQUIRED = ['PIN_BUTTON_A', 'PIN_BUTTON_B', 'PIN_BUTTON_C', 'PIN_LED_BT', 'PIN_RS232_RTS', 'PIN_RS232_CTS',
                'PIN_RS232_DTR', 'PIN_RS232_DSR', 'PIN_RS232_DCD', 'PIN_RS232_RI']
 STRAP, PSRAM = {3, 45, 46}, {35, 36, 37}
@@ -69,6 +70,9 @@ def main():
     for name in NC_REQUIRED:
         if defs.get(name) != 'GPIO_NUM_NC':
             fail('%s must be GPIO_NUM_NC (got %s)' % (name, defs.get(name)))
+    # the socket pulls SD_CD low with a card in: the firmware's default polarity
+    if re.search(r'#define\s+CARD_DETECT_HIGH', src):
+        fail('CARD_DETECT_HIGH defined, but SD_CD is low with a card in')
     if defs.get('PIN_BUS_UART') != 'UART_NUM_1':
         fail('PIN_BUS_UART must be UART_NUM_1')
     for g, net in gpio_net.items():

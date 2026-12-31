@@ -3,8 +3,10 @@
 **Ready for your own checks, not for ordering yet.** The copper, the order files and the rules
 pass, the USB data lines' ESD diodes are now low-capacitance parts, R16 is 1k, and every part has
 an LCSC code (in stock at JLC, per the owner). A polarity error in JLC's placement file for the red
-LEDs was found and fixed (finding 8). Before boards are ordered: the printed blank has not been
-fitted (the real-size paper print fits), and the placement preview wants the owner's look.
+LEDs was found and fixed (finding 8). The inductor, the microSD card detect, the switch pairing
+and the SS34 leakage are checked against their data sheets (findings 2, 6, 7). Before boards are
+ordered: the placement preview wants the owner's look. A printed blank shell is deferred (no
+printer for now); the real-size paper print and the ten clearances fit.
 
 The board checked: 51.4 x 92 mm, 0.8 mm, 4 layers, as `tools/build_all.sh` (LAYOUT=1) generates it
 from commit 8ff150b plus this check's additions (teardrops, the JLC placement file, the back
@@ -58,8 +60,13 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    could bring PWR_EN near the TPS63001's 0.4 V low limit through 4.7k (85 uA is enough), so the
    device could half-wake on its cell. R16 is now 1k (0603WAF1001T5E, C21190): it takes 0.4 mA to
    reach 0.4 V. Cost: about 5 mA (26 mW in the 0603, rated 100 mW) from USB while plugged in. The
-   P-FET's gate still sees VBUS with USB in and 0 V without. Measure on the first board (sheet,
-   power-up step 5); a calculation, not a measurement.
+   P-FET's gate still sees VBUS with USB in and 0 V without. Against the SS34's data sheet (MDD,
+   fig. 2, typical, at about 10 % of rated voltage, i.e. the cell's 4.2 V): 1.5 uA at 25 C, 90 uA at
+   75 C, 500 uA at 100 C. Through 1k that is 1.5 mV, 90 mV and 0.5 V on VBUS, and PWR_EN sits a
+   BAT54 drop below it: under the 0.4 V EN limit to about 90 C junction, where 4.7k reached it near
+   75 C. The diode idles at the Pocket's temperature, so this is margin, not a likely case; the
+   data sheet's maxima are only given at the rated 40 V. Measure on the first board (sheet,
+   power-up step 5).
 3. **Parts: settled.** The owner chose the missing codes (2026-12-31): D1 KT-0603G C12624, L1
    SWPA4030S1R5NT C42100, U1 / U2 SN74LVC1G34DBVR C840096, U6 MCP73831T-2ACI/OT C424093, U7
    TPS63001DRCR C28060. Each checked against LCSC's record (maker, MPN, package; C42100 from
@@ -70,11 +77,23 @@ silkscreen's 1 / 32, the bench sheet). KiCad 10.0.9; file format not upgraded by
    the edge (clipped by the fab).
 5. **C6 (microSD supply, 10 uF)** sits 14 mm from the socket's VDD pin. It works through the +3V3
    plane; nearer the socket would be better at the next revision.
-6. **TS-1187A pairing:** the footprint pairs the top pads (1) and the bottom pads (2). If the switch
-   pairs them the other way, RST or BOOT is shorted to GND and the S3 never starts. Check XKB's
-   drawing, and meter it on the first board (sheet).
-7. Open from before: the microSD card-detect polarity; the inductor's saturation current against
-   the TPS63001's current limit.
+6. **TS-1187A pairing: checked.** XKB's drawing (TS-1187A-X-X-X, via LCSC C318884) joins A-B (the
+   top pair) and C-D (the bottom pair), with the contact between them; the footprint pairs the top
+   pads (1) and the bottom pads (2), and its pads match XKB's layout (6.0 x 3.75 mm centres,
+   1.0 x 0.75 mm pads). The meter check on the first board stays on the sheet.
+7. **Checked from the data sheets (2026-12-31):**
+   - Inductor: SWPA4030S1R5NT saturates at 4.84 A (Sunlord SWPA series, 30 % drop) and carries
+     3.34 A for its heat rating; the TPS63001's switch limit is 1.6-2.0 A (TI). Boost peak (TI's
+     equation 4) at 0.6 A out from 2.5 V with L at its -30 % (1.05 uH) and 1.25 MHz: about 1.1 A.
+     TI's typical circuit shows 2.2 uH; 1.5 uH gives more ripple (about 0.46 A peak to peak in
+     that case), still well inside both limits.
+   - microSD card detect: SOFNG's TF-015 drawing shows the switch open with the card out and
+     closed (Cd to G, the grounded shell) with it in. With R6's 10k pull-up, IO42 reads low with
+     a card in, which is fujinet-firmware's default (fnSystem.cpp, no CARD_DETECT_HIGH); the RS232
+     build on an S3 enables it because PIN_BUTTON_C is defined. `pocket.h` now sets
+     PIN_CARD_DETECT (and _FIX) to IO42, and `check_pins.py` holds it there and fails if
+     CARD_DETECT_HIGH appears (tried in a copy: caught). Ejecting a card reboots the S3, as on
+     every FujiNet. Confirm with a card on the first board.
 8. **JLC placement, red LEDs: fixed.** JLC's footprint for KT-0603R (C2286) has its cathode on pad 2
    (its symbol's K is pin 2; the footprint's "-" mark and chamfered silk corner are at that end).
    KiCad's LED has it on pad 1, at the same end. The board check matched the pads by number and

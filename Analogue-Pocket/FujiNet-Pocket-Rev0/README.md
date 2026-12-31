@@ -399,8 +399,12 @@ power-up lists.
    (`case/README.md`).
 3. **Sourcing:** every part has an LCSC code (`FujiNet-Pocket-Rev0-BOM.csv`); the owner checked
    JLC's stock (2026-12-31).
-4. **The inductor's saturation current** against the TPS63001's switch current limit (datasheet).
-5. **The microSD card-detect polarity:** it is wired to IO42 and set NC in `pocket.h` until known.
+4. **The inductor's saturation current:** checked (2026-12-31). SWPA4030S1R5NT saturates at 4.84 A
+   (Sunlord), the TPS63001's switches limit at 2.0 A max (TI); peak about 1.1 A at 0.6 A out from
+   2.5 V.
+5. **The microSD card-detect polarity:** checked against SOFNG's drawing (2026-12-31): low = card
+   in, the firmware's default; `pocket.h` now sets `PIN_CARD_DETECT` to IO42. Confirm with a card
+   on the first board.
 6. **The back in the recess:** the shell's 1.7 mm wall covers it and slides on the Pocket; check
    with a printed blank that board and wall together (2.5 mm) seat and make the contacts press,
    and that the wall's outside does not catch. The USB-C's shell legs and the microSD's pegs come

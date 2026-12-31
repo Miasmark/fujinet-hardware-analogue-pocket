@@ -9,14 +9,17 @@ Checked:
   - teardrops added; JLC placement file with per-part rotations (FujiNet-Pocket-Rev0-cpl-jlc.csv)
 
 Open before ordering:
-  1. A printed blank shell not yet fitted in a Pocket (the real-size paper print fits)
+  1. A printed blank shell: deferred by the owner (no 3D printer for now); the real-size paper
+     print and the fit drawing's ten clearances fit
   2. The owner's own look over the copper and JLC's placement preview (LEDs and diodes especially:
      the red LEDs' rotation was corrected, see BOARD_CHECK.md finding 8)
 
 Done since the check: USB D+/D- ESD diodes D3, D4 changed to TPD1E10B06DYAR (12 pF typ, same
 footprint and pads); R16 4.7k -> 1k against the SS34's leakage with the cell only (still to
 measure on the first board, sheet step 5); every part has an LCSC code and JLC stock (owner);
-JLC placement file: red LEDs' rotation fixed, new parts' rotations added. Rebuilt, DRC 0,
+JLC placement file: red LEDs' rotation fixed, new parts' rotations added; inductor saturation,
+microSD card detect (now IO42 in pocket.h), switch pairing and SS34 leakage checked against
+their data sheets. Rebuilt, DRC 0,
 re-traced from these Gerbers: 0 shorts, 0 opens.
 
 Remove this file only when the owner says so.
